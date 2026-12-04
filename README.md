@@ -2,13 +2,6 @@
 
 A 16-bit game for learning Chinese characters: write them stroke by stroke to seal demons.
 
-![Hanzi Daoshi](docs/media/cover.webp)
-
-<p>
-  <img src="docs/media/01-write-to-seal-phone.webp" alt="A demon fight: writing 西 to seal the demon carrying 东西" width="280">
-  <img src="docs/media/03-the-master-phone.webp" alt="The 学堂: the master introduces 一" width="280">
-</p>
-
 Hanzi Daoshi takes you from no Chinese to reading, hearing and writing the 246 characters of HSK 1 (HSK 2025), with their tones. It runs inside [Etude](https://github.com/Zibhelina/etude), a free study app, which schedules every stage with spaced repetition so you come back to each character just before you'd forget it.
 
 Each stage brings about eight new characters, and each skill has its own game:
@@ -20,6 +13,12 @@ Each stage brings about eight new characters, and each skill has its own game:
 - **The boss and the Tower**: demons close in, each carrying a word with one character missing. Write the missing character anywhere on the scene, in stroke order, and your sage strikes the demon it belongs to.
 
 Every HSK 1 word has a recorded voice clip, the sound effects are Chinese instruments (each stroke plucks a guzheng note), and coins earned in runs buy new sages and inks.
+
+| 学堂 · lesson | 灯谜 · reading | 仙鹤 · tones |
+|:---:|:---:|:---:|
+| <img src="docs/media/schoolhouse.webp" alt="The 学堂: the master introduces 一" width="240"> | <img src="docs/media/lanterns.webp" alt="Lantern riddles: read the marked character" width="240"> | <img src="docs/media/crane.webp" alt="The crane flies the tones of 一下" width="240"> |
+| **代书 · listening** | **The boss** | **The Tower** |
+| <img src="docs/media/letter-writer.webp" alt="The letter writer: write the character of a word you hear" width="240"> | <img src="docs/media/boss.webp" alt="The Black Bear Spirit: writing 西 to seal the demon carrying 东西" width="240"> | <img src="docs/media/tower.webp" alt="The Tower: writing 菜 in the bamboo forest" width="240"> |
 
 ## Play
 
