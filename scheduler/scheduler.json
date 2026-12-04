@@ -1,0 +1,13 @@
+{
+  "id": "daoshi",
+  "name": "Daoshi ranks",
+  "description": "A drill that spaces out what you've mastered. No rating buttons: each run's score moves the card's rank. A pass raises it and the card comes back later (1, 3, 7, 14, 30, 60 days); a poor run drops it two ranks and it comes back soon.",
+  "ratings": false,
+  "options": [
+    { "name": "passAt", "kind": "number", "label": "Pass at", "description": "A run scoring at least this raises the rank. Keep it equal to the deck's target success.", "default": 0.85, "min": 0.5, "max": 1 },
+    { "name": "failBelow", "kind": "number", "label": "Fail below", "description": "A run scoring under this drops the rank by two.", "default": 0.5, "min": 0, "max": 1 },
+    { "name": "triesPerDay", "kind": "number", "label": "Tries per day", "description": "How many runs a card that wasn't passed allows on one day before it waits for tomorrow.", "default": 2, "min": 1, "max": 10, "suffix": "runs" },
+    { "name": "maxDays", "kind": "number", "label": "Longest wait", "description": "The most days a mastered card waits before it comes back.", "default": 90, "min": 1, "max": 365, "suffix": "days" }
+  ],
+  "stats": { "groupBy": "rank", "label": "Rank" }
+}

@@ -1,0 +1,7 @@
+Create one image with your image generation tool and save it as animals-b.png in the working directory. Do not create or change any other file, and do not resize, crop, edit or post-process the generated image: save it exactly as generated. Do not write any text, letters or Chinese characters in the image. Match the style of the two attached reference images: traditional Chinese shadow puppets (piying) in the Shaanxi manner, flat carved leather with bold black outlines, dense lacy openwork and strong translucent dyed colours (red, green, blue, yellow, ochre), brass rivets at the joints.
+
+A PNG, landscape 3:2 (for example 1536x1024). Two separate shadow puppet animals side by side on a PURE WHITE background (#FFFFFF), each one large, filling most of the height of the image, with a wide empty white gap between them so that they do not touch or overlap. BOTH FACE RIGHT (seen from the side, head on the right). Each is complete and neither is cut off by the edge of the image. Each has one thin black control rod hanging straight down from its neck, ending well above its feet; no rods above the animals. Flat, side view, no ground, no shadows, nothing else.
+
+From left to right:
+1) A dog: a Chinese village dog with pointed ears and a curled tail, tan with a dark brown back and a white chest, a red collar, standing alert with its head up.
+2) A cat: a cat walking with its tail up, grey-blue with darker indigo tabby stripes and a white chest and paws, green eyes, a small red ribbon at the neck.

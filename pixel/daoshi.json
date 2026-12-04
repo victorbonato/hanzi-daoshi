@@ -1,0 +1,22 @@
+{
+ "1-child-monk": {
+  "name": "Child Monk",
+  "height": 78
+ },
+ "2-ribbon-sage": {
+  "name": "Ribbon Sage",
+  "height": 86
+ },
+ "3-jolly-immortal": {
+  "name": "Jolly Immortal",
+  "height": 84
+ },
+ "4-stern-elder": {
+  "name": "Stern Elder",
+  "height": 90
+ },
+ "5-dragon-lord": {
+  "name": "Dragon Lord",
+  "height": 92
+ }
+}

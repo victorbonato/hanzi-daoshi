@@ -1,0 +1,34 @@
+{
+ "screens": {
+  "river": {"file": "th-river.webp", "w": 780, "h": 1386, "floor": 0.885, "spots": {"left": [152, 1226], "boat": [584, 1294], "water": [430, 1250], "right": [680, 1088]}},
+  "river-ice": {"file": "th-river-ice.webp", "w": 780, "h": 1386, "floor": 0.885, "spots": {"left": [152, 1226], "boat": [584, 1294], "water": [430, 1250], "right": [680, 1088]}},
+  "cave": {"file": "th-cave.webp", "w": 780, "h": 1387, "floor": 0.862, "spots": {"left": [152, 1195], "mid": [400, 1200], "right": [600, 1185], "exit": [712, 1118]}},
+  "marsh": {"file": "th-marsh.webp", "w": 780, "h": 1386, "floor": 0.876, "spots": {"left": [152, 1214], "causeway": [390, 1330], "water": [420, 1250], "right": [680, 1092]}},
+  "village": {"file": "th-village.webp", "w": 780, "h": 1386, "floor": 0.963, "spots": {"left": [150, 1335], "npc": [470, 1335], "guard": [530, 1338], "gate": [657, 1298], "right": [600, 1340]}},
+  "mountain": {"file": "th-mountain.webp", "w": 780, "h": 1386, "floor": 0.963, "spots": {"left": [150, 1335], "mid": [360, 1335], "foot": [450, 1338], "cliff": [660, 1000], "pass": [300, 1085], "sky": [390, 420]}},
+  "forest": {"file": "th-forest.webp", "w": 780, "h": 1386, "floor": 0.967, "spots": {"left": [150, 1340], "mid": [460, 1340], "right": [640, 1345]}}
+ },
+ "puppets": {
+  "frame": {"file": "th-frame.webp", "w": 780, "h": 1688, "height": 844, "overlay": true},
+  "curtains": {"file": "th-curtains.webp", "w": 780, "h": 1688, "height": 844, "overlay": true},
+  "npc:ferryman": {"file": "th-npc-ferryman.webp", "w": 372, "h": 366, "height": 148},
+  "npc:demon": {"file": "th-npc-demon.webp", "w": 652, "h": 960, "height": 480},
+  "thing:日": {"file": "th-thing-ri.webp", "w": 427, "h": 432, "height": 100},
+  "thing:月": {"file": "th-thing-yue.webp", "w": 343, "h": 401, "height": 100},
+  "thing:火": {"file": "th-thing-huo.webp", "w": 354, "h": 443, "height": 110},
+  "prop:flames": {"file": "th-thing-huo.webp", "w": 354, "h": 443, "height": 110},
+  "prop:carp": {"file": "th-prop-carp.webp", "w": 416, "h": 681, "height": 420},
+  "prop:causeway": {"file": "th-prop-causeway.webp", "w": 760, "h": 102, "height": 50},
+  "npc:traveller": {"file": "th-npc-traveller.webp", "w": 332, "h": 466, "height": 146, "poses": {"walk": 0, "joy": 1}},
+  "npc:child": {"file": "th-npc-child.webp", "w": 223, "h": 314, "height": 98, "poses": {"sad": 0, "happy": 1}},
+  "npc:oldwoman": {"file": "th-npc-oldwoman.webp", "w": 379, "h": 425, "height": 133, "poses": {"needy": 0, "happy": 1}},
+  "npc:porter": {"file": "th-npc-porter.webp", "w": 397, "h": 475, "height": 148, "poses": {"tired": 0, "happy": 1}},
+  "npc:guard": {"file": "th-npc-guard.webp", "w": 359, "h": 532, "height": 177, "poses": {"asleep": 0, "standing": 1, "aside": 2}},
+  "prop:wolf": {"file": "th-prop-wolf.webp", "w": 532, "h": 236, "height": 90},
+  "prop:spirit": {"file": "th-prop-spirit.webp", "w": 256, "h": 319, "height": 96},
+  "prop:boulder": {"file": "th-prop-boulder.webp", "w": 391, "h": 364, "height": 110},
+  "prop:signpost": {"file": "th-prop-signpost.webp", "w": 369, "h": 492, "height": 150},
+  "prop:stormcloud": {"file": "th-prop-stormcloud.webp", "w": 524, "h": 530, "height": 170},
+  "prop:firewall": {"file": "th-prop-firewall.webp", "w": 772, "h": 210, "height": 96}
+ }
+}

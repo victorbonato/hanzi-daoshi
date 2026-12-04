@@ -1,0 +1,151 @@
+{
+ "puppets": {
+  "thing:人": {
+   "file": "th-thing-ren.webp",
+   "w": 191,
+   "h": 460,
+   "height": 140,
+   "faces": "right"
+  },
+  "thing:士": {
+   "file": "th-thing-shi.webp",
+   "w": 160,
+   "h": 476,
+   "height": 145,
+   "faces": "right"
+  },
+  "thing:工": {
+   "file": "th-thing-gong.webp",
+   "w": 221,
+   "h": 470,
+   "height": 143,
+   "faces": "right"
+  },
+  "thing:医": {
+   "file": "th-thing-yi.webp",
+   "w": 180,
+   "h": 454,
+   "height": 138,
+   "faces": "right"
+  },
+  "thing:商": {
+   "file": "th-thing-shang.webp",
+   "w": 236,
+   "h": 454,
+   "height": 138,
+   "faces": "right"
+  },
+  "thing:男": {
+   "file": "th-thing-nan.webp",
+   "w": 205,
+   "h": 486,
+   "height": 148,
+   "faces": "right"
+  },
+  "thing:爸": {
+   "file": "th-thing-ba.webp",
+   "w": 245,
+   "h": 492,
+   "height": 150,
+   "faces": "right"
+  },
+  "thing:哥": {
+   "file": "th-thing-ge.webp",
+   "w": 172,
+   "h": 460,
+   "height": 140,
+   "faces": "right"
+  },
+  "thing:师": {
+   "file": "th-thing-shi3.webp",
+   "w": 224,
+   "h": 460,
+   "height": 140,
+   "faces": "right"
+  },
+  "thing:友": {
+   "file": "th-thing-you.webp",
+   "w": 241,
+   "h": 460,
+   "height": 140,
+   "faces": "right"
+  },
+  "thing:女": {
+   "file": "th-thing-nv.webp",
+   "w": 214,
+   "h": 444,
+   "height": 135,
+   "faces": "right"
+  },
+  "thing:妈": {
+   "file": "th-thing-ma.webp",
+   "w": 321,
+   "h": 450,
+   "height": 137,
+   "faces": "right"
+  },
+  "thing:姐": {
+   "file": "th-thing-jie.webp",
+   "w": 261,
+   "h": 428,
+   "height": 130,
+   "faces": "right"
+  },
+  "thing:儿": {
+   "file": "th-thing-er.webp",
+   "w": 203,
+   "h": 332,
+   "height": 100,
+   "faces": "right"
+  },
+  "thing:弟": {
+   "file": "th-thing-di.webp",
+   "w": 184,
+   "h": 312,
+   "height": 85,
+   "faces": "right"
+  },
+  "thing:妹": {
+   "file": "th-thing-mei.webp",
+   "w": 191,
+   "h": 316,
+   "height": 95,
+   "faces": "right"
+  },
+  "thing:孩": {
+   "file": "th-thing-hai.webp",
+   "w": 181,
+   "h": 312,
+   "height": 90,
+   "faces": "right"
+  },
+  "thing:牛": {
+   "file": "th-thing-niu.webp",
+   "w": 354,
+   "h": 364,
+   "height": 110,
+   "faces": "right"
+  },
+  "thing:鸡": {
+   "file": "th-thing-ji.webp",
+   "w": 225,
+   "h": 312,
+   "height": 55,
+   "faces": "right"
+  },
+  "thing:狗": {
+   "file": "th-thing-gou.webp",
+   "w": 281,
+   "h": 312,
+   "height": 62,
+   "faces": "right"
+  },
+  "thing:猫": {
+   "file": "th-thing-mao.webp",
+   "w": 312,
+   "h": 300,
+   "height": 52,
+   "faces": "right"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+Create one image with your image generation tool and save it as poses-b.png in the working directory. Do not create or change any other file. Do not write any text, letters, numbers or Chinese characters anywhere in the image.
+
+The second sprite sheet of the same character for the same 16-bit pixel art game. The FIRST attached picture is his character sheet; the SECOND attached picture is his first sprite sheet: match its size, scale, framing, pixel style and palette exactly, so the frames of both sheets can be used together. ONE horizontal row of exactly 4 frames of the same character, evenly spaced, with clear empty background between the frames and nothing overlapping. Wide 3:1 (2172x724). Keep every design detail identical: the kind old master with the long white beard, the black scholar's cap with two hanging flaps, the jade-green robe with wide sleeves, cream inner collar and dark brown borders, the red sash.
+
+As in the second picture, every frame shows him from the FRONT, facing the viewer, from the waist up, as if he sat behind a writing desk: each frame is cut off in one straight horizontal line at his waist, just under the red sash (no desk, no paper, no legs, nothing below the waist). The same size and scale in every frame as in the second picture, his head at the same height. Hard square pixels, no anti-aliasing, no blur, clean dark outlines. The background is a single flat solid magenta (#FF00FF) everywhere, with no gradient, no shadow, no text, no frame numbers.
+
+Frame 1: delighted: eyes closed in a big warm smile, nodding, one hand stroking his long beard.
+Frame 2: about to write: holding his large calligraphy brush (dark bamboo handle, white and black tip) upright in his right hand at chest height, the tip pointing down, looking down kindly at where he will write.
+Frame 3: writing: the same brush lowered so its tip touches the bottom edge of the frame, drawing a stroke, the hand moving to the viewer's right, looking down at it, calm and focused.
+Frame 4: encouraging: a gentle, reassuring smile, the head slightly tilted, one open palm raised toward the viewer at shoulder height, the other hand in his sleeve.

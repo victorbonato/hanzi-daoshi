@@ -1,0 +1,10 @@
+Create one image with your image generation tool and save it as sheet-d.png in the working directory. Do not create or change any other file. Do not write any text, letters, numbers or Chinese characters anywhere in the image. Match the style of the attached reference image: traditional Chinese shadow-puppet (piying) props in the Shaanxi manner, flat carved leather with bold black outlines, dense lacy openwork patterns and translucent dyed colours (red, orange, yellow, green, blue, ochre).
+
+A PNG, landscape 3:2 (for example 1536x1024). Five separate shadow-puppet props on a PURE WHITE background (#FFFFFF), arranged in two rows with wide white space between them: no two props touch or overlap, and each is drawn large to fill its own area. Each prop is one piece of carved leather: any steam, rain, sparks or snowflakes are joined to it by thin carved strands, not floating loose. The props:
+1) a crackling zig-zag bolt of lightning, tall and narrow, bright yellow and white with blue edges, little sparks around it;
+2) a dark rain cloud: a heavy dark blue-grey curling cloud with long streaks of rain and raindrops hanging below it;
+3) falling snowflakes: a loose cluster of seven lacy six-pointed snowflakes of different sizes, pale blue and silver-blue (not plain white), with black outlines;
+4) a bright guiding star: a big eight-pointed star in gold and yellow with long rays and a sparkling halo;
+5) a winding path: a paving-stone path winding in an S-curve away into the distance, edged with grass tufts and small stones, seen from slightly above, wider than it is tall.
+
+Flat, front-on or side view, no rods, no people, no shadows, no ground line, no background scenery, nothing else.

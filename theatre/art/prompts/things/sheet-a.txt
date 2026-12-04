@@ -1,0 +1,11 @@
+Create one image with your image generation tool and save it as sheet-a.png in the working directory. Do not create or change any other file. Do not write any text, letters, numbers or Chinese characters anywhere in the image. Match the style of the attached reference image: traditional Chinese shadow-puppet (piying) props in the Shaanxi manner, flat carved leather with bold black outlines, dense lacy openwork patterns and translucent dyed colours (red, orange, yellow, green, blue, ochre).
+
+A PNG, landscape 3:2 (for example 1536x1024). Six separate shadow-puppet props on a PURE WHITE background (#FFFFFF), arranged in two rows with wide white space between them: no two props touch or overlap, and each is drawn large to fill its own area. Each prop is one piece of carved leather: any steam, rain, sparks or snowflakes are joined to it by thin carved strands, not floating loose. The props:
+1) a round porcelain bowl, blue and white, heaped with a dome of white rice, three curls of steam rising above it;
+2) a wide red bowl of long wavy noodles, a pair of chopsticks lifting a tangle of noodles out of it, curls of steam above;
+3) a yellow bowl piled high with green leafy vegetables (bok choy, greens, a carrot), no steam;
+4) a fat round steamed bun (baozi), pale cream with a pleated twisted top and a small curl of steam;
+5) a big egg standing upright, a smooth tall oval shell in light tan with a delicate carved band pattern;
+6) a red apple with a short brown stem and one green leaf.
+
+Flat, front-on or side view, no rods, no people, no shadows, no ground line, no background scenery, nothing else.

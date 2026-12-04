@@ -1,0 +1,8 @@
+Create one image with your image generation tool and save it as people-c.png in the working directory. Do not create or change any other file. Do not write any text, letters or Chinese characters in the image. Match the style of the two attached reference images: traditional Chinese shadow puppets (piying) in the Shaanxi manner, flat carved leather with black outlines, dense lacy openwork and translucent dyed colours (red, green, blue, yellow, ochre), faces in profile with the typical piying eye and nose, brass rivets at the joints, thin black control rods attached.
+
+A PNG, landscape 3:2 (for example 1536x1024). 3 separate full-length shadow puppets in a row on a PURE WHITE background (#FFFFFF), with wide empty white gaps between them so that no two puppets touch or overlap. ALL OF THEM FACE RIGHT (profile looking to the right, like the traveller in the first reference). Each is complete from head to feet and none is cut off by the edge of the image. The control rods are short and end above the feet. Flat, front-on, no ground, no shadows, nothing else.
+
+From left to right:
+1) A kind young woman: slender, her hair in a high bun with a red flower hairpin, a long rose-pink robe over a pale green skirt, a gentle smile, a small bamboo basket on her arm and her other hand held out kindly.
+2) A mother: a warm woman in her thirties, her hair in a low bun under a blue headscarf, a quilted orange-red jacket over a dark blue skirt with an embroidered apron, both arms open wide for a hug.
+3) An older sister: a teenage girl, her hair in two looped buns on top of her head tied with green ribbons, a light green jacket with flower patterns over a yellow skirt, one arm reaching forward as if to lead someone by the hand.

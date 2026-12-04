@@ -1,0 +1,10 @@
+Create one image with your image generation tool and save it as sheet-f.png in the working directory. Do not create or change any other file. Do not write any text, letters, numbers or Chinese characters anywhere in the image. Match the style of the attached reference image: traditional Chinese shadow-puppet (piying) props in the Shaanxi manner, flat carved leather with bold black outlines, dense lacy openwork patterns and translucent dyed colours (red, orange, yellow, green, blue, ochre).
+
+A PNG, landscape 3:2 (for example 1536x1024). Five separate shadow-puppet props on a PURE WHITE background (#FFFFFF), arranged in two rows with wide white space between them: no two props touch or overlap, and each is drawn large to fill its own area. Each prop is one piece of carved leather: any steam, rain, sparks or snowflakes are joined to it by thin carved strands, not floating loose. The props:
+1) a wooden ox cart, side view facing right: a brown ox with curved horns pulling a two-wheeled wooden cart with big spoked wheels;
+2) a wooden flying machine, side view facing right: a carved wooden bird-shaped craft like the legendary wooden bird of Lu Ban, with large outstretched bamboo-and-silk wings, a small seat on its back and a pinwheel propeller at its nose;
+3) a giant helping hand: a huge open hand reaching up, palm up and cupped as if to lift someone, with a decorated sleeve cuff at the wrist;
+4) a giant gaping mouth on its own: huge wide-open red lips like a carved opera mask, showing white teeth and a pink tongue, no face around it;
+5) a big temple bell: a large bronze Chinese temple bell with rows of raised knobs and cloud patterns, hanging from a dragon-shaped loop at the top, green bronze and gold.
+
+Flat, front-on or side view, no rods, no people, no shadows, no ground line, no background scenery, nothing else.

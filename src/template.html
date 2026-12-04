@@ -1,0 +1,20 @@
+<div class="hd-eyebrow"><span lang="zh-Hans">汉字道士</span> Hanzi Daoshi</div>
+<div class="hd-stage" tabindex="0" autofocus aria-label="Hanzi Daoshi. Write the missing character of the word at the top, in stroke order, or draw the tones you hear, to seal the demon nearest to you.">
+  <canvas class="hd-canvas"></canvas>
+</div>
+<div class="hd-hint only-answer"></div>
+<template data-on="result">
+  <div class="hd-res" role="status">
+    <div class="hd-big">
+      <div><div class="hd-k">sealed</div><div class="hd-v hd-sealed"></div></div>
+      <div><div class="hd-k hd-k2">per character</div><div class="hd-s hd-per"></div></div>
+      <div><div class="hd-k hd-k3">clean</div><div class="hd-s hd-clean"></div></div>
+      <div><div class="hd-k">time</div><div class="hd-s hd-time"></div></div>
+    </div>
+    <div class="hd-sec hd-sec-enc"><div class="hd-k">encounter</div><div class="hd-enc"></div></div>
+    <div class="hd-sec hd-sec-got"><div class="hd-k">what got you</div><div class="hd-got hd-chips"></div></div>
+    <div class="hd-sec hd-sec-hard"><div class="hd-k">needed a second try or a hint</div><div class="hd-hard hd-chips"></div></div>
+    <div class="hd-sec hd-sec-cast"><div class="hd-k">sealed with</div><div class="hd-cast hd-chips"></div></div>
+  </div>
+  <p class="hd-how">Score: each of this stage's prompts counts 1 when clean, 0.7 with one wrong stroke (less with more), 0.25 with a hint, 0 if never reached. Review prompts don't count. At 85% the stage ranks up and comes back later.</p>
+</template>

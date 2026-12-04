@@ -1,0 +1,10 @@
+Create one image with your image generation tool and save it as children.png in the working directory. Do not create or change any other file. Do not write any text, letters or Chinese characters in the image. Match the style of the two attached reference images: traditional Chinese shadow puppets (piying) in the Shaanxi manner, flat carved leather with black outlines, dense lacy openwork and translucent dyed colours (red, green, blue, yellow, ochre), faces in profile with the typical piying eye and nose, brass rivets at the joints, thin black control rods attached.
+
+A PNG, landscape 3:2 (for example 1536x1024). 4 separate full-length shadow puppets of children in a row on a PURE WHITE background (#FFFFFF), with wide empty white gaps between them so that no two puppets touch or overlap. ALL OF THEM FACE RIGHT (profile looking to the right, like the traveller in the first reference). Each is complete from head to feet and none is cut off by the edge of the image. The control rods are short and end above the feet. Flat, front-on, no ground, no shadows, nothing else.
+
+From left to right:
+These four are small children, each clearly different from the others.
+1) A little boy running home: about six years old, in mid-stride running to the right with arms swinging, a shaved head with one tuft of hair on top, a short red jacket and green shorts, bare legs and cloth shoes.
+2) A small younger brother: a chubby toddler about three years old, with two little tufts of hair, wearing a red diamond-shaped bib (dudou) with a gold pattern and short blue pants, holding up a little rattle drum (bolang gu) on a stick.
+3) A little sister: about five years old, with two long braided pigtails tied with red ribbons, a pink flowered jacket and blue trousers, holding a small flower.
+4) A small child: about four years old, wearing a yellow-and-orange tiger-head hat with ears and big tiger eyes, a padded purple jacket and green trousers, tiger shoes, holding a pinwheel.

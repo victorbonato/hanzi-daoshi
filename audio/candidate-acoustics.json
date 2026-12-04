@@ -1,0 +1,1171 @@
+{
+  "WuLq5z7nEcrhppO0ZQJw": {
+    "name": "Martin Li",
+    "pitch_hz_median": 108.8,
+    "voiced_frames": 180,
+    "clips": [
+      {
+        "word": "大",
+        "duration": 0.8,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.31,
+        "peak": 0.688,
+        "clipped_samples": 0
+      },
+      {
+        "word": "了",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.28,
+        "peak": 0.485,
+        "clipped_samples": 0
+      },
+      {
+        "word": "好",
+        "duration": 0.72,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.2,
+        "peak": 0.754,
+        "clipped_samples": 0
+      },
+      {
+        "word": "分",
+        "duration": 0.64,
+        "leading_silence": 0.0,
+        "trailing_silence": 0.13,
+        "peak": 0.705,
+        "clipped_samples": 0
+      },
+      {
+        "word": "少",
+        "duration": 0.8,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.2,
+        "peak": 0.779,
+        "clipped_samples": 0
+      },
+      {
+        "word": "看",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.17,
+        "peak": 0.676,
+        "clipped_samples": 0
+      },
+      {
+        "word": "只",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.14,
+        "peak": 0.378,
+        "clipped_samples": 0
+      },
+      {
+        "word": "的",
+        "duration": 0.64,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.0,
+        "peak": 0.511,
+        "clipped_samples": 0
+      },
+      {
+        "word": "要",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.0,
+        "peak": 0.68,
+        "clipped_samples": 0
+      },
+      {
+        "word": "还",
+        "duration": 0.8,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.24,
+        "peak": 0.617,
+        "clipped_samples": 0
+      },
+      {
+        "word": "和",
+        "duration": 0.72,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.15,
+        "peak": 0.489,
+        "clipped_samples": 0
+      },
+      {
+        "word": "都",
+        "duration": 0.72,
+        "leading_silence": 0.07,
+        "trailing_silence": 0.0,
+        "peak": 0.692,
+        "clipped_samples": 0
+      },
+      {
+        "word": "买",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.18,
+        "peak": 0.693,
+        "clipped_samples": 0
+      },
+      {
+        "word": "卖",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.16,
+        "peak": 0.859,
+        "clipped_samples": 0
+      },
+      {
+        "word": "妈",
+        "duration": 0.8,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.0,
+        "peak": 0.624,
+        "clipped_samples": 0
+      },
+      {
+        "word": "马",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.17,
+        "peak": 0.742,
+        "clipped_samples": 0
+      },
+      {
+        "word": "一",
+        "duration": 0.56,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.17,
+        "peak": 0.357,
+        "clipped_samples": 0
+      },
+      {
+        "word": "是",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.14,
+        "peak": 0.49,
+        "clipped_samples": 0
+      },
+      {
+        "word": "水",
+        "duration": 0.8,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.16,
+        "peak": 0.541,
+        "clipped_samples": 0
+      },
+      {
+        "word": "人",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.15,
+        "peak": 0.684,
+        "clipped_samples": 0
+      }
+    ]
+  },
+  "MI36FIkp9wRP7cpWKPTl": {
+    "name": "Evan Zhao",
+    "pitch_hz_median": 129.0,
+    "voiced_frames": 267,
+    "clips": [
+      {
+        "word": "大",
+        "duration": 0.56,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.08,
+        "peak": 0.837,
+        "clipped_samples": 0
+      },
+      {
+        "word": "了",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.2,
+        "peak": 0.519,
+        "clipped_samples": 0
+      },
+      {
+        "word": "好",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.12,
+        "peak": 0.824,
+        "clipped_samples": 0
+      },
+      {
+        "word": "分",
+        "duration": 0.56,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.11,
+        "peak": 0.84,
+        "clipped_samples": 0
+      },
+      {
+        "word": "少",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.1,
+        "peak": 0.91,
+        "clipped_samples": 0
+      },
+      {
+        "word": "看",
+        "duration": 0.56,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.17,
+        "peak": 0.78,
+        "clipped_samples": 0
+      },
+      {
+        "word": "只",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.09,
+        "peak": 0.721,
+        "clipped_samples": 0
+      },
+      {
+        "word": "的",
+        "duration": 0.56,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.12,
+        "peak": 0.622,
+        "clipped_samples": 0
+      },
+      {
+        "word": "要",
+        "duration": 0.56,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.06,
+        "peak": 0.86,
+        "clipped_samples": 0
+      },
+      {
+        "word": "还",
+        "duration": 0.64,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.13,
+        "peak": 0.777,
+        "clipped_samples": 0
+      },
+      {
+        "word": "和",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.09,
+        "peak": 0.643,
+        "clipped_samples": 0
+      },
+      {
+        "word": "都",
+        "duration": 0.64,
+        "leading_silence": 0.09,
+        "trailing_silence": 0.15,
+        "peak": 0.895,
+        "clipped_samples": 0
+      },
+      {
+        "word": "买",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.14,
+        "peak": 0.884,
+        "clipped_samples": 0
+      },
+      {
+        "word": "卖",
+        "duration": 0.56,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.13,
+        "peak": 0.839,
+        "clipped_samples": 0
+      },
+      {
+        "word": "妈",
+        "duration": 0.72,
+        "leading_silence": 0.07,
+        "trailing_silence": 0.07,
+        "peak": 0.894,
+        "clipped_samples": 0
+      },
+      {
+        "word": "马",
+        "duration": 0.64,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.08,
+        "peak": 0.886,
+        "clipped_samples": 0
+      },
+      {
+        "word": "一",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.28,
+        "peak": 0.725,
+        "clipped_samples": 0
+      },
+      {
+        "word": "是",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.11,
+        "peak": 0.762,
+        "clipped_samples": 0
+      },
+      {
+        "word": "水",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.15,
+        "peak": 0.654,
+        "clipped_samples": 0
+      },
+      {
+        "word": "人",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.0,
+        "peak": 0.697,
+        "clipped_samples": 0
+      }
+    ]
+  },
+  "pTOe8BQRdydOEIgv0wFL": {
+    "name": "LiuPing",
+    "pitch_hz_median": 111.1,
+    "voiced_frames": 202,
+    "clips": [
+      {
+        "word": "大",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.32,
+        "peak": 0.374,
+        "clipped_samples": 0
+      },
+      {
+        "word": "了",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.35,
+        "peak": 0.174,
+        "clipped_samples": 0
+      },
+      {
+        "word": "好",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.0,
+        "peak": 0.335,
+        "clipped_samples": 0
+      },
+      {
+        "word": "分",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.12,
+        "peak": 0.207,
+        "clipped_samples": 0
+      },
+      {
+        "word": "少",
+        "duration": 0.8,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.21,
+        "peak": 0.273,
+        "clipped_samples": 0
+      },
+      {
+        "word": "看",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.17,
+        "peak": 0.313,
+        "clipped_samples": 0
+      },
+      {
+        "word": "只",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.2,
+        "peak": 0.179,
+        "clipped_samples": 0
+      },
+      {
+        "word": "的",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.4,
+        "peak": 0.156,
+        "clipped_samples": 0
+      },
+      {
+        "word": "要",
+        "duration": 0.64,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.19,
+        "peak": 0.258,
+        "clipped_samples": 0
+      },
+      {
+        "word": "还",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.2,
+        "peak": 0.29,
+        "clipped_samples": 0
+      },
+      {
+        "word": "和",
+        "duration": 0.88,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.33,
+        "peak": 0.186,
+        "clipped_samples": 0
+      },
+      {
+        "word": "都",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.26,
+        "peak": 0.28,
+        "clipped_samples": 0
+      },
+      {
+        "word": "买",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.0,
+        "peak": 0.362,
+        "clipped_samples": 0
+      },
+      {
+        "word": "卖",
+        "duration": 0.64,
+        "leading_silence": 0.01,
+        "trailing_silence": 0.23,
+        "peak": 0.311,
+        "clipped_samples": 0
+      },
+      {
+        "word": "妈",
+        "duration": 0.8,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.33,
+        "peak": 0.268,
+        "clipped_samples": 0
+      },
+      {
+        "word": "马",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.0,
+        "peak": 0.273,
+        "clipped_samples": 0
+      },
+      {
+        "word": "一",
+        "duration": 0.56,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.2,
+        "peak": 0.204,
+        "clipped_samples": 0
+      },
+      {
+        "word": "是",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.14,
+        "peak": 0.207,
+        "clipped_samples": 0
+      },
+      {
+        "word": "水",
+        "duration": 0.8,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.0,
+        "peak": 0.279,
+        "clipped_samples": 0
+      },
+      {
+        "word": "人",
+        "duration": 0.96,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.42,
+        "peak": 0.248,
+        "clipped_samples": 0
+      }
+    ]
+  },
+  "ByhETIclHirOlWnWKhHc": {
+    "name": "Shan Shan",
+    "pitch_hz_median": 228.6,
+    "voiced_frames": 110,
+    "clips": [
+      {
+        "word": "大",
+        "duration": 0.8,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.0,
+        "peak": 0.177,
+        "clipped_samples": 0
+      },
+      {
+        "word": "了",
+        "duration": 0.72,
+        "leading_silence": 0.07,
+        "trailing_silence": 0.0,
+        "peak": 0.045,
+        "clipped_samples": 0
+      },
+      {
+        "word": "好",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.0,
+        "peak": 0.079,
+        "clipped_samples": 0
+      },
+      {
+        "word": "分",
+        "duration": 0.72,
+        "leading_silence": 0.0,
+        "trailing_silence": 0.19,
+        "peak": 0.115,
+        "clipped_samples": 0
+      },
+      {
+        "word": "少",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.18,
+        "peak": 0.107,
+        "clipped_samples": 0
+      },
+      {
+        "word": "看",
+        "duration": 0.64,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.0,
+        "peak": 0.131,
+        "clipped_samples": 0
+      },
+      {
+        "word": "只",
+        "duration": 0.64,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.0,
+        "peak": 0.043,
+        "clipped_samples": 0
+      },
+      {
+        "word": "的",
+        "duration": 0.72,
+        "leading_silence": 0.06,
+        "trailing_silence": 0.36,
+        "peak": 0.051,
+        "clipped_samples": 0
+      },
+      {
+        "word": "要",
+        "duration": 0.72,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.24,
+        "peak": 0.18,
+        "clipped_samples": 0
+      },
+      {
+        "word": "还",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.18,
+        "peak": 0.079,
+        "clipped_samples": 0
+      },
+      {
+        "word": "和",
+        "duration": 0.88,
+        "leading_silence": 0.0,
+        "trailing_silence": 0.0,
+        "peak": 0.056,
+        "clipped_samples": 0
+      },
+      {
+        "word": "都",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.22,
+        "peak": 0.134,
+        "clipped_samples": 0
+      },
+      {
+        "word": "买",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.21,
+        "peak": 0.137,
+        "clipped_samples": 0
+      },
+      {
+        "word": "卖",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.26,
+        "peak": 0.15,
+        "clipped_samples": 0
+      },
+      {
+        "word": "妈",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.24,
+        "peak": 0.079,
+        "clipped_samples": 0
+      },
+      {
+        "word": "马",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.2,
+        "peak": 0.136,
+        "clipped_samples": 0
+      },
+      {
+        "word": "一",
+        "duration": 0.56,
+        "leading_silence": 0.06,
+        "trailing_silence": 0.0,
+        "peak": 0.11,
+        "clipped_samples": 0
+      },
+      {
+        "word": "是",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.2,
+        "peak": 0.091,
+        "clipped_samples": 0
+      },
+      {
+        "word": "水",
+        "duration": 0.8,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.23,
+        "peak": 0.102,
+        "clipped_samples": 0
+      },
+      {
+        "word": "人",
+        "duration": 0.8,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.22,
+        "peak": 0.097,
+        "clipped_samples": 0
+      }
+    ]
+  },
+  "5qr5FEpvZGzmVOPBS55W": {
+    "name": "Zi Yue",
+    "pitch_hz_median": 173.9,
+    "voiced_frames": 187,
+    "clips": [
+      {
+        "word": "大",
+        "duration": 0.64,
+        "leading_silence": 0.09,
+        "trailing_silence": 0.16,
+        "peak": 0.228,
+        "clipped_samples": 0
+      },
+      {
+        "word": "了",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.0,
+        "peak": 0.13,
+        "clipped_samples": 0
+      },
+      {
+        "word": "好",
+        "duration": 0.64,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.16,
+        "peak": 0.153,
+        "clipped_samples": 0
+      },
+      {
+        "word": "分",
+        "duration": 0.72,
+        "leading_silence": 0.1,
+        "trailing_silence": 0.2,
+        "peak": 0.151,
+        "clipped_samples": 0
+      },
+      {
+        "word": "少",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.14,
+        "peak": 0.163,
+        "clipped_samples": 0
+      },
+      {
+        "word": "看",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.15,
+        "peak": 0.149,
+        "clipped_samples": 0
+      },
+      {
+        "word": "只",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.2,
+        "peak": 0.094,
+        "clipped_samples": 0
+      },
+      {
+        "word": "的",
+        "duration": 0.56,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.2,
+        "peak": 0.118,
+        "clipped_samples": 0
+      },
+      {
+        "word": "要",
+        "duration": 0.64,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.0,
+        "peak": 0.177,
+        "clipped_samples": 0
+      },
+      {
+        "word": "还",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.19,
+        "peak": 0.095,
+        "clipped_samples": 0
+      },
+      {
+        "word": "和",
+        "duration": 0.88,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.3,
+        "peak": 0.105,
+        "clipped_samples": 0
+      },
+      {
+        "word": "都",
+        "duration": 0.72,
+        "leading_silence": 0.07,
+        "trailing_silence": 0.21,
+        "peak": 0.139,
+        "clipped_samples": 0
+      },
+      {
+        "word": "买",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.21,
+        "peak": 0.13,
+        "clipped_samples": 0
+      },
+      {
+        "word": "卖",
+        "duration": 0.64,
+        "leading_silence": 0.06,
+        "trailing_silence": 0.12,
+        "peak": 0.155,
+        "clipped_samples": 0
+      },
+      {
+        "word": "妈",
+        "duration": 0.88,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.35,
+        "peak": 0.189,
+        "clipped_samples": 0
+      },
+      {
+        "word": "马",
+        "duration": 0.64,
+        "leading_silence": 0.0,
+        "trailing_silence": 0.19,
+        "peak": 0.122,
+        "clipped_samples": 0
+      },
+      {
+        "word": "一",
+        "duration": 0.56,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.15,
+        "peak": 0.073,
+        "clipped_samples": 0
+      },
+      {
+        "word": "是",
+        "duration": 0.64,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.12,
+        "peak": 0.123,
+        "clipped_samples": 0
+      },
+      {
+        "word": "水",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.17,
+        "peak": 0.151,
+        "clipped_samples": 0
+      },
+      {
+        "word": "人",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.01,
+        "peak": 0.158,
+        "clipped_samples": 0
+      }
+    ]
+  },
+  "Iqi0ix5WGtiSXX9VDZB4": {
+    "name": "Helen Sun",
+    "pitch_hz_median": 183.9,
+    "voiced_frames": 204,
+    "clips": [
+      {
+        "word": "大",
+        "duration": 0.56,
+        "leading_silence": 0.06,
+        "trailing_silence": 0.08,
+        "peak": 0.516,
+        "clipped_samples": 0
+      },
+      {
+        "word": "了",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.27,
+        "peak": 0.296,
+        "clipped_samples": 0
+      },
+      {
+        "word": "好",
+        "duration": 0.64,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.14,
+        "peak": 0.363,
+        "clipped_samples": 0
+      },
+      {
+        "word": "分",
+        "duration": 0.8,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.28,
+        "peak": 0.326,
+        "clipped_samples": 0
+      },
+      {
+        "word": "少",
+        "duration": 0.88,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.28,
+        "peak": 0.478,
+        "clipped_samples": 0
+      },
+      {
+        "word": "看",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.14,
+        "peak": 0.401,
+        "clipped_samples": 0
+      },
+      {
+        "word": "只",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.12,
+        "peak": 0.148,
+        "clipped_samples": 0
+      },
+      {
+        "word": "的",
+        "duration": 0.56,
+        "leading_silence": 0.0,
+        "trailing_silence": 0.17,
+        "peak": 0.253,
+        "clipped_samples": 0
+      },
+      {
+        "word": "要",
+        "duration": 0.8,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.0,
+        "peak": 0.456,
+        "clipped_samples": 0
+      },
+      {
+        "word": "还",
+        "duration": 0.88,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.29,
+        "peak": 0.21,
+        "clipped_samples": 0
+      },
+      {
+        "word": "和",
+        "duration": 0.88,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.27,
+        "peak": 0.295,
+        "clipped_samples": 0
+      },
+      {
+        "word": "都",
+        "duration": 0.64,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.15,
+        "peak": 0.483,
+        "clipped_samples": 0
+      },
+      {
+        "word": "买",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.19,
+        "peak": 0.433,
+        "clipped_samples": 0
+      },
+      {
+        "word": "卖",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.02,
+        "peak": 0.462,
+        "clipped_samples": 0
+      },
+      {
+        "word": "妈",
+        "duration": 0.88,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.27,
+        "peak": 0.29,
+        "clipped_samples": 0
+      },
+      {
+        "word": "马",
+        "duration": 0.64,
+        "leading_silence": 0.0,
+        "trailing_silence": 0.0,
+        "peak": 0.427,
+        "clipped_samples": 0
+      },
+      {
+        "word": "一",
+        "duration": 0.56,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.18,
+        "peak": 0.202,
+        "clipped_samples": 0
+      },
+      {
+        "word": "是",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.17,
+        "peak": 0.375,
+        "clipped_samples": 0
+      },
+      {
+        "word": "水",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.11,
+        "peak": 0.343,
+        "clipped_samples": 0
+      },
+      {
+        "word": "人",
+        "duration": 0.88,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.27,
+        "peak": 0.49,
+        "clipped_samples": 0
+      }
+    ]
+  },
+  "4AfodMgwXps9oZFhHzoj": {
+    "name": "Yun",
+    "pitch_hz_median": 186.0,
+    "voiced_frames": 207,
+    "clips": [
+      {
+        "word": "大",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.15,
+        "peak": 0.412,
+        "clipped_samples": 0
+      },
+      {
+        "word": "了",
+        "duration": 0.72,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.32,
+        "peak": 0.172,
+        "clipped_samples": 0
+      },
+      {
+        "word": "好",
+        "duration": 0.64,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.19,
+        "peak": 0.268,
+        "clipped_samples": 0
+      },
+      {
+        "word": "分",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.14,
+        "peak": 0.301,
+        "clipped_samples": 0
+      },
+      {
+        "word": "少",
+        "duration": 0.72,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.0,
+        "peak": 0.32,
+        "clipped_samples": 0
+      },
+      {
+        "word": "看",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.18,
+        "peak": 0.343,
+        "clipped_samples": 0
+      },
+      {
+        "word": "只",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.15,
+        "peak": 0.197,
+        "clipped_samples": 0
+      },
+      {
+        "word": "的",
+        "duration": 0.56,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.22,
+        "peak": 0.189,
+        "clipped_samples": 0
+      },
+      {
+        "word": "要",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.2,
+        "peak": 0.325,
+        "clipped_samples": 0
+      },
+      {
+        "word": "还",
+        "duration": 0.72,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.24,
+        "peak": 0.195,
+        "clipped_samples": 0
+      },
+      {
+        "word": "和",
+        "duration": 0.8,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.2,
+        "peak": 0.202,
+        "clipped_samples": 0
+      },
+      {
+        "word": "都",
+        "duration": 0.64,
+        "leading_silence": 0.09,
+        "trailing_silence": 0.19,
+        "peak": 0.271,
+        "clipped_samples": 0
+      },
+      {
+        "word": "买",
+        "duration": 0.64,
+        "leading_silence": 0.04,
+        "trailing_silence": 0.19,
+        "peak": 0.279,
+        "clipped_samples": 0
+      },
+      {
+        "word": "卖",
+        "duration": 0.64,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.2,
+        "peak": 0.359,
+        "clipped_samples": 0
+      },
+      {
+        "word": "妈",
+        "duration": 0.64,
+        "leading_silence": 0.03,
+        "trailing_silence": 0.11,
+        "peak": 0.304,
+        "clipped_samples": 0
+      },
+      {
+        "word": "马",
+        "duration": 0.64,
+        "leading_silence": 0.06,
+        "trailing_silence": 0.0,
+        "peak": 0.237,
+        "clipped_samples": 0
+      },
+      {
+        "word": "一",
+        "duration": 0.56,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.18,
+        "peak": 0.193,
+        "clipped_samples": 0
+      },
+      {
+        "word": "是",
+        "duration": 0.64,
+        "leading_silence": 0.02,
+        "trailing_silence": 0.18,
+        "peak": 0.222,
+        "clipped_samples": 0
+      },
+      {
+        "word": "水",
+        "duration": 0.72,
+        "leading_silence": 0.01,
+        "trailing_silence": 0.22,
+        "peak": 0.322,
+        "clipped_samples": 0
+      },
+      {
+        "word": "人",
+        "duration": 0.72,
+        "leading_silence": 0.05,
+        "trailing_silence": 0.22,
+        "peak": 0.304,
+        "clipped_samples": 0
+      }
+    ]
+  }
+}

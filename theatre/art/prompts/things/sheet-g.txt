@@ -1,0 +1,6 @@
+Create one image with your image generation tool and save it as sheet-g.png in the working directory. Do not create or change any other file. Do not write any text, letters, numbers or Chinese characters anywhere in the image. Match the style of the attached reference image: traditional Chinese shadow-puppet (piying) props in the Shaanxi manner, flat carved leather with bold black outlines, dense lacy openwork patterns and translucent dyed colours (red, orange, yellow, green, blue, ochre).
+
+A PNG, landscape 3:2 (for example 1536x1024). Two separate shadow-puppet props side by side on a PURE WHITE background (#FFFFFF), with wide white space between them (they don't touch), each drawn large. Both are a string of old Chinese copper cash coins, two different designs:
+1) about fifteen round copper coins with square holes threaded tightly on a red cord, overlapping like a short stack, the string sagging in a shallow U, a red knot and tassel at each end;
+2) a long straight string of round copper coins with square holes threaded on a red cord, hanging down from a red knot at the top, a red tassel at the bottom.
+Every coin is copper-brown and gold with a dark rim, and its square hole is clearly visible. Flat, front-on, no rods, no people, no shadows, no background scenery, nothing else.

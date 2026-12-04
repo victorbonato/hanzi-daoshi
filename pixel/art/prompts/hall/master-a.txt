@@ -1,0 +1,10 @@
+Create one image with your image generation tool and save it as poses-a.png in the working directory. Do not create or change any other file. Do not write any text, letters, numbers or Chinese characters anywhere in the image.
+
+A sprite sheet for the same 16-bit pixel art game as the attached character sheet, in exactly its pixel style and palette: ONE horizontal row of exactly 4 frames of the same character, evenly spaced, with clear empty background between the frames and nothing overlapping. Wide 3:1 (2172x724). Keep every design detail identical to the attached character sheet: the kind old master with the long white beard, the black scholar's cap with two hanging flaps, the jade-green robe with wide sleeves, cream inner collar and dark brown borders, the red sash.
+
+Every frame shows him from the FRONT, facing the viewer, from the waist up, as if he sat behind a writing desk: each frame is cut off in one straight horizontal line at his waist, just under the red sash (no desk, no legs, nothing below the waist). The same size and scale in every frame, his head at the same height. Drawn with hard square pixels (as if each frame were about 100 game pixels tall, every game pixel a solid block, no anti-aliasing, no blur), clean dark outlines. The background is a single flat solid magenta (#FF00FF) everywhere, with no gradient, no shadow, no ground, no text, no frame numbers.
+
+Frame 1: idle, a calm kind smile, eyes open, his hands resting together in front of his waist inside the wide sleeves.
+Frame 2: the same as frame 1, blinking (eyes closed, the same kind smile).
+Frame 3: talking: explaining warmly with the mouth open, eyebrows raised, one hand raised to shoulder height with the index finger up.
+Frame 4: pointing: leaning a little toward the viewer's right, looking down at a sheet of paper in front of him and pointing down at it, toward the lower right of the frame, with one finger, the other hand in his sleeve.

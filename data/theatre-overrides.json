@@ -1,0 +1,32 @@
+{
+  "_": "The shadow theatre's changes to the roles (tools/build_theatre.mjs). lines: characters that sing a line instead of their role in roles.json, for this first version: numbers, sizes and other qualities that only change the next thing wait for pairs (大 + 鱼), and a TV set and a taxi don't fit a period stage. py: the reading in the line where it isn't the character's first.",
+  "lines": {
+    "二": { "zh": "我有二十块钱。", "en": "I have twenty kuai." },
+    "三": { "zh": "我们三个人一起走吧。", "en": "Let's go together, the three of us." },
+    "四": { "zh": "现在四点了。", "en": "It's four o'clock now." },
+    "五": { "zh": "他今年五岁。", "en": "He's five this year." },
+    "六": { "zh": "我六点回家。", "en": "I go home at six." },
+    "七": { "zh": "一个星期有七天。", "en": "A week has seven days." },
+    "八": { "zh": "我八点去学校。", "en": "I go to school at eight." },
+    "九": { "zh": "九点了，快睡吧。", "en": "It's nine, go to sleep." },
+    "十": { "zh": "十个人都来了。", "en": "All ten came." },
+    "百": { "zh": "这个要一百块。", "en": "This one is a hundred kuai." },
+    "千": { "zh": "一千块太贵了！", "en": "A thousand kuai is too much!" },
+    "两": { "zh": "我要两个包子。", "en": "I'd like two buns." },
+    "大": { "zh": "这条河很大。", "en": "This river is big." },
+    "小": { "zh": "我的小猫不见了。", "en": "My little cat is gone." },
+    "多": { "zh": "河里有很多鱼。", "en": "There are lots of fish in the river." },
+    "太": { "zh": "今天太冷了。", "en": "It's too cold today." },
+    "半": { "zh": "我等了半天。", "en": "I waited ages." },
+    "老": { "zh": "老师，你好！", "en": "Hello, teacher!" },
+    "新": { "zh": "这是我的新衣服。", "en": "These are my new clothes." },
+    "零": { "zh": "你有零钱吗？", "en": "Do you have small change?" },
+    "视": { "zh": "他在看电视。", "en": "He's watching TV." },
+    "租": { "zh": "我们坐出租车吧。", "en": "Let's take a taxi." },
+    "号": { "zh": "今天是几号？", "en": "What is the date today?" },
+    "穿": { "zh": "今天穿什么衣服？", "en": "What clothes will you wear today?" },
+    "漂": { "zh": "你的衣服很漂亮。", "en": "Your clothes are pretty." },
+    "喂": { "zh": "喂，你听得见吗？", "en": "Hello, can you hear me?" }
+  },
+  "py": { "呢": "ne" }
+}

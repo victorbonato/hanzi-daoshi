@@ -1,0 +1,78 @@
+{
+ "wolf-scout-b": {
+  "sheet": "01-wolf-scout-b",
+  "size": 64
+ },
+ "wolf-scout-c": {
+  "sheet": "01-wolf-scout-c",
+  "size": 64
+ },
+ "wolf-soldier": {
+  "sheet": "03-wolf-soldier-c",
+  "size": 66
+ },
+ "wolf-stalwart": {
+  "sheet": "04-wolf-stalwart-a",
+  "size": 64
+ },
+ "wolf-archer": {
+  "sheet": "05-wolf-archer-r2-d",
+  "size": 56
+ },
+ "wolf-sentinel": {
+  "sheet": "06-wolf-sentinel-a",
+  "size": 80
+ },
+ "wolf-assassin": {
+  "sheet": "07-wolf-assassin-c",
+  "size": 62
+ },
+ "frog-soldier": {
+  "sheet": "08-frog-soldier-a",
+  "size": 50
+ },
+ "crow-diviner": {
+  "sheet": "09-crow-diviner-r4-b",
+  "size": 62
+ },
+ "bandit-chief": {
+  "sheet": "10-bandit-chief-r5-c",
+  "size": 82
+ },
+ "snake-guard": {
+  "sheet": "11-snake-guard-r4-b",
+  "size": 66
+ },
+ "mushroom-spirit": {
+  "sheet": "12-mushroom-spirit-b",
+  "size": 70
+ },
+ "ginseng-spirit": {
+  "sheet": "13-ginseng-spirit-d",
+  "size": 56
+ },
+ "toad-spirit": {
+  "sheet": "14-toad-spirit-b",
+  "size": 72
+ },
+ "masked-fan-spirit": {
+  "sheet": "15-masked-fan-spirit-c",
+  "size": 76
+ },
+ "white-werewolf": {
+  "sheet": "17-white-werewolf-c",
+  "size": 70
+ },
+ "swamp-sage": {
+  "sheet": "18-swamp-sage-b",
+  "size": 70
+ },
+ "monk-brute": {
+  "sheet": "19-monk-brute-c",
+  "size": 80
+ },
+ "stone-spirit": {
+  "sheet": "20-stone-spirit-r2-d",
+  "size": 68
+ }
+}

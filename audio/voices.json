@@ -1,0 +1,266 @@
+{
+  "model": "eleven_v4",
+  "comparison": {
+    "words": [
+      "大",
+      "了",
+      "好",
+      "分",
+      "少",
+      "看",
+      "只",
+      "的",
+      "要",
+      "还",
+      "和",
+      "都",
+      "买",
+      "卖",
+      "妈",
+      "马",
+      "一",
+      "是",
+      "水",
+      "人"
+    ],
+    "method": "faster-whisper medium, Chinese, beam 5, no prompt, five-second window; pinyin with tones and citation/sandhi variants",
+    "candidates": [
+      {
+        "id": "WuLq5z7nEcrhppO0ZQJw",
+        "name": "Martin Li",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "standard",
+        "category": "high_quality",
+        "clones": 40255,
+        "usage": 55954587,
+        "score": {
+          "pinyin_matches": 11,
+          "total": 20,
+          "engine": "whisper-medium-5s-notimestamps",
+          "median_pitch_hz": 108.8,
+          "exact_matches": 10
+        }
+      },
+      {
+        "id": "MI36FIkp9wRP7cpWKPTl",
+        "name": "Evan Zhao",
+        "gender": "male",
+        "age": "young",
+        "accent": "beijing mandarin",
+        "category": "high_quality",
+        "clones": 36145,
+        "usage": 82968207,
+        "score": {
+          "pinyin_matches": 10,
+          "total": 20,
+          "engine": "whisper-medium-5s-notimestamps",
+          "median_pitch_hz": 129,
+          "exact_matches": 9
+        }
+      },
+      {
+        "id": "pTOe8BQRdydOEIgv0wFL",
+        "name": "LiuPing",
+        "gender": "male",
+        "age": "young",
+        "accent": "beijing mandarin",
+        "category": "professional",
+        "clones": 11228,
+        "usage": 19520709,
+        "score": {
+          "pinyin_matches": 12,
+          "total": 20,
+          "engine": "whisper-medium-5s-notimestamps",
+          "median_pitch_hz": 111.1,
+          "exact_matches": 12
+        }
+      },
+      {
+        "id": "ByhETIclHirOlWnWKhHc",
+        "name": "Shan Shan",
+        "gender": "female",
+        "age": "young",
+        "accent": "beijing mandarin",
+        "category": "professional",
+        "clones": 25121,
+        "usage": 101797922,
+        "score": {
+          "pinyin_matches": 8,
+          "total": 20,
+          "engine": "whisper-medium-5s-notimestamps",
+          "median_pitch_hz": 228.6,
+          "exact_matches": 7
+        }
+      },
+      {
+        "id": "5qr5FEpvZGzmVOPBS55W",
+        "name": "Zi Yue",
+        "gender": "female",
+        "age": "young",
+        "accent": "standard",
+        "category": "high_quality",
+        "clones": 6029,
+        "usage": 7732242,
+        "score": {
+          "pinyin_matches": 9,
+          "total": 20,
+          "engine": "whisper-medium-5s-notimestamps",
+          "median_pitch_hz": 173.9,
+          "exact_matches": 9
+        }
+      },
+      {
+        "id": "Iqi0ix5WGtiSXX9VDZB4",
+        "name": "Helen Sun",
+        "gender": "female",
+        "age": "middle_aged",
+        "accent": "standard",
+        "category": "professional",
+        "clones": 6460,
+        "usage": 14486046,
+        "score": {
+          "pinyin_matches": 8,
+          "total": 20,
+          "engine": "whisper-medium-5s-notimestamps",
+          "median_pitch_hz": 183.9,
+          "exact_matches": 7
+        }
+      },
+      {
+        "id": "4AfodMgwXps9oZFhHzoj",
+        "name": "Yun",
+        "gender": "female",
+        "age": "middle_aged",
+        "accent": "beijing mandarin",
+        "category": "high_quality",
+        "clones": 2014,
+        "usage": 7017745,
+        "score": {
+          "pinyin_matches": 9,
+          "total": 20,
+          "engine": "whisper-medium-5s-notimestamps",
+          "median_pitch_hz": 186,
+          "exact_matches": 9
+        }
+      }
+    ]
+  },
+  "roles": {
+    "olderMan": "WuLq5z7nEcrhppO0ZQJw",
+    "youngMan": "pTOe8BQRdydOEIgv0wFL",
+    "olderWoman": "4AfodMgwXps9oZFhHzoj",
+    "youngWoman": "5qr5FEpvZGzmVOPBS55W"
+  },
+  "cast": [
+    {
+      "role": "olderMan",
+      "id": "WuLq5z7nEcrhppO0ZQJw",
+      "name": "Martin Li",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "standard",
+      "category": "high_quality",
+      "clones": 40255,
+      "usage": 55954587,
+      "score": {
+        "pinyin_matches": 11,
+        "total": 20,
+        "engine": "whisper-medium-5s-notimestamps",
+        "median_pitch_hz": 108.8,
+        "exact_matches": 10
+      },
+      "full_sprite": {
+        "checked": 293,
+        "total": 293,
+        "exact_matches": 191,
+        "pinyin_matches": 188,
+        "needs_review": 178,
+        "first_pass_pinyin_matches": 182
+      }
+    },
+    {
+      "role": "youngMan",
+      "id": "pTOe8BQRdydOEIgv0wFL",
+      "name": "LiuPing",
+      "gender": "male",
+      "age": "young",
+      "accent": "beijing mandarin",
+      "category": "professional",
+      "clones": 11228,
+      "usage": 19520709,
+      "score": {
+        "pinyin_matches": 12,
+        "total": 20,
+        "engine": "whisper-medium-5s-notimestamps",
+        "median_pitch_hz": 111.1,
+        "exact_matches": 12
+      },
+      "full_sprite": {
+        "checked": 293,
+        "total": 293,
+        "exact_matches": 189,
+        "pinyin_matches": 185,
+        "needs_review": 172,
+        "first_pass_pinyin_matches": 187
+      }
+    },
+    {
+      "role": "olderWoman",
+      "id": "4AfodMgwXps9oZFhHzoj",
+      "name": "Yun",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "beijing mandarin",
+      "category": "high_quality",
+      "clones": 2014,
+      "usage": 7017745,
+      "score": {
+        "pinyin_matches": 9,
+        "total": 20,
+        "engine": "whisper-medium-5s-notimestamps",
+        "median_pitch_hz": 186,
+        "exact_matches": 9
+      },
+      "full_sprite": {
+        "checked": 293,
+        "total": 293,
+        "exact_matches": 180,
+        "pinyin_matches": 180,
+        "needs_review": 182,
+        "first_pass_pinyin_matches": 175
+      }
+    },
+    {
+      "role": "youngWoman",
+      "id": "5qr5FEpvZGzmVOPBS55W",
+      "name": "Zi Yue",
+      "gender": "female",
+      "age": "young",
+      "accent": "standard",
+      "category": "high_quality",
+      "clones": 6029,
+      "usage": 7732242,
+      "score": {
+        "pinyin_matches": 9,
+        "total": 20,
+        "engine": "whisper-medium-5s-notimestamps",
+        "median_pitch_hz": 173.9,
+        "exact_matches": 9
+      },
+      "full_sprite": {
+        "checked": 293,
+        "total": 293,
+        "exact_matches": 175,
+        "pinyin_matches": 183,
+        "needs_review": 179,
+        "first_pass_pinyin_matches": 166
+      }
+    }
+  ],
+  "qa": {
+    "method": "Every packed slice transcribed with local faster-whisper medium (Chinese, beam 5, no prompt); pinyin compared with course readings and sandhi.",
+    "review": "audio/qa/doubtful.json",
+    "note": "Single-syllable recognizer output and pinyin cannot prove the spoken tone."
+  }
+}

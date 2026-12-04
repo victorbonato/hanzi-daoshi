@@ -1,0 +1,97 @@
+{
+  "model": "eleven_v4",
+  "words": [
+    "大",
+    "了",
+    "好",
+    "分",
+    "少",
+    "看",
+    "只",
+    "的",
+    "要",
+    "还",
+    "和",
+    "都",
+    "买",
+    "卖",
+    "妈",
+    "马",
+    "一",
+    "是",
+    "水",
+    "人"
+  ],
+  "voices": [
+    {
+      "id": "WuLq5z7nEcrhppO0ZQJw",
+      "name": "Martin Li",
+      "gender": "male",
+      "age": "middle_aged",
+      "accent": "standard",
+      "category": "high_quality",
+      "clones": 40255,
+      "usage": 55954587
+    },
+    {
+      "id": "MI36FIkp9wRP7cpWKPTl",
+      "name": "Evan Zhao",
+      "gender": "male",
+      "age": "young",
+      "accent": "beijing mandarin",
+      "category": "high_quality",
+      "clones": 36145,
+      "usage": 82968207
+    },
+    {
+      "id": "pTOe8BQRdydOEIgv0wFL",
+      "name": "LiuPing",
+      "gender": "male",
+      "age": "young",
+      "accent": "beijing mandarin",
+      "category": "professional",
+      "clones": 11228,
+      "usage": 19520709
+    },
+    {
+      "id": "ByhETIclHirOlWnWKhHc",
+      "name": "Shan Shan",
+      "gender": "female",
+      "age": "young",
+      "accent": "beijing mandarin",
+      "category": "professional",
+      "clones": 25121,
+      "usage": 101797922
+    },
+    {
+      "id": "5qr5FEpvZGzmVOPBS55W",
+      "name": "Zi Yue",
+      "gender": "female",
+      "age": "young",
+      "accent": "standard",
+      "category": "high_quality",
+      "clones": 6029,
+      "usage": 7732242
+    },
+    {
+      "id": "Iqi0ix5WGtiSXX9VDZB4",
+      "name": "Helen Sun",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "standard",
+      "category": "professional",
+      "clones": 6460,
+      "usage": 14486046
+    },
+    {
+      "id": "4AfodMgwXps9oZFhHzoj",
+      "name": "Yun",
+      "gender": "female",
+      "age": "middle_aged",
+      "accent": "beijing mandarin",
+      "category": "high_quality",
+      "clones": 2014,
+      "usage": 7017745
+    }
+  ]
+}

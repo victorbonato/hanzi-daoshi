@@ -1,0 +1,11 @@
+Create one image with your image generation tool and save it as sheet-c.png in the working directory. Do not create or change any other file. Do not write any text, letters, numbers or Chinese characters anywhere in the image. Match the style of the attached reference image: traditional Chinese shadow-puppet (piying) props in the Shaanxi manner, flat carved leather with bold black outlines, dense lacy openwork patterns and translucent dyed colours (red, orange, yellow, green, blue, ochre).
+
+A PNG, landscape 3:2 (for example 1536x1024). Six separate shadow-puppet props on a PURE WHITE background (#FFFFFF), arranged in two rows with wide white space between them: no two props touch or overlap, and each is drawn large to fill its own area. Each prop is one piece of carved leather: any steam, rain, sparks or snowflakes are joined to it by thin carved strands, not floating loose. The props:
+1) a small thatched cottage with a thick straw roof, mud-brick walls, a little wooden door and one round window glowing warm yellow with lamplight;
+2) a larger Chinese house with a grey curved tiled roof and upturned eaves, red wooden pillars and carved lattice doors (no glowing window, clearly different from the cottage);
+3) a traditional wooden bed seen from the side, with a low carved headboard and footboard, a folded quilt and a pillow on it;
+4) a square wooden table seen from the side, four legs and a carved apron, nothing on it;
+5) a wooden armchair seen in three-quarter view, with a tall curved back and arms;
+6) a market stall: a wooden stand under a striped cloth awning, piled with vegetables, fruit, buns and a fish.
+
+Flat, front-on or side view, no rods, no people, no shadows, no ground line, no background scenery, nothing else.

@@ -1,0 +1,14 @@
+Hanzi Daoshi
+Copyright (c) 2026 Victor Bonato
+
+Hanzi Daoshi is free to play, study, change and share, but not to sell or to use commercially.
+
+- Code (everything in src/, pixel/src/, scheduler/, theatre/*.js and *.py, tools/, build.mjs): PolyForm Noncommercial License 1.0.0, in LICENSES/PolyForm-Noncommercial-1.0.0.md.
+
+  Required Notice: Copyright (c) 2026 Victor Bonato (https://github.com/victorbonato/hanzi-daoshi)
+
+- Everything else made for this project (art, voice clips, sound, texts, glosses, teaching lines, stage lists and other data written for the game): Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, in LICENSES/CC-BY-NC-SA-4.0.txt. Credit: "Hanzi Daoshi by Victor Bonato".
+
+Parts that come from other projects (CC-CEDICT, Make Me a Hanzi, the hsk30 lists and the fonts) keep their own licenses, which this license does not replace. NOTICE.md lists them, what they are used for and where their license texts are.
+
+The name "Hanzi Daoshi" and its logo are not licensed: a fork or a modified version must use another name.

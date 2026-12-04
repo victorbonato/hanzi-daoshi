@@ -1,0 +1,6655 @@
+{
+  "一": {
+    "text": "咦",
+    "expected_pinyin": [
+      "yi1"
+    ],
+    "spoken_pinyin": [
+      "yi1"
+    ],
+    "transcript_pinyin": [
+      "yi2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.301,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.86475,
+    "clipped_samples": 0,
+    "sha256": "f94f6bafb9b97051441a5f6666dc80fd0ab3821951b05b1d79ba24f38f12b847"
+  },
+  "一下": {
+    "text": "试一下",
+    "expected_pinyin": [
+      "yi1",
+      "xia4"
+    ],
+    "spoken_pinyin": [
+      "yi2",
+      "xia4"
+    ],
+    "transcript_pinyin": [
+      "shi4",
+      "yi1",
+      "xia4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.51,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.013,
+    "peak": 0.58783,
+    "clipped_samples": 0,
+    "sha256": "e910a162b5103706e40dd1b58223d80f815362a1edcae39d0db6392388f469a3"
+  },
+  "一些": {
+    "text": "一些",
+    "expected_pinyin": [
+      "yi1",
+      "xie1"
+    ],
+    "spoken_pinyin": [
+      "yi4",
+      "xie1"
+    ],
+    "transcript_pinyin": [
+      "yi1",
+      "xie1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.41043,
+    "clipped_samples": 0,
+    "sha256": "9fcfb639c79527bba49297fe0c6a689820b00efd9f820777f17a7b7dd78ad10c"
+  },
+  "一半": {
+    "text": "一半",
+    "expected_pinyin": [
+      "yi1",
+      "ban4"
+    ],
+    "spoken_pinyin": [
+      "yi2",
+      "ban4"
+    ],
+    "transcript_pinyin": [
+      "yi2",
+      "ban4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.5,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.64737,
+    "clipped_samples": 0,
+    "sha256": "1c554d52a2c090afff3e0728b9573d6fae5ebb62151ef37bad4065c1607d36e1"
+  },
+  "一点儿": {
+    "text": "MTR",
+    "expected_pinyin": [
+      "yi1",
+      "dian3",
+      "r5"
+    ],
+    "spoken_pinyin": [
+      "yi4",
+      "dian3",
+      "r5"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.501,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.63773,
+    "clipped_samples": 0,
+    "sha256": "9b7b254b1d8e256181126bc1d6204ae591df8a0e17b5ed41d77076034dc97d10"
+  },
+  "七": {
+    "text": "七七",
+    "expected_pinyin": [
+      "qi1"
+    ],
+    "spoken_pinyin": [
+      "qi1"
+    ],
+    "transcript_pinyin": [
+      "qi1",
+      "qi1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.46,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.016,
+    "peak": 0.42987,
+    "clipped_samples": 0,
+    "sha256": "c6140a238ae1c973427da4fd6999c2015ad14cf755a7ed1bb1227146cdb21774"
+  },
+  "三": {
+    "text": "你",
+    "expected_pinyin": [
+      "san1"
+    ],
+    "spoken_pinyin": [
+      "san1"
+    ],
+    "transcript_pinyin": [
+      "ni3"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.459,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.67722,
+    "clipped_samples": 0,
+    "sha256": "662e4563a2a699b52570e405624b4d63b20bb84b1b0b44358537cefaaff2d0fc"
+  },
+  "上": {
+    "text": "上",
+    "expected_pinyin": [
+      "shang4"
+    ],
+    "spoken_pinyin": [
+      "shang4"
+    ],
+    "transcript_pinyin": [
+      "shang4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.72238,
+    "clipped_samples": 0,
+    "sha256": "64a348159abd375199aca067c650b27186302885d0d12247d413301891b45c32"
+  },
+  "上午": {
+    "text": "上午",
+    "expected_pinyin": [
+      "shang4",
+      "wu3"
+    ],
+    "spoken_pinyin": [
+      "shang4",
+      "wu3"
+    ],
+    "transcript_pinyin": [
+      "shang4",
+      "wu3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.622,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.70306,
+    "clipped_samples": 0,
+    "sha256": "a3918c7e8d37f363fb2426334ee593a9b15ce32013ffce2dd96ec89a8b444d71"
+  },
+  "上学": {
+    "text": "上学",
+    "expected_pinyin": [
+      "shang4",
+      "xue2"
+    ],
+    "spoken_pinyin": [
+      "shang4",
+      "xue2"
+    ],
+    "transcript_pinyin": [
+      "shang4",
+      "xue2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.707,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.80734,
+    "clipped_samples": 0,
+    "sha256": "adacc86e431fdcc60ba0b198d941994830dd48339fb393ecb4391eaf10b1433d"
+  },
+  "上班": {
+    "text": "上班",
+    "expected_pinyin": [
+      "shang4",
+      "ban1"
+    ],
+    "spoken_pinyin": [
+      "shang4",
+      "ban1"
+    ],
+    "transcript_pinyin": [
+      "shang4",
+      "ban1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.669,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.76663,
+    "clipped_samples": 0,
+    "sha256": "9bb11e1f8ecb17677a455ecb98b159e024ed65430c0d723e61bd8534a950e40f"
+  },
+  "上课": {
+    "text": "上课",
+    "expected_pinyin": [
+      "shang4",
+      "ke4"
+    ],
+    "spoken_pinyin": [
+      "shang4",
+      "ke4"
+    ],
+    "transcript_pinyin": [
+      "shang4",
+      "ke4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.829,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.016,
+    "peak": 0.80542,
+    "clipped_samples": 0,
+    "sha256": "7c877dfbf9889ecece82324dc833f3f6eacd5beea97517e37038f3d8dc84e584"
+  },
+  "下": {
+    "text": "下",
+    "expected_pinyin": [
+      "xia4"
+    ],
+    "spoken_pinyin": [
+      "xia4"
+    ],
+    "transcript_pinyin": [
+      "xia4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.66345,
+    "clipped_samples": 0,
+    "sha256": "d26558321130d52eaf1211715717e76cff78dfc8a8322f7bc2fc02deb67638cf"
+  },
+  "下午": {
+    "text": "下午",
+    "expected_pinyin": [
+      "xia4",
+      "wu3"
+    ],
+    "spoken_pinyin": [
+      "xia4",
+      "wu3"
+    ],
+    "transcript_pinyin": [
+      "xia4",
+      "wu3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.76257,
+    "clipped_samples": 0,
+    "sha256": "4948432ecf99a1ee447559d2f5e561318903b1ac092cc832f3882de5e093e108"
+  },
+  "下班": {
+    "text": "下班",
+    "expected_pinyin": [
+      "xia4",
+      "ban1"
+    ],
+    "spoken_pinyin": [
+      "xia4",
+      "ban1"
+    ],
+    "transcript_pinyin": [
+      "xia4",
+      "ban1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.613,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.71405,
+    "clipped_samples": 0,
+    "sha256": "c2452a051197a4f7cd99151a67cb44e50d61893642b301b6304ee486b51f3f30"
+  },
+  "下课": {
+    "text": "下课",
+    "expected_pinyin": [
+      "xia4",
+      "ke4"
+    ],
+    "spoken_pinyin": [
+      "xia4",
+      "ke4"
+    ],
+    "transcript_pinyin": [
+      "xia4",
+      "ke4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.60077,
+    "clipped_samples": 0,
+    "sha256": "0ded5439b0e42002c558cd091edb62e0f1352a5ff4dbfcfd63749e83bb51df46"
+  },
+  "下雨": {
+    "text": "下雨",
+    "expected_pinyin": [
+      "xia4",
+      "yu3"
+    ],
+    "spoken_pinyin": [
+      "xia4",
+      "yu3"
+    ],
+    "transcript_pinyin": [
+      "xia4",
+      "yu3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.835,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.79901,
+    "clipped_samples": 0,
+    "sha256": "fa678efbd3a82422f6a0444de0c77d6ce291587949677e2802aec18b461f634b"
+  },
+  "不": {
+    "text": "铺",
+    "expected_pinyin": [
+      "bu4"
+    ],
+    "spoken_pinyin": [
+      "bu4"
+    ],
+    "transcript_pinyin": [
+      "pu4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.506,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.74896,
+    "clipped_samples": 0,
+    "sha256": "3fa5a1f3bfb65ec9a16cf959d5aba08b4ff9e192c7aa0295ca0d0d2ef7b97727"
+  },
+  "不客气": {
+    "text": "不客气",
+    "expected_pinyin": [
+      "bu4",
+      "ke4",
+      "qi5"
+    ],
+    "spoken_pinyin": [
+      "bu2",
+      "ke4",
+      "qi5"
+    ],
+    "transcript_pinyin": [
+      "bu2",
+      "ke4",
+      "qi4"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.649,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.56799,
+    "clipped_samples": 0,
+    "sha256": "92784aa5f02837f2124139a4c84edfeae1c82bb1d2315b7e7963f46744189761"
+  },
+  "不要": {
+    "text": "不要",
+    "expected_pinyin": [
+      "bu4",
+      "yao4"
+    ],
+    "spoken_pinyin": [
+      "bu2",
+      "yao4"
+    ],
+    "transcript_pinyin": [
+      "bu2",
+      "yao4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.455,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.53632,
+    "clipped_samples": 0,
+    "sha256": "9c9ef1f8a66b5eb8152cb4d2e0fe1941ba9b2ab4c816f4ae05e0bd6a0b7cfecc"
+  },
+  "东西": {
+    "text": "东西",
+    "expected_pinyin": [
+      "dong1",
+      "xi5"
+    ],
+    "spoken_pinyin": [
+      "dong1",
+      "xi5"
+    ],
+    "transcript_pinyin": [
+      "dong1",
+      "xi1"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.578,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.76892,
+    "clipped_samples": 0,
+    "sha256": "ab33282caacd78763bcfbc87f1ff0a496d0a70480b3ebd0a49064af86d25c1c1"
+  },
+  "两": {
+    "text": "量",
+    "expected_pinyin": [
+      "liang3"
+    ],
+    "spoken_pinyin": [
+      "liang3"
+    ],
+    "transcript_pinyin": [
+      "liang4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.478,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.56833,
+    "clipped_samples": 0,
+    "sha256": "54f978b0066d6843b2195ac4d641dbcc87f25c9e273f767f344d44ab2de58770"
+  },
+  "个": {
+    "text": "各个",
+    "expected_pinyin": [
+      "ge4"
+    ],
+    "spoken_pinyin": [
+      "ge4"
+    ],
+    "transcript_pinyin": [
+      "ge4",
+      "ge4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.301,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.7876,
+    "clipped_samples": 0,
+    "sha256": "03331e0e315bf4968103c1b723db91cd5234c67c2005c8c471f27566853d80f5"
+  },
+  "中午": {
+    "text": "中午",
+    "expected_pinyin": [
+      "zhong1",
+      "wu3"
+    ],
+    "spoken_pinyin": [
+      "zhong1",
+      "wu3"
+    ],
+    "transcript_pinyin": [
+      "zhong1",
+      "wu3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.559,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.79459,
+    "clipped_samples": 0,
+    "sha256": "116da30b823ceafb12cd36b07d54163c09ac57667f7a98badc82ef4a7c8f44a9"
+  },
+  "中国": {
+    "text": "中国",
+    "expected_pinyin": [
+      "zhong1",
+      "guo2"
+    ],
+    "spoken_pinyin": [
+      "zhong1",
+      "guo2"
+    ],
+    "transcript_pinyin": [
+      "zhong1",
+      "guo2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.828,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.77612,
+    "clipped_samples": 0,
+    "sha256": "cb42094ceedc41eff4626b48c1ef11783aac46a3531823698b97218b92b72250"
+  },
+  "中学": {
+    "text": "中学",
+    "expected_pinyin": [
+      "zhong1",
+      "xue2"
+    ],
+    "spoken_pinyin": [
+      "zhong1",
+      "xue2"
+    ],
+    "transcript_pinyin": [
+      "zhong1",
+      "xue2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.639,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.75134,
+    "clipped_samples": 0,
+    "sha256": "256e04790bb6c79330c361ee0438550db731b789ddccd31e85ec54969cae9092"
+  },
+  "中学生": {
+    "text": "中学生",
+    "expected_pinyin": [
+      "zhong1",
+      "xue2",
+      "sheng1"
+    ],
+    "spoken_pinyin": [
+      "zhong1",
+      "xue2",
+      "sheng1"
+    ],
+    "transcript_pinyin": [
+      "zhong1",
+      "xue2",
+      "sheng1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.812,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.73584,
+    "clipped_samples": 0,
+    "sha256": "b359b3b74f71cf46990ca7ec2efd7da90a5f75d9c8044f2d6d6e2f6f476dba1f"
+  },
+  "中文": {
+    "text": "中文",
+    "expected_pinyin": [
+      "zhong1",
+      "wen2"
+    ],
+    "spoken_pinyin": [
+      "zhong1",
+      "wen2"
+    ],
+    "transcript_pinyin": [
+      "zhong1",
+      "wen2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.812,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.72971,
+    "clipped_samples": 0,
+    "sha256": "fe42eec7779938b0c09d32cf2a3534ca0cbab140b88eff2ad455bbd692d76e36"
+  },
+  "九": {
+    "text": "秀",
+    "expected_pinyin": [
+      "jiu3"
+    ],
+    "spoken_pinyin": [
+      "jiu3"
+    ],
+    "transcript_pinyin": [
+      "xiu4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.417,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.61584,
+    "clipped_samples": 0,
+    "sha256": "7a01e9ebaafcab52e9847062074701b792a345ae9a391913b8a1c80eac64bee7"
+  },
+  "也": {
+    "text": "Yeah",
+    "expected_pinyin": [
+      "ye3"
+    ],
+    "spoken_pinyin": [
+      "ye3"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.74899,
+    "clipped_samples": 0,
+    "sha256": "790356d183f4b920c479bb8814a95235c54d9cc409abdc0071eaa063692e8bf3"
+  },
+  "书": {
+    "text": "书",
+    "expected_pinyin": [
+      "shu1"
+    ],
+    "spoken_pinyin": [
+      "shu1"
+    ],
+    "transcript_pinyin": [
+      "shu1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.463,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.48291,
+    "clipped_samples": 0,
+    "sha256": "e8ee3c0316bab9f702a2c7ec50e6010a9a28b3b94151565d9a2ca06e4ff00a58"
+  },
+  "书店": {
+    "text": "书店",
+    "expected_pinyin": [
+      "shu1",
+      "dian4"
+    ],
+    "spoken_pinyin": [
+      "shu1",
+      "dian4"
+    ],
+    "transcript_pinyin": [
+      "shu1",
+      "dian4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.55185,
+    "clipped_samples": 0,
+    "sha256": "53eac7d3c3d22db04165f0e9f571a35dbb4b14666f00ab6ded543ee2c67c5390"
+  },
+  "买": {
+    "text": "my",
+    "expected_pinyin": [
+      "mai3"
+    ],
+    "spoken_pinyin": [
+      "mai3"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.694,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.74713,
+    "clipped_samples": 0,
+    "sha256": "d39081786bfee503302d5884c6324596e2581b0f9cbbf4eef8bdce7b4adfb1a8"
+  },
+  "了": {
+    "text": "辣",
+    "expected_pinyin": [
+      "le5"
+    ],
+    "spoken_pinyin": [
+      "le5"
+    ],
+    "transcript_pinyin": [
+      "la4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.284,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.77341,
+    "clipped_samples": 0,
+    "sha256": "bf84a1fb587a720828905e0bb316af7a3f0a1689138649ac8b1b8eea496ded0d"
+  },
+  "事": {
+    "text": "是",
+    "expected_pinyin": [
+      "shi4"
+    ],
+    "spoken_pinyin": [
+      "shi4"
+    ],
+    "transcript_pinyin": [
+      "shi4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.463,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.51584,
+    "clipped_samples": 0,
+    "sha256": "3c1cbba39daeb061f9fd2629765a7c2dec23fe4605f974d987193ef1f57328f5"
+  },
+  "二": {
+    "text": "R",
+    "expected_pinyin": [
+      "er4"
+    ],
+    "spoken_pinyin": [
+      "er4"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.324,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.79544,
+    "clipped_samples": 0,
+    "sha256": "2e4506ae2b15afb6400edcdb2a597b0706aeca9f2c12fd8027c928f92d185b89"
+  },
+  "五": {
+    "text": "嗯",
+    "expected_pinyin": [
+      "wu3"
+    ],
+    "spoken_pinyin": [
+      "wu3"
+    ],
+    "transcript_pinyin": [
+      "n2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.394,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.77689,
+    "clipped_samples": 0,
+    "sha256": "14528716c48e307c971c338166c18c6bda0f3ddf80034a2792b6cf24d49c66c1"
+  },
+  "些": {
+    "text": "鮮",
+    "expected_pinyin": [
+      "xie1"
+    ],
+    "spoken_pinyin": [
+      "xie1"
+    ],
+    "transcript_pinyin": [
+      "xian1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.487,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.4313,
+    "clipped_samples": 0,
+    "sha256": "58eb1a2a388a5a4b836e833cf72f92c7d3b46c3f0c4ef9cf95a4c1719410a882"
+  },
+  "人": {
+    "text": "人",
+    "expected_pinyin": [
+      "ren2"
+    ],
+    "spoken_pinyin": [
+      "ren2"
+    ],
+    "transcript_pinyin": [
+      "ren2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.485,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.67874,
+    "clipped_samples": 0,
+    "sha256": "2e2846e7c817e71a2c0af2844a7cefbdfb552d51064e485cc63b8a4a0475d58d"
+  },
+  "什么": {
+    "text": "什么?",
+    "expected_pinyin": [
+      "shen2",
+      "me5"
+    ],
+    "spoken_pinyin": [
+      "shen2",
+      "me5"
+    ],
+    "transcript_pinyin": [
+      "shen2",
+      "me5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.5535,
+    "clipped_samples": 0,
+    "sha256": "3911ab14d6d5b752241bd4c8d5c20807988d97519278bf1d55a275ef209412d7"
+  },
+  "今天": {
+    "text": "今天",
+    "expected_pinyin": [
+      "jin1",
+      "tian1"
+    ],
+    "spoken_pinyin": [
+      "jin1",
+      "tian1"
+    ],
+    "transcript_pinyin": [
+      "jin1",
+      "tian1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.742,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.5416,
+    "clipped_samples": 0,
+    "sha256": "9c2a11661b737add01944b071368672bc8d7e9004a8588f93714e3331fa53c92"
+  },
+  "今年": {
+    "text": "今年",
+    "expected_pinyin": [
+      "jin1",
+      "nian2"
+    ],
+    "spoken_pinyin": [
+      "jin1",
+      "nian2"
+    ],
+    "transcript_pinyin": [
+      "jin1",
+      "nian2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.54498,
+    "clipped_samples": 0,
+    "sha256": "efb2550c632ec83a9315f489bab88bf2f7a9ad55ac01d84da581877e9691b5f6"
+  },
+  "他": {
+    "text": "他",
+    "expected_pinyin": [
+      "ta1"
+    ],
+    "spoken_pinyin": [
+      "ta1"
+    ],
+    "transcript_pinyin": [
+      "ta1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.405,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.58749,
+    "clipped_samples": 0,
+    "sha256": "3acd55ce13f7fb871b3085f0efa76893aeca397ace729b4913c73ee006e53e33"
+  },
+  "他们": {
+    "text": "他们",
+    "expected_pinyin": [
+      "ta1",
+      "men5"
+    ],
+    "spoken_pinyin": [
+      "ta1",
+      "men5"
+    ],
+    "transcript_pinyin": [
+      "ta1",
+      "men5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.60196,
+    "clipped_samples": 0,
+    "sha256": "b222102a13f8135490da6147d48a6fb3086b10b1200e443c9176b96a3add10c4"
+  },
+  "们": {
+    "text": "MEN",
+    "expected_pinyin": [
+      "men5"
+    ],
+    "spoken_pinyin": [
+      "men5"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.446,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.0,
+    "peak": 0.54486,
+    "clipped_samples": 0,
+    "sha256": "e44425c1dffdfdee849a0f3f28859ea88f7b96cd01fc99287a61b0dfbba9add0"
+  },
+  "件": {
+    "text": "键",
+    "expected_pinyin": [
+      "jian4"
+    ],
+    "spoken_pinyin": [
+      "jian4"
+    ],
+    "transcript_pinyin": [
+      "jian4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.431,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.60986,
+    "clipped_samples": 0,
+    "sha256": "c5ee763b13843a190f97dc88479a1836be7f4ce716d5f0b3aba5946f5797f0ee"
+  },
+  "休息": {
+    "text": "休息",
+    "expected_pinyin": [
+      "xiu1",
+      "xi5"
+    ],
+    "spoken_pinyin": [
+      "xiu1",
+      "xi5"
+    ],
+    "transcript_pinyin": [
+      "xiu1",
+      "xi1"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.596,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.56393,
+    "clipped_samples": 0,
+    "sha256": "775f3c5901fbc18146abdf85f41cb47e001b81ed1b5260822a98e63a1ba3a996"
+  },
+  "会": {
+    "text": "会",
+    "expected_pinyin": [
+      "hui4"
+    ],
+    "spoken_pinyin": [
+      "hui4"
+    ],
+    "transcript_pinyin": [
+      "hui4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.365,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.79517,
+    "clipped_samples": 0,
+    "sha256": "9396bf59f297ad629c0530ba6282e5820c28b414eb7d765d4e2ac4002b9760bb"
+  },
+  "住": {
+    "text": "处处",
+    "expected_pinyin": [
+      "zhu4"
+    ],
+    "spoken_pinyin": [
+      "zhu4"
+    ],
+    "transcript_pinyin": [
+      "chu4",
+      "chu4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.347,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.74762,
+    "clipped_samples": 0,
+    "sha256": "8b3b8ebc4f347634758a4a7bec55526bebcc15a58f04b4181af16dadab1ac013"
+  },
+  "你": {
+    "text": "你",
+    "expected_pinyin": [
+      "ni3"
+    ],
+    "spoken_pinyin": [
+      "ni3"
+    ],
+    "transcript_pinyin": [
+      "ni3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.759,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.62277,
+    "clipped_samples": 0,
+    "sha256": "ea3f6083abce2489e9dfb688abac01fd92174e7834a82829ef00a1d70ee581eb"
+  },
+  "你们": {
+    "text": "你们",
+    "expected_pinyin": [
+      "ni3",
+      "men5"
+    ],
+    "spoken_pinyin": [
+      "ni3",
+      "men5"
+    ],
+    "transcript_pinyin": [
+      "ni3",
+      "men5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.487,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.39191,
+    "clipped_samples": 0,
+    "sha256": "b4e41886a1e73340696cb37ab5f0c822145e7fa4e8597900a5d13890ba5b64e4"
+  },
+  "你好": {
+    "text": "你好!",
+    "expected_pinyin": [
+      "ni3",
+      "hao3"
+    ],
+    "spoken_pinyin": [
+      "ni2",
+      "hao3"
+    ],
+    "transcript_pinyin": [
+      "ni3",
+      "hao3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.742,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.63428,
+    "clipped_samples": 0,
+    "sha256": "8616c5638553973fbe22014f54fa768b5e386c95086ee8f6a33fb7dd0fe3f51c"
+  },
+  "便宜": {
+    "text": "便宜",
+    "expected_pinyin": [
+      "pian2",
+      "yi5"
+    ],
+    "spoken_pinyin": [
+      "pian2",
+      "yi5"
+    ],
+    "transcript_pinyin": [
+      "pian2",
+      "yi5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.649,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.59119,
+    "clipped_samples": 0,
+    "sha256": "caea77b4c8d8503a9cc03efa9c889e4318241c201d519be1d38987658912cc43"
+  },
+  "做": {
+    "text": "做",
+    "expected_pinyin": [
+      "zuo4"
+    ],
+    "spoken_pinyin": [
+      "zuo4"
+    ],
+    "transcript_pinyin": [
+      "zuo4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.369,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.013,
+    "peak": 0.78821,
+    "clipped_samples": 0,
+    "sha256": "776adcc2971ff6f0b1bae47882ec4336824ecf728f4291475e273e3ce1de0495"
+  },
+  "做饭": {
+    "text": "做饭",
+    "expected_pinyin": [
+      "zuo4",
+      "fan4"
+    ],
+    "spoken_pinyin": [
+      "zuo4",
+      "fan4"
+    ],
+    "transcript_pinyin": [
+      "zuo4",
+      "fan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.595,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.68622,
+    "clipped_samples": 0,
+    "sha256": "5113eec92b08ce413e4b9ff66b6e49403d0a8bffda0d3cf0cafb242ab357cb36"
+  },
+  "儿子": {
+    "text": "儿子",
+    "expected_pinyin": [
+      "er2",
+      "zi5"
+    ],
+    "spoken_pinyin": [
+      "er2",
+      "zi5"
+    ],
+    "transcript_pinyin": [
+      "er2",
+      "zi5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.518,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.75598,
+    "clipped_samples": 0,
+    "sha256": "809cb1dcb2fc0d0daaf163ab05a9a2743a2cad743ddc7e81f05711d7d1ad5e2d"
+  },
+  "元": {
+    "text": "圓",
+    "expected_pinyin": [
+      "yuan2"
+    ],
+    "spoken_pinyin": [
+      "yuan2"
+    ],
+    "transcript_pinyin": [
+      "yuan2"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.425,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.50787,
+    "clipped_samples": 0,
+    "sha256": "189566ef631cde61cb13f92f68105c0fe8d37ca467c24565d104cf84f5373654"
+  },
+  "先生": {
+    "text": "先生",
+    "expected_pinyin": [
+      "xian1",
+      "sheng5"
+    ],
+    "spoken_pinyin": [
+      "xian1",
+      "sheng5"
+    ],
+    "transcript_pinyin": [
+      "xian1",
+      "sheng1"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.621,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.013,
+    "peak": 0.63583,
+    "clipped_samples": 0,
+    "sha256": "a7f4f001652f05144e774bdbf395cfa66aace697f2cc224d7a5028d0ad08dc09"
+  },
+  "八": {
+    "text": "八",
+    "expected_pinyin": [
+      "ba1"
+    ],
+    "spoken_pinyin": [
+      "ba1"
+    ],
+    "transcript_pinyin": [
+      "ba1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.574,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.0,
+    "peak": 0.73242,
+    "clipped_samples": 0,
+    "sha256": "b021b36dc716d2135c63a955f603428b205eafef7ff1f8618f4fd7908a662839"
+  },
+  "公司": {
+    "text": "公司",
+    "expected_pinyin": [
+      "gong1",
+      "si1"
+    ],
+    "spoken_pinyin": [
+      "gong1",
+      "si1"
+    ],
+    "transcript_pinyin": [
+      "gong1",
+      "si1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.625,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.785,
+    "clipped_samples": 0,
+    "sha256": "d8871b24a08f7e2aa41c9a3dfd64e568bf94bd971df7bdcf5345da4abb498262"
+  },
+  "六": {
+    "text": "六",
+    "expected_pinyin": [
+      "liu4"
+    ],
+    "spoken_pinyin": [
+      "liu4"
+    ],
+    "transcript_pinyin": [
+      "liu4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.391,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.78885,
+    "clipped_samples": 0,
+    "sha256": "5b0904e4dff0ea7c69afb3d1ca6d8e58a096f69ff7fa4bf723c3da8ff537ff82"
+  },
+  "再": {
+    "text": "再",
+    "expected_pinyin": [
+      "zai4"
+    ],
+    "spoken_pinyin": [
+      "zai4"
+    ],
+    "transcript_pinyin": [
+      "zai4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.347,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.75137,
+    "clipped_samples": 0,
+    "sha256": "3b5a3c0fc906f241b882c4606cea04b2530a69264d4f0c24eb23d913b34fa8f8"
+  },
+  "再见": {
+    "text": "再見",
+    "expected_pinyin": [
+      "zai4",
+      "jian4"
+    ],
+    "spoken_pinyin": [
+      "zai4",
+      "jian4"
+    ],
+    "transcript_pinyin": [
+      "zai4",
+      "jian4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.493,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.5134,
+    "clipped_samples": 0,
+    "sha256": "25f5ffbf64fce3903f012bed82563abeeefe55687d3c8d7c97d53b6a8088f9cb"
+  },
+  "写": {
+    "text": "谢谢",
+    "expected_pinyin": [
+      "xie3"
+    ],
+    "spoken_pinyin": [
+      "xie3"
+    ],
+    "transcript_pinyin": [
+      "xie4",
+      "xie4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.487,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.44534,
+    "clipped_samples": 0,
+    "sha256": "c3f68016aeac2b3a35b8837bac33279f7dff7fe23e8a94102b4ce13ff3824bc5"
+  },
+  "冷": {
+    "text": "冷",
+    "expected_pinyin": [
+      "leng3"
+    ],
+    "spoken_pinyin": [
+      "leng3"
+    ],
+    "transcript_pinyin": [
+      "leng3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.672,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.019,
+    "peak": 0.69357,
+    "clipped_samples": 0,
+    "sha256": "e81d62447d5ae6adcc5aae40ea249514bfab13cdb4644b62ae203f15fb80674f"
+  },
+  "几": {
+    "text": "C",
+    "expected_pinyin": [
+      "ji3"
+    ],
+    "spoken_pinyin": [
+      "ji3"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.394,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.63843,
+    "clipped_samples": 0,
+    "sha256": "6f3cd6c52a21168c03598f207ca6971c0254a19d666473bb792fc590eb8e57de"
+  },
+  "出租车": {
+    "text": "出租车",
+    "expected_pinyin": [
+      "chu1",
+      "zu1",
+      "che1"
+    ],
+    "spoken_pinyin": [
+      "chu1",
+      "zu1",
+      "che1"
+    ],
+    "transcript_pinyin": [
+      "chu1",
+      "zu1",
+      "che1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.79,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.0,
+    "peak": 0.50095,
+    "clipped_samples": 0,
+    "sha256": "8a295fc18913789c30a776767aad8fa495248108214f75fb8b67eb6eb02cffd4"
+  },
+  "分": {
+    "text": "份",
+    "expected_pinyin": [
+      "fen1"
+    ],
+    "spoken_pinyin": [
+      "fen1"
+    ],
+    "transcript_pinyin": [
+      "fen4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.37,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.021,
+    "peak": 0.78757,
+    "clipped_samples": 0,
+    "sha256": "e1fd6ee20a0b7f59e37aa87c0a42a78b3e85b901f451ed1ce50624cd53f95076"
+  },
+  "分钟": {
+    "text": "5分钟",
+    "expected_pinyin": [
+      "fen1",
+      "zhong1"
+    ],
+    "spoken_pinyin": [
+      "fen1",
+      "zhong1"
+    ],
+    "transcript_pinyin": [
+      "fen1",
+      "zhong1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.577,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.67126,
+    "clipped_samples": 0,
+    "sha256": "d645586934a1a4009a2475563b04619416d0e55486c2664d19134968f2960fd5"
+  },
+  "到": {
+    "text": "到",
+    "expected_pinyin": [
+      "dao4"
+    ],
+    "spoken_pinyin": [
+      "dao4"
+    ],
+    "transcript_pinyin": [
+      "dao4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.51,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.77921,
+    "clipped_samples": 0,
+    "sha256": "5d4d362f81d410183867a747fae92265b7bf131bffef0d17ccf8820c7ef1e602"
+  },
+  "前": {
+    "text": "钱",
+    "expected_pinyin": [
+      "qian2"
+    ],
+    "spoken_pinyin": [
+      "qian2"
+    ],
+    "transcript_pinyin": [
+      "qian2"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.478,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.53464,
+    "clipped_samples": 0,
+    "sha256": "ed894e51d3326e76d36da5ca6efd0176b0e831b92f90044d2a88be2b7c43afcb"
+  },
+  "包子": {
+    "text": "包子",
+    "expected_pinyin": [
+      "bao1",
+      "zi5"
+    ],
+    "spoken_pinyin": [
+      "bao1",
+      "zi5"
+    ],
+    "transcript_pinyin": [
+      "bao1",
+      "zi5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.758,
+    "clipped_samples": 0,
+    "sha256": "16460db474901ab83f0ec0e3515123c8306def66f014a01343beb8566001af92"
+  },
+  "医生": {
+    "text": "医生",
+    "expected_pinyin": [
+      "yi1",
+      "sheng1"
+    ],
+    "spoken_pinyin": [
+      "yi1",
+      "sheng1"
+    ],
+    "transcript_pinyin": [
+      "yi1",
+      "sheng1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.556,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.50778,
+    "clipped_samples": 0,
+    "sha256": "09760ab2b9be5cc9978639479e9e97199f770bd49aef0994c312b0a8a9ddf77d"
+  },
+  "医院": {
+    "text": "医院",
+    "expected_pinyin": [
+      "yi1",
+      "yuan4"
+    ],
+    "spoken_pinyin": [
+      "yi1",
+      "yuan4"
+    ],
+    "transcript_pinyin": [
+      "yi1",
+      "yuan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.0,
+    "peak": 0.41107,
+    "clipped_samples": 0,
+    "sha256": "85a699184406fbeec40ca418f0d28e8f8c4bc2ef596b8f89c56ea4d3edde934b"
+  },
+  "十": {
+    "text": "十",
+    "expected_pinyin": [
+      "shi2"
+    ],
+    "spoken_pinyin": [
+      "shi2"
+    ],
+    "transcript_pinyin": [
+      "shi2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.51,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.38672,
+    "clipped_samples": 0,
+    "sha256": "63fe92eb5c249046e9a7a421b2442a7c34e23e179f0ab7c308304d73fe2e0aa9"
+  },
+  "千": {
+    "text": "牵",
+    "expected_pinyin": [
+      "qian1"
+    ],
+    "spoken_pinyin": [
+      "qian1"
+    ],
+    "transcript_pinyin": [
+      "qian1"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.487,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.016,
+    "peak": 0.47437,
+    "clipped_samples": 0,
+    "sha256": "af84ab376722fbdd004231f32a653fc56dce5f778948fa198a566b8b6f5d31a4"
+  },
+  "午饭": {
+    "text": "午饭",
+    "expected_pinyin": [
+      "wu3",
+      "fan4"
+    ],
+    "spoken_pinyin": [
+      "wu3",
+      "fan4"
+    ],
+    "transcript_pinyin": [
+      "wu3",
+      "fan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.623,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.71915,
+    "clipped_samples": 0,
+    "sha256": "ae1ca27b1e4c30736ac8d13db31621c1c8476eb9cc9b461c8b82fde5534790f4"
+  },
+  "半": {
+    "text": "半",
+    "expected_pinyin": [
+      "ban4"
+    ],
+    "spoken_pinyin": [
+      "ban4"
+    ],
+    "transcript_pinyin": [
+      "ban4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.36,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.79413,
+    "clipped_samples": 0,
+    "sha256": "4c8626af6f08e38b0b156112289ab0c2329a52b905337e0a6427136244afaf17"
+  },
+  "卖": {
+    "text": "迈",
+    "expected_pinyin": [
+      "mai4"
+    ],
+    "spoken_pinyin": [
+      "mai4"
+    ],
+    "transcript_pinyin": [
+      "mai4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.37,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.78061,
+    "clipped_samples": 0,
+    "sha256": "b0a8fe2f7b15b01508cc71c62f4061bd26b58811323edb5d5a68b62a3b33b286"
+  },
+  "去": {
+    "text": "去",
+    "expected_pinyin": [
+      "qu4"
+    ],
+    "spoken_pinyin": [
+      "qu4"
+    ],
+    "transcript_pinyin": [
+      "qu4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.55161,
+    "clipped_samples": 0,
+    "sha256": "a42cfdcc0e0178e3c8f5817399f5ca89c6fd998d913cd6f70c21ee5ca0ba6646"
+  },
+  "去年": {
+    "text": "去年",
+    "expected_pinyin": [
+      "qu4",
+      "nian2"
+    ],
+    "spoken_pinyin": [
+      "qu4",
+      "nian2"
+    ],
+    "transcript_pinyin": [
+      "qu4",
+      "nian2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.621,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.016,
+    "peak": 0.59595,
+    "clipped_samples": 0,
+    "sha256": "729519fce0596756501a79ad894d082236a51aaf0a8f78433fe1a3c81d7b54d7"
+  },
+  "口": {
+    "text": "扣",
+    "expected_pinyin": [
+      "kou3"
+    ],
+    "spoken_pinyin": [
+      "kou3"
+    ],
+    "transcript_pinyin": [
+      "kou4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.75452,
+    "clipped_samples": 0,
+    "sha256": "408b7893ea84092e7c7c245c115ec9234e793c5143bb44aa49979313b9adf3e8"
+  },
+  "只": {
+    "text": "是",
+    "expected_pinyin": [
+      "zhi3"
+    ],
+    "spoken_pinyin": [
+      "zhi3"
+    ],
+    "transcript_pinyin": [
+      "shi4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.52704,
+    "clipped_samples": 0,
+    "sha256": "edae19050fa5ce0c48c3dabcbd56174f76dcf8fd5e2c58f401d702fcf3725deb"
+  },
+  "叫": {
+    "text": "笑",
+    "expected_pinyin": [
+      "jiao4"
+    ],
+    "spoken_pinyin": [
+      "jiao4"
+    ],
+    "transcript_pinyin": [
+      "xiao4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.393,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.78751,
+    "clipped_samples": 0,
+    "sha256": "2bdfafa6b8d00997d9955fd3d0a31cec45e33927330aa23c51ec9a32d6412109"
+  },
+  "可以": {
+    "text": "可以",
+    "expected_pinyin": [
+      "ke3",
+      "yi3"
+    ],
+    "spoken_pinyin": [
+      "ke2",
+      "yi3"
+    ],
+    "transcript_pinyin": [
+      "ke3",
+      "yi3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.765,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.70825,
+    "clipped_samples": 0,
+    "sha256": "b5cf0dbebbe9f3f259ed7b086a3931f9e2cdb0c62ef9dce0d4ad04a05cd42721"
+  },
+  "号": {
+    "text": "好",
+    "expected_pinyin": [
+      "hao4"
+    ],
+    "spoken_pinyin": [
+      "hao4"
+    ],
+    "transcript_pinyin": [
+      "hao3"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.37,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.78302,
+    "clipped_samples": 0,
+    "sha256": "3fbddf7038573240342c7f9f08d6d45b73fb311c1542c4de4173c84a8c30b7a6"
+  },
+  "吃": {
+    "text": "吃",
+    "expected_pinyin": [
+      "chi1"
+    ],
+    "spoken_pinyin": [
+      "chi1"
+    ],
+    "transcript_pinyin": [
+      "chi1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.46317,
+    "clipped_samples": 0,
+    "sha256": "e17bb8933b1fb7f8d4c246c75bc091f41bbfe2f447bb81163a0ab4d00e565221"
+  },
+  "同学": {
+    "text": "同学",
+    "expected_pinyin": [
+      "tong2",
+      "xue2"
+    ],
+    "spoken_pinyin": [
+      "tong2",
+      "xue2"
+    ],
+    "transcript_pinyin": [
+      "tong2",
+      "xue2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.002,
+    "trailing_silence": 0.011,
+    "peak": 0.47223,
+    "clipped_samples": 0,
+    "sha256": "b93cfdf80e94cdd226f1c0d65bc595445a17dd2b92fe9ce192885423caafae53"
+  },
+  "名字": {
+    "text": "名字",
+    "expected_pinyin": [
+      "ming2",
+      "zi5"
+    ],
+    "spoken_pinyin": [
+      "ming2",
+      "zi5"
+    ],
+    "transcript_pinyin": [
+      "ming2",
+      "zi4"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.622,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.017,
+    "peak": 0.49026,
+    "clipped_samples": 0,
+    "sha256": "b6f4ab1e5246f0914cb4c561309f5831d0a2b536b8c8c41cb9463766cf619f0c"
+  },
+  "后": {
+    "text": "后",
+    "expected_pinyin": [
+      "hou4"
+    ],
+    "spoken_pinyin": [
+      "hou4"
+    ],
+    "transcript_pinyin": [
+      "hou4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.37,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.80084,
+    "clipped_samples": 0,
+    "sha256": "676fe8fe536087b96ccc7624d97ab4443302e44c58a952250b7f6c4a040a32f3"
+  },
+  "吗": {
+    "text": "妈妈",
+    "expected_pinyin": [
+      "ma5"
+    ],
+    "spoken_pinyin": [
+      "ma5"
+    ],
+    "transcript_pinyin": [
+      "ma1",
+      "ma1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.297,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.76059,
+    "clipped_samples": 0,
+    "sha256": "37e9f2016cdd97a5cf04909605b300d92d26f0128858800a2c48951734bbce6c"
+  },
+  "吧": {
+    "text": "巴",
+    "expected_pinyin": [
+      "ba5"
+    ],
+    "spoken_pinyin": [
+      "ba5"
+    ],
+    "transcript_pinyin": [
+      "ba1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.226,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.017,
+    "peak": 0.8049,
+    "clipped_samples": 0,
+    "sha256": "9e6266b58f04df0c0782d7c6ead6931701b4ba1ce928d1669e563f82741af3b8"
+  },
+  "听": {
+    "text": "team",
+    "expected_pinyin": [
+      "ting1"
+    ],
+    "spoken_pinyin": [
+      "ting1"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.463,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.67053,
+    "clipped_samples": 0,
+    "sha256": "bc16fce313d88fc4779929f8b07246bf1ec5a958ce22c148748aae8c61f9907c"
+  },
+  "听见": {
+    "text": "听见",
+    "expected_pinyin": [
+      "ting1",
+      "jian4"
+    ],
+    "spoken_pinyin": [
+      "ting1",
+      "jian4"
+    ],
+    "transcript_pinyin": [
+      "ting1",
+      "jian4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.58255,
+    "clipped_samples": 0,
+    "sha256": "680a01e631ba868e2a63cd73419546e4ca312f50bbb6b28daa89479b194e412d"
+  },
+  "呢": {
+    "text": "呐",
+    "expected_pinyin": [
+      "ne5"
+    ],
+    "spoken_pinyin": [
+      "ne5"
+    ],
+    "transcript_pinyin": [
+      "na4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.278,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.77634,
+    "clipped_samples": 0,
+    "sha256": "aacf3accef98e043ec9df4be0d8d54e589f0abd74108c236eefa5a96d00b0d55"
+  },
+  "和": {
+    "text": "和",
+    "expected_pinyin": [
+      "he2"
+    ],
+    "spoken_pinyin": [
+      "he2"
+    ],
+    "transcript_pinyin": [
+      "he2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.461,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.49066,
+    "clipped_samples": 0,
+    "sha256": "c806ae7e85ce9c499011c9b11c55cc44566650d948f2427baa9fee99ae2adbc5"
+  },
+  "哥哥": {
+    "text": "多可",
+    "expected_pinyin": [
+      "ge1",
+      "ge5"
+    ],
+    "spoken_pinyin": [
+      "ge1",
+      "ge5"
+    ],
+    "transcript_pinyin": [
+      "duo1",
+      "ke3"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.463,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.61603,
+    "clipped_samples": 0,
+    "sha256": "16b35e2dd7fd04fb327a7287878d2e42732f0e50e446c3edbf4cad00235a4ce4"
+  },
+  "哪": {
+    "text": "那",
+    "expected_pinyin": [
+      "na3"
+    ],
+    "spoken_pinyin": [
+      "na3"
+    ],
+    "transcript_pinyin": [
+      "na4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.77435,
+    "clipped_samples": 0,
+    "sha256": "a41c872d07637f76516d8696b7d19c58bfeb0c6bfe1b8a7392f33408fc545ee3"
+  },
+  "哪个": {
+    "text": "哪个",
+    "expected_pinyin": [
+      "na3",
+      "ge5"
+    ],
+    "spoken_pinyin": [
+      "na3",
+      "ge5"
+    ],
+    "transcript_pinyin": [
+      "na3",
+      "ge5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.742,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.7757,
+    "clipped_samples": 0,
+    "sha256": "e3976ef06801a6cccbf350b84e62ed6b8fefb62b928a0cee94af76584f2cd1c2"
+  },
+  "哪些": {
+    "text": "哪些",
+    "expected_pinyin": [
+      "na3",
+      "xie1"
+    ],
+    "spoken_pinyin": [
+      "na3",
+      "xie1"
+    ],
+    "transcript_pinyin": [
+      "na3",
+      "xie1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.623,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.56424,
+    "clipped_samples": 0,
+    "sha256": "2134680eabc36b2bcab31230dc6686e33abec819f6ec5e2cf56e6c70cb9b6846"
+  },
+  "哪儿": {
+    "text": "那儿",
+    "expected_pinyin": [
+      "na3",
+      "r5"
+    ],
+    "spoken_pinyin": [
+      "na3",
+      "r5"
+    ],
+    "transcript_pinyin": [
+      "na4",
+      "er2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.78958,
+    "clipped_samples": 0,
+    "sha256": "315a5ddbbce14764ad368bc05bde062fd89757fccec02318e97d4679c7e26539"
+  },
+  "哪里": {
+    "text": "哪里",
+    "expected_pinyin": [
+      "na3",
+      "li3"
+    ],
+    "spoken_pinyin": [
+      "na2",
+      "li3"
+    ],
+    "transcript_pinyin": [
+      "na3",
+      "li3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.61206,
+    "clipped_samples": 0,
+    "sha256": "2866767e7d2d64755b57f10e10123d937930593411d12f5511f50dd01e3d093a"
+  },
+  "唱": {
+    "text": "唱",
+    "expected_pinyin": [
+      "chang4"
+    ],
+    "spoken_pinyin": [
+      "chang4"
+    ],
+    "transcript_pinyin": [
+      "chang4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.463,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.71695,
+    "clipped_samples": 0,
+    "sha256": "5b11e821e0b0eb5510af51af5ab1829334abe085b782fd71e785f092fcf0906e"
+  },
+  "商店": {
+    "text": "商店",
+    "expected_pinyin": [
+      "shang1",
+      "dian4"
+    ],
+    "spoken_pinyin": [
+      "shang1",
+      "dian4"
+    ],
+    "transcript_pinyin": [
+      "shang1",
+      "dian4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.679,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.81335,
+    "clipped_samples": 0,
+    "sha256": "7d306985fd0cad8d45479bbef6ab4f1eb9f96698b449235746bb5c4de0019546"
+  },
+  "喂": {
+    "text": "违",
+    "expected_pinyin": [
+      "wei4"
+    ],
+    "spoken_pinyin": [
+      "wei4"
+    ],
+    "transcript_pinyin": [
+      "wei2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.301,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.013,
+    "peak": 0.77557,
+    "clipped_samples": 0,
+    "sha256": "6b653e6b9fac2814464d8f110e8256fae06f6c2c1b59d13738ffebd8a6ea51cb"
+  },
+  "喜欢": {
+    "text": "喜欢",
+    "expected_pinyin": [
+      "xi3",
+      "huan5"
+    ],
+    "spoken_pinyin": [
+      "xi3",
+      "huan5"
+    ],
+    "transcript_pinyin": [
+      "xi3",
+      "huan1"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.78909,
+    "clipped_samples": 0,
+    "sha256": "9a49d3bb86ef101bbb2e429b474e48a5fbbc19cee27806e1f3bfb61b327ab09a"
+  },
+  "喝": {
+    "text": "呵",
+    "expected_pinyin": [
+      "he1"
+    ],
+    "spoken_pinyin": [
+      "he1"
+    ],
+    "transcript_pinyin": [
+      "he1"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.462,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.62723,
+    "clipped_samples": 0,
+    "sha256": "bc75775eec3e45d7a7234107a064857befb1b55d422005b0850590b96f25b751"
+  },
+  "四": {
+    "text": "四",
+    "expected_pinyin": [
+      "si4"
+    ],
+    "spoken_pinyin": [
+      "si4"
+    ],
+    "transcript_pinyin": [
+      "si4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.67,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.48383,
+    "clipped_samples": 0,
+    "sha256": "2dbaa7b28c36f8b740b0583b74241e6bffb03027afe76c70a7b3813e28b188e8"
+  },
+  "回": {
+    "text": "回",
+    "expected_pinyin": [
+      "hui2"
+    ],
+    "spoken_pinyin": [
+      "hui2"
+    ],
+    "transcript_pinyin": [
+      "hui2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.417,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.60645,
+    "clipped_samples": 0,
+    "sha256": "fddd176de2955327a1d21af49b937a31ee8ee8dd965cd652d094e709e391648a"
+  },
+  "国": {
+    "text": "国",
+    "expected_pinyin": [
+      "guo2"
+    ],
+    "spoken_pinyin": [
+      "guo2"
+    ],
+    "transcript_pinyin": [
+      "guo2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.412,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.45761,
+    "clipped_samples": 0,
+    "sha256": "43c6b5321ed2377f8101525e6fff872d4688bcfb51e7c150ef79cd4b51dceeef"
+  },
+  "在": {
+    "text": "在",
+    "expected_pinyin": [
+      "zai4"
+    ],
+    "spoken_pinyin": [
+      "zai4"
+    ],
+    "transcript_pinyin": [
+      "zai4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.37,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.79041,
+    "clipped_samples": 0,
+    "sha256": "21928f1f8d4f8760a136579fa2bcc353e6246d4189f86bf7dcfde9af5815033a"
+  },
+  "坐": {
+    "text": "做",
+    "expected_pinyin": [
+      "zuo4"
+    ],
+    "spoken_pinyin": [
+      "zuo4"
+    ],
+    "transcript_pinyin": [
+      "zuo4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.347,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.76617,
+    "clipped_samples": 0,
+    "sha256": "bcf016072a21862b162eca4b3fbfc7f655e7dc5e905c2709988b56fa38ae38f7"
+  },
+  "块": {
+    "text": "快",
+    "expected_pinyin": [
+      "kuai4"
+    ],
+    "spoken_pinyin": [
+      "kuai4"
+    ],
+    "transcript_pinyin": [
+      "kuai4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.417,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.78918,
+    "clipped_samples": 0,
+    "sha256": "383faa9f474c632a7214519216a2c2562dfd7f74a826a979c944c4ed38a81198"
+  },
+  "外": {
+    "text": "Why?",
+    "expected_pinyin": [
+      "wai4"
+    ],
+    "spoken_pinyin": [
+      "wai4"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.37,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.77588,
+    "clipped_samples": 0,
+    "sha256": "9c278ccb932bd61243702d77641cc26550f542932387ec7d52f7dcfa735cbe1f"
+  },
+  "外边": {
+    "text": "外边",
+    "expected_pinyin": [
+      "wai4",
+      "bian5"
+    ],
+    "spoken_pinyin": [
+      "wai4",
+      "bian5"
+    ],
+    "transcript_pinyin": [
+      "wai4",
+      "bian1"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.78629,
+    "clipped_samples": 0,
+    "sha256": "ecc44019f2965968721a7d99283b7a80d764e1db62184fa2f51ee255d28216e6"
+  },
+  "多": {
+    "text": "多",
+    "expected_pinyin": [
+      "duo1"
+    ],
+    "spoken_pinyin": [
+      "duo1"
+    ],
+    "transcript_pinyin": [
+      "duo1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.336,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.78717,
+    "clipped_samples": 0,
+    "sha256": "09fa877d478a2645940959571731560667e8cb73c303ded47b401493f113a5f6"
+  },
+  "多少": {
+    "text": "多少",
+    "expected_pinyin": [
+      "duo1",
+      "shao3"
+    ],
+    "spoken_pinyin": [
+      "duo1",
+      "shao3"
+    ],
+    "transcript_pinyin": [
+      "duo1",
+      "shao3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.51,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.56903,
+    "clipped_samples": 0,
+    "sha256": "1e6c5ba5f9736a91c22f0f89d42f5dd30591b76ef4614671cde4674b00414465"
+  },
+  "大": {
+    "text": "大!",
+    "expected_pinyin": [
+      "da4"
+    ],
+    "spoken_pinyin": [
+      "da4"
+    ],
+    "transcript_pinyin": [
+      "da4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.299,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.79147,
+    "clipped_samples": 0,
+    "sha256": "66110296b705bb46e383b45ea5ae85bfc73c2ad5d7f79b8fe7a1b16308b60126"
+  },
+  "大学": {
+    "text": "大学",
+    "expected_pinyin": [
+      "da4",
+      "xue2"
+    ],
+    "spoken_pinyin": [
+      "da4",
+      "xue2"
+    ],
+    "transcript_pinyin": [
+      "da4",
+      "xue2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.592,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.72195,
+    "clipped_samples": 0,
+    "sha256": "13e203fe4075bc92c40411c6986870b1183fd8b134c291c3241d7c2bb92533b1"
+  },
+  "大家": {
+    "text": "大家",
+    "expected_pinyin": [
+      "da4",
+      "jia1"
+    ],
+    "spoken_pinyin": [
+      "da4",
+      "jia1"
+    ],
+    "transcript_pinyin": [
+      "da4",
+      "jia1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.974,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.78659,
+    "clipped_samples": 0,
+    "sha256": "32b3d59bbad2a02dd3f499932a0fc6d1c3fa8c45c95904ceddfb2274b8e43638"
+  },
+  "天": {
+    "text": "天",
+    "expected_pinyin": [
+      "tian1"
+    ],
+    "spoken_pinyin": [
+      "tian1"
+    ],
+    "transcript_pinyin": [
+      "tian1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.696,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.022,
+    "peak": 0.72449,
+    "clipped_samples": 0,
+    "sha256": "87561a75d468dd9b81af0607cdeb3d4baf315cfb647d6c9b86b7de90ed62b2b9"
+  },
+  "天气": {
+    "text": "煙囪",
+    "expected_pinyin": [
+      "tian1",
+      "qi4"
+    ],
+    "spoken_pinyin": [
+      "tian1",
+      "qi4"
+    ],
+    "transcript_pinyin": [
+      "yan1",
+      "cong1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 1.007,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.77069,
+    "clipped_samples": 0,
+    "sha256": "301779d3a4273e0cbb26786c0e1022b0eb7ac195d17fd1a818f0af2c438272f1"
+  },
+  "太": {
+    "text": "太",
+    "expected_pinyin": [
+      "tai4"
+    ],
+    "spoken_pinyin": [
+      "tai4"
+    ],
+    "transcript_pinyin": [
+      "tai4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.74826,
+    "clipped_samples": 0,
+    "sha256": "f1645528eadef1b3cf52eb74979bbc6291110ff7bfc9d1438c7d3ff9e4c3c846"
+  },
+  "女": {
+    "text": "你",
+    "expected_pinyin": [
+      "nv3"
+    ],
+    "spoken_pinyin": [
+      "nv3"
+    ],
+    "transcript_pinyin": [
+      "ni3"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.45,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.49045,
+    "clipped_samples": 0,
+    "sha256": "5ac3022bab471f0e6d64dc406fc65d40c51fe7800e8d3a71773a93a76c9a6891"
+  },
+  "女儿": {
+    "text": "女儿",
+    "expected_pinyin": [
+      "nv3",
+      "er2"
+    ],
+    "spoken_pinyin": [
+      "nv3",
+      "er2"
+    ],
+    "transcript_pinyin": [
+      "nv3",
+      "er2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.575,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.0,
+    "peak": 0.46252,
+    "clipped_samples": 0,
+    "sha256": "8c83f33a2da23afc2a6abe264ee399789c155ec6315a2149d8655033b48c1482"
+  },
+  "女士": {
+    "text": "女士",
+    "expected_pinyin": [
+      "nv3",
+      "shi4"
+    ],
+    "spoken_pinyin": [
+      "nv3",
+      "shi4"
+    ],
+    "transcript_pinyin": [
+      "nv3",
+      "shi4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.649,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.48416,
+    "clipped_samples": 0,
+    "sha256": "e0f9a6e93f05bfef92b3e8477ae5c30b20af7ed5d9507025d3e7fa8e7905d633"
+  },
+  "女朋友": {
+    "text": "女朋友",
+    "expected_pinyin": [
+      "nv3",
+      "peng2",
+      "you5"
+    ],
+    "spoken_pinyin": [
+      "nv3",
+      "peng2",
+      "you5"
+    ],
+    "transcript_pinyin": [
+      "nv3",
+      "peng2",
+      "you3"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.928,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.56888,
+    "clipped_samples": 0,
+    "sha256": "7473257aa540c69a7d8a5d639d0b1527ab157a83e5b76d2312dcc42bb92d0bef"
+  },
+  "她": {
+    "text": "他",
+    "expected_pinyin": [
+      "ta1"
+    ],
+    "spoken_pinyin": [
+      "ta1"
+    ],
+    "transcript_pinyin": [
+      "ta1"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.672,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.65875,
+    "clipped_samples": 0,
+    "sha256": "af84125d4f01c28fa43ab1543606becffedd005f0b6d3f42df9e06996792641f"
+  },
+  "她们": {
+    "text": "法门",
+    "expected_pinyin": [
+      "ta1",
+      "men5"
+    ],
+    "spoken_pinyin": [
+      "ta1",
+      "men5"
+    ],
+    "transcript_pinyin": [
+      "fa3",
+      "men2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.56,
+    "leading_silence": 0.001,
+    "trailing_silence": 0.001,
+    "peak": 0.55893,
+    "clipped_samples": 0,
+    "sha256": "d05b0ccbdb463e94f60eac2cc29b5c58341fdcb2b94f6a08fd99ed3b02ef353f"
+  },
+  "好": {
+    "text": "好",
+    "expected_pinyin": [
+      "hao3"
+    ],
+    "spoken_pinyin": [
+      "hao3"
+    ],
+    "transcript_pinyin": [
+      "hao3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.75052,
+    "clipped_samples": 0,
+    "sha256": "819deb5713ff47ac3b477b9586a0a8ff0751e1b83562ac7c377fffa3df464522"
+  },
+  "好吃": {
+    "text": "好吃",
+    "expected_pinyin": [
+      "hao3",
+      "chi1"
+    ],
+    "spoken_pinyin": [
+      "hao3",
+      "chi1"
+    ],
+    "transcript_pinyin": [
+      "hao3",
+      "chi1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.974,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.82562,
+    "clipped_samples": 0,
+    "sha256": "b6bbf5e075c74030874cb7f05b0e4ee1b308244f06591018dc521a10ef7cf8f1"
+  },
+  "好听": {
+    "text": "好听",
+    "expected_pinyin": [
+      "hao3",
+      "ting1"
+    ],
+    "spoken_pinyin": [
+      "hao3",
+      "ting1"
+    ],
+    "transcript_pinyin": [
+      "hao3",
+      "ting1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.735,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.0,
+    "peak": 0.77493,
+    "clipped_samples": 0,
+    "sha256": "4e531432c0d3486c543f9af7adac2d6a86cf353c8b8200d1612a8eba80c7c0e4"
+  },
+  "好玩儿": {
+    "text": "好玩儿",
+    "expected_pinyin": [
+      "hao3",
+      "wan2",
+      "r5"
+    ],
+    "spoken_pinyin": [
+      "hao3",
+      "wan2",
+      "r5"
+    ],
+    "transcript_pinyin": [
+      "hao3",
+      "wan2",
+      "er2"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.556,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.72006,
+    "clipped_samples": 0,
+    "sha256": "9d8539c5a1eff1e36f2e9a49e6ab4ad264ec20be73022e82e22a6b19c4741a9c"
+  },
+  "好看": {
+    "text": "好看",
+    "expected_pinyin": [
+      "hao3",
+      "kan4"
+    ],
+    "spoken_pinyin": [
+      "hao3",
+      "kan4"
+    ],
+    "transcript_pinyin": [
+      "hao3",
+      "kan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.599,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.77139,
+    "clipped_samples": 0,
+    "sha256": "3b42002846603cc14e60f7ff7005904c10d1f249ec9af421f3234e345f907630"
+  },
+  "妈妈": {
+    "text": "妈妈",
+    "expected_pinyin": [
+      "ma1",
+      "ma5"
+    ],
+    "spoken_pinyin": [
+      "ma1",
+      "ma5"
+    ],
+    "transcript_pinyin": [
+      "ma1",
+      "ma1"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.51,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.019,
+    "peak": 0.5614,
+    "clipped_samples": 0,
+    "sha256": "a74e2a308afba1a34bce89783ff58dd7727c79d23d8ce2ae396d3e107277b88d"
+  },
+  "妹妹": {
+    "text": "妹妹",
+    "expected_pinyin": [
+      "mei4",
+      "mei5"
+    ],
+    "spoken_pinyin": [
+      "mei4",
+      "mei5"
+    ],
+    "transcript_pinyin": [
+      "mei4",
+      "mei4"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.56461,
+    "clipped_samples": 0,
+    "sha256": "ad552216522beaa53e932932f193908a9ae7add54a537bb8da8fabbbf322a372"
+  },
+  "姐姐": {
+    "text": "謝謝!",
+    "expected_pinyin": [
+      "jie3",
+      "jie5"
+    ],
+    "spoken_pinyin": [
+      "jie3",
+      "jie5"
+    ],
+    "transcript_pinyin": [
+      "xie4",
+      "xie4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.017,
+    "peak": 0.56317,
+    "clipped_samples": 0,
+    "sha256": "b4f9ecf68e14fafeff5249c9a73e32accadc895c71d6306d0c0577091ec9c523"
+  },
+  "字": {
+    "text": "四",
+    "expected_pinyin": [
+      "zi4"
+    ],
+    "spoken_pinyin": [
+      "zi4"
+    ],
+    "transcript_pinyin": [
+      "si4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.39,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.016,
+    "peak": 0.71216,
+    "clipped_samples": 0,
+    "sha256": "79d83710276d524b9df53a00c8d6a4ab7a124a3e5432e9785473357d58f193dc"
+  },
+  "学": {
+    "text": "学",
+    "expected_pinyin": [
+      "xue2"
+    ],
+    "spoken_pinyin": [
+      "xue2"
+    ],
+    "transcript_pinyin": [
+      "xue2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.527,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.46588,
+    "clipped_samples": 0,
+    "sha256": "e8311a5168265f47f9f2fc2d74a6376e329aa1164ecb4e1f89383c3bc72c1f0b"
+  },
+  "学习": {
+    "text": "学习",
+    "expected_pinyin": [
+      "xue2",
+      "xi2"
+    ],
+    "spoken_pinyin": [
+      "xue2",
+      "xi2"
+    ],
+    "transcript_pinyin": [
+      "xue2",
+      "xi2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.719,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.505,
+    "clipped_samples": 0,
+    "sha256": "fb455cdf8ce7921a5a39945587f340e9305a263f7be6a340c0a1bc32096c6302"
+  },
+  "学校": {
+    "text": "学校",
+    "expected_pinyin": [
+      "xue2",
+      "xiao4"
+    ],
+    "spoken_pinyin": [
+      "xue2",
+      "xiao4"
+    ],
+    "transcript_pinyin": [
+      "xue2",
+      "xiao4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.974,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.55191,
+    "clipped_samples": 0,
+    "sha256": "016be3f9fa105388f59b282728ec62ff8780e8dc8c7718426ba6ae1d9bd7085b"
+  },
+  "学生": {
+    "text": "学生",
+    "expected_pinyin": [
+      "xue2",
+      "sheng5"
+    ],
+    "spoken_pinyin": [
+      "xue2",
+      "sheng5"
+    ],
+    "transcript_pinyin": [
+      "xue2",
+      "sheng1"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.63,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.62216,
+    "clipped_samples": 0,
+    "sha256": "15e697a79c6f92c2496be90f24c7e15b6e452667b63bb88b30b14c91bc047a6c"
+  },
+  "孩子": {
+    "text": "孩子",
+    "expected_pinyin": [
+      "hai2",
+      "zi5"
+    ],
+    "spoken_pinyin": [
+      "hai2",
+      "zi5"
+    ],
+    "transcript_pinyin": [
+      "hai2",
+      "zi5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.556,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.79236,
+    "clipped_samples": 0,
+    "sha256": "9b3d36d40d5850f6b7f732964c5418a030abaf02489f2ad86c07d22723dc746b"
+  },
+  "它": {
+    "text": "啊!",
+    "expected_pinyin": [
+      "ta1"
+    ],
+    "spoken_pinyin": [
+      "ta1"
+    ],
+    "transcript_pinyin": [
+      "a5"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.379,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.83096,
+    "clipped_samples": 0,
+    "sha256": "dc17963ee4da123b56db91f2407f7dc3d7956bbfb8207825e6cba99d5e62ccff"
+  },
+  "它们": {
+    "text": "他们",
+    "expected_pinyin": [
+      "ta1",
+      "men5"
+    ],
+    "spoken_pinyin": [
+      "ta1",
+      "men5"
+    ],
+    "transcript_pinyin": [
+      "ta1",
+      "men5"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.555,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.02,
+    "peak": 0.51443,
+    "clipped_samples": 0,
+    "sha256": "f2a5922a8bb06398eafac2d61baab25243062e9cef3cb824cfaa67079b748636"
+  },
+  "家": {
+    "text": "加",
+    "expected_pinyin": [
+      "jia1"
+    ],
+    "spoken_pinyin": [
+      "jia1"
+    ],
+    "transcript_pinyin": [
+      "jia1"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.469,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.5452,
+    "clipped_samples": 0,
+    "sha256": "bd6331f911fcc34708fca64e1733f423ef30af2694c5df9f2077623689921bcc"
+  },
+  "家人": {
+    "text": "家人",
+    "expected_pinyin": [
+      "jia1",
+      "ren2"
+    ],
+    "spoken_pinyin": [
+      "jia1",
+      "ren2"
+    ],
+    "transcript_pinyin": [
+      "jia1",
+      "ren2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.67,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.6705,
+    "clipped_samples": 0,
+    "sha256": "970c4d9de3fa260100e7f71d123607ead807b98cbefb99e083c708627c05ad90"
+  },
+  "对": {
+    "text": "对",
+    "expected_pinyin": [
+      "dui4"
+    ],
+    "spoken_pinyin": [
+      "dui4"
+    ],
+    "transcript_pinyin": [
+      "dui4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.298,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.81311,
+    "clipped_samples": 0,
+    "sha256": "b97a772b70e85407934293f112b118cb4a95e2ab36cce84446860ba4346c2e45"
+  },
+  "对不起": {
+    "text": "对不起",
+    "expected_pinyin": [
+      "dui4",
+      "bu5",
+      "qi3"
+    ],
+    "spoken_pinyin": [
+      "dui4",
+      "bu5",
+      "qi3"
+    ],
+    "transcript_pinyin": [
+      "dui4",
+      "bu4",
+      "qi3"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.74692,
+    "clipped_samples": 0,
+    "sha256": "4bd92570db7f84c1f8916961da6a5ca5d68564d010dc5d0fb866942b349eeb96"
+  },
+  "小": {
+    "text": "小",
+    "expected_pinyin": [
+      "xiao3"
+    ],
+    "spoken_pinyin": [
+      "xiao3"
+    ],
+    "transcript_pinyin": [
+      "xiao3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.486,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.52136,
+    "clipped_samples": 0,
+    "sha256": "2cf7d8a5884d0e85df4e02c194ba067e12137cc60eb3dd1245f4b9783b640e2e"
+  },
+  "小学": {
+    "text": "小学",
+    "expected_pinyin": [
+      "xiao3",
+      "xue2"
+    ],
+    "spoken_pinyin": [
+      "xiao3",
+      "xue2"
+    ],
+    "transcript_pinyin": [
+      "xiao3",
+      "xue2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 1.011,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.0,
+    "peak": 0.61227,
+    "clipped_samples": 0,
+    "sha256": "b3b9a7445d22686c4a21c4971a2913945e661bcc92f5f6d136b49ae8d66ac93f"
+  },
+  "小学生": {
+    "text": "小学生",
+    "expected_pinyin": [
+      "xiao3",
+      "xue2",
+      "sheng1"
+    ],
+    "spoken_pinyin": [
+      "xiao3",
+      "xue2",
+      "sheng1"
+    ],
+    "transcript_pinyin": [
+      "xiao3",
+      "xue2",
+      "sheng1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.788,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.61841,
+    "clipped_samples": 0,
+    "sha256": "92c2f9215ab148127158ae98c9218997b8260e79d4d1b654ee7baebef4724469"
+  },
+  "小时": {
+    "text": "小时",
+    "expected_pinyin": [
+      "xiao3",
+      "shi2"
+    ],
+    "spoken_pinyin": [
+      "xiao3",
+      "shi2"
+    ],
+    "transcript_pinyin": [
+      "xiao3",
+      "shi2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.706,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.7066,
+    "clipped_samples": 0,
+    "sha256": "113b26771690acf1767bd359dd050687f7fc7e5ebd31a4d8355082cc608b15eb"
+  },
+  "小朋友": {
+    "text": "小朋友",
+    "expected_pinyin": [
+      "xiao3",
+      "peng2",
+      "you3"
+    ],
+    "spoken_pinyin": [
+      "xiao3",
+      "peng2",
+      "you3"
+    ],
+    "transcript_pinyin": [
+      "xiao3",
+      "peng2",
+      "you3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.742,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.02,
+    "peak": 0.54834,
+    "clipped_samples": 0,
+    "sha256": "fd284fae1079bcd813c29b8bee85a68ba4dc0780139ef27f2aec07b6eb31c2da"
+  },
+  "少": {
+    "text": "上",
+    "expected_pinyin": [
+      "shao3"
+    ],
+    "spoken_pinyin": [
+      "shao3"
+    ],
+    "transcript_pinyin": [
+      "shang4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.51,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.57397,
+    "clipped_samples": 0,
+    "sha256": "ef13fb9a0f51667a744d684ffe4d39a38219bc3e03f60c12aef5afa4dc0d378b"
+  },
+  "岁": {
+    "text": "Sing",
+    "expected_pinyin": [
+      "sui4"
+    ],
+    "spoken_pinyin": [
+      "sui4"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.463,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.74377,
+    "clipped_samples": 0,
+    "sha256": "9cbd35ffe0e77834f80e891deaac4b0a2d514cbea7de174be0cc926e385198c0"
+  },
+  "工作": {
+    "text": "工作",
+    "expected_pinyin": [
+      "gong1",
+      "zuo4"
+    ],
+    "spoken_pinyin": [
+      "gong1",
+      "zuo4"
+    ],
+    "transcript_pinyin": [
+      "gong1",
+      "zuo4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.599,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.55954,
+    "clipped_samples": 0,
+    "sha256": "4b1021091f678f99a35af5be19eb6862dc97a94ba4af54497b5f7bc706178f02"
+  },
+  "年": {
+    "text": "年",
+    "expected_pinyin": [
+      "nian2"
+    ],
+    "spoken_pinyin": [
+      "nian2"
+    ],
+    "transcript_pinyin": [
+      "nian2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.596,
+    "leading_silence": 0.001,
+    "trailing_silence": 0.012,
+    "peak": 0.34103,
+    "clipped_samples": 0,
+    "sha256": "511a1fd6ed826ca7b5aa652ca9e019232b9e37a026218641c5b6c93055b7f80d"
+  },
+  "开": {
+    "text": "開",
+    "expected_pinyin": [
+      "kai1"
+    ],
+    "spoken_pinyin": [
+      "kai1"
+    ],
+    "transcript_pinyin": [
+      "kai1"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.394,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.76926,
+    "clipped_samples": 0,
+    "sha256": "0f4679bcc4e067304bef113f07e44332781313ef4872d91bd63396d4a16a8413"
+  },
+  "开车": {
+    "text": "开车",
+    "expected_pinyin": [
+      "kai1",
+      "che1"
+    ],
+    "spoken_pinyin": [
+      "kai1",
+      "che1"
+    ],
+    "transcript_pinyin": [
+      "kai1",
+      "che1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.632,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.73569,
+    "clipped_samples": 0,
+    "sha256": "9693ae04fdb56b73662312c6f5bd29460589990accac582ad1dce290e412cd36"
+  },
+  "弟弟": {
+    "text": "Vidi",
+    "expected_pinyin": [
+      "di4",
+      "di5"
+    ],
+    "spoken_pinyin": [
+      "di4",
+      "di5"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.62216,
+    "clipped_samples": 0,
+    "sha256": "06955b5e8900719b90842cf3e8b725acbf3a68a91cf23a978ed5920eab49396d"
+  },
+  "很": {
+    "text": "恨",
+    "expected_pinyin": [
+      "hen3"
+    ],
+    "spoken_pinyin": [
+      "hen3"
+    ],
+    "transcript_pinyin": [
+      "hen4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.84802,
+    "clipped_samples": 0,
+    "sha256": "522ec1637174a860f8b625d421711a5288bf7b651f5641844a4ec85a1bfa0e4e"
+  },
+  "忙": {
+    "text": "忙",
+    "expected_pinyin": [
+      "mang2"
+    ],
+    "spoken_pinyin": [
+      "mang2"
+    ],
+    "transcript_pinyin": [
+      "mang2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.541,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.6095,
+    "clipped_samples": 0,
+    "sha256": "0649d7a6128cd1d55aab916541da0e110038b60bca3ac7185e4b6f8f8b5d9c38"
+  },
+  "怎么": {
+    "text": "怎么?",
+    "expected_pinyin": [
+      "zen3",
+      "me5"
+    ],
+    "spoken_pinyin": [
+      "zen3",
+      "me5"
+    ],
+    "transcript_pinyin": [
+      "zen3",
+      "me5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.389,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.76291,
+    "clipped_samples": 0,
+    "sha256": "e7dc4b5553cd5cd4f2824889e2cc050310774cb83e62f8a219f380e5bb6ee0f7"
+  },
+  "怎么样": {
+    "text": "怎么样?",
+    "expected_pinyin": [
+      "zen3",
+      "me5",
+      "yang4"
+    ],
+    "spoken_pinyin": [
+      "zen3",
+      "me5",
+      "yang4"
+    ],
+    "transcript_pinyin": [
+      "zen3",
+      "me5",
+      "yang4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.50052,
+    "clipped_samples": 0,
+    "sha256": "7d90e28ee5695072bb6dc8eca2674db26a071ed77f641db3ef696d6dddead30e"
+  },
+  "您": {
+    "text": "您?",
+    "expected_pinyin": [
+      "nin2"
+    ],
+    "spoken_pinyin": [
+      "nin2"
+    ],
+    "transcript_pinyin": [
+      "nin2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.413,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.38266,
+    "clipped_samples": 0,
+    "sha256": "a8d47467f06bfebdb35539c3638077c85ce4020e156e3c5c71b8657fec4da0d7"
+  },
+  "想": {
+    "text": "想",
+    "expected_pinyin": [
+      "xiang3"
+    ],
+    "spoken_pinyin": [
+      "xiang3"
+    ],
+    "transcript_pinyin": [
+      "xiang3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.469,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.5795,
+    "clipped_samples": 0,
+    "sha256": "1858f6dd74420f1bc5c29c996b141fb720a48c81aa7f7d9dde56ea09722f4777"
+  },
+  "我": {
+    "text": "哇",
+    "expected_pinyin": [
+      "wo3"
+    ],
+    "spoken_pinyin": [
+      "wo3"
+    ],
+    "transcript_pinyin": [
+      "wa5"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.394,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.019,
+    "peak": 0.79666,
+    "clipped_samples": 0,
+    "sha256": "818b7760abaab7e4baa198102ecd983b9e7f119d780254191d12a3abe8417617"
+  },
+  "我们": {
+    "text": "我們",
+    "expected_pinyin": [
+      "wo3",
+      "men5"
+    ],
+    "spoken_pinyin": [
+      "wo3",
+      "men5"
+    ],
+    "transcript_pinyin": [
+      "wo3",
+      "men5"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.69949,
+    "clipped_samples": 0,
+    "sha256": "576a4eb9cf439510b6905e47ca5964b412dbc00b61b4b151e53f45707a2825ba"
+  },
+  "房间": {
+    "text": "房间",
+    "expected_pinyin": [
+      "fang2",
+      "jian1"
+    ],
+    "spoken_pinyin": [
+      "fang2",
+      "jian1"
+    ],
+    "transcript_pinyin": [
+      "fang2",
+      "jian1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.788,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.57666,
+    "clipped_samples": 0,
+    "sha256": "63c0f2c2df0d21a7ee3310b23af660c9a69865c34cd0a736844bdbbd1d7e73bb"
+  },
+  "手机": {
+    "text": "手机",
+    "expected_pinyin": [
+      "shou3",
+      "ji1"
+    ],
+    "spoken_pinyin": [
+      "shou3",
+      "ji1"
+    ],
+    "transcript_pinyin": [
+      "shou3",
+      "ji1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.0,
+    "peak": 0.54556,
+    "clipped_samples": 0,
+    "sha256": "a02d9ff76074f18a28af207f6fbe3940c275efd7ee83596f61758c44793fcde5"
+  },
+  "打电话": {
+    "text": "打电话",
+    "expected_pinyin": [
+      "da3",
+      "dian4",
+      "hua4"
+    ],
+    "spoken_pinyin": [
+      "da3",
+      "dian4",
+      "hua4"
+    ],
+    "transcript_pinyin": [
+      "da3",
+      "dian4",
+      "hua4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.719,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.77826,
+    "clipped_samples": 0,
+    "sha256": "4d2d2e3d05de305a7329b871b1365577341550ff8e1d2f6364e82ffeea8a9194"
+  },
+  "找": {
+    "text": "笑",
+    "expected_pinyin": [
+      "zhao3"
+    ],
+    "spoken_pinyin": [
+      "zhao3"
+    ],
+    "transcript_pinyin": [
+      "xiao4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.415,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.70453,
+    "clipped_samples": 0,
+    "sha256": "a0a45f36d90bcec8c897dcf52f1a5feaada926bd966cc334797b621cb605341b"
+  },
+  "新": {
+    "text": "SIN",
+    "expected_pinyin": [
+      "xin1"
+    ],
+    "spoken_pinyin": [
+      "xin1"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.51,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.48117,
+    "clipped_samples": 0,
+    "sha256": "b40b6dafd6c60eaeb5cd1a00f8af3cdb4cb91ddf3c04a8e81d0c90657da7c1ec"
+  },
+  "日": {
+    "text": "嗯",
+    "expected_pinyin": [
+      "ri4"
+    ],
+    "spoken_pinyin": [
+      "ri4"
+    ],
+    "transcript_pinyin": [
+      "n2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.337,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.78583,
+    "clipped_samples": 0,
+    "sha256": "838d7af320259b29c7b2e8388a2f3a071208661dcd511a72add6c93c9fb906c4"
+  },
+  "早": {
+    "text": "灶",
+    "expected_pinyin": [
+      "zao3"
+    ],
+    "spoken_pinyin": [
+      "zao3"
+    ],
+    "transcript_pinyin": [
+      "zao4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.407,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.77661,
+    "clipped_samples": 0,
+    "sha256": "8d4edd668bf4b8320281c768261f4d38b26f2f4c3599d81eb611c608d5e1bfd2"
+  },
+  "早上": {
+    "text": "早上",
+    "expected_pinyin": [
+      "zao3",
+      "shang5"
+    ],
+    "spoken_pinyin": [
+      "zao3",
+      "shang5"
+    ],
+    "transcript_pinyin": [
+      "zao3",
+      "shang4"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.016,
+    "peak": 0.66492,
+    "clipped_samples": 0,
+    "sha256": "57f83f12445a43f8f38614e7ecb6454b22a754cddddb8468053aea23ae625b93"
+  },
+  "早饭": {
+    "text": "早饭",
+    "expected_pinyin": [
+      "zao3",
+      "fan4"
+    ],
+    "spoken_pinyin": [
+      "zao3",
+      "fan4"
+    ],
+    "transcript_pinyin": [
+      "zao3",
+      "fan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.647,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.013,
+    "peak": 0.74487,
+    "clipped_samples": 0,
+    "sha256": "49ceffba555120c9e2b0193c28d3b596350f3a16d76358e79f7fbe127cabc2e4"
+  },
+  "时候": {
+    "text": "食后",
+    "expected_pinyin": [
+      "shi2",
+      "hou5"
+    ],
+    "spoken_pinyin": [
+      "shi2",
+      "hou5"
+    ],
+    "transcript_pinyin": [
+      "shi2",
+      "hou4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.649,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.62714,
+    "clipped_samples": 0,
+    "sha256": "ded9d9116c56d034058b99c2e2945be742d3b230bf29417936d8e0cdfca10f62"
+  },
+  "时间": {
+    "text": "时间",
+    "expected_pinyin": [
+      "shi2",
+      "jian1"
+    ],
+    "spoken_pinyin": [
+      "shi2",
+      "jian1"
+    ],
+    "transcript_pinyin": [
+      "shi2",
+      "jian1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.57938,
+    "clipped_samples": 0,
+    "sha256": "5873d1fa9d635b649d7b2d49b3dc5912028fd5dc3dbf3a2cf12e02e972e89c65"
+  },
+  "明天": {
+    "text": "明天",
+    "expected_pinyin": [
+      "ming2",
+      "tian1"
+    ],
+    "spoken_pinyin": [
+      "ming2",
+      "tian1"
+    ],
+    "transcript_pinyin": [
+      "ming2",
+      "tian1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.52786,
+    "clipped_samples": 0,
+    "sha256": "9ae65d636afb1cbbda79d1d939a5b7b8939c8f86bae9375ccec2501350a91b23"
+  },
+  "明年": {
+    "text": "明年",
+    "expected_pinyin": [
+      "ming2",
+      "nian2"
+    ],
+    "spoken_pinyin": [
+      "ming2",
+      "nian2"
+    ],
+    "transcript_pinyin": [
+      "ming2",
+      "nian2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.63,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.40976,
+    "clipped_samples": 0,
+    "sha256": "f5f5c7f6370a4753e79adb519fe701d9ea988f239dd512f51063b750aa8d896e"
+  },
+  "星期": {
+    "text": "星期",
+    "expected_pinyin": [
+      "xing1",
+      "qi1"
+    ],
+    "spoken_pinyin": [
+      "xing1",
+      "qi1"
+    ],
+    "transcript_pinyin": [
+      "xing1",
+      "qi1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.5141,
+    "clipped_samples": 0,
+    "sha256": "bbeab10c2dfa0d73c6540b481747874c1b4b952d6fd3dce65d273e4b3b43ccbe"
+  },
+  "星期天": {
+    "text": "星期天",
+    "expected_pinyin": [
+      "xing1",
+      "qi1",
+      "tian1"
+    ],
+    "spoken_pinyin": [
+      "xing1",
+      "qi1",
+      "tian1"
+    ],
+    "transcript_pinyin": [
+      "xing1",
+      "qi1",
+      "tian1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.781,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.55353,
+    "clipped_samples": 0,
+    "sha256": "38dc1a98d274a942767ad95f4cf6095089c3ab1aa79b103a7a66a0c98b8d7824"
+  },
+  "星期日": {
+    "text": "星期日",
+    "expected_pinyin": [
+      "xing1",
+      "qi1",
+      "ri4"
+    ],
+    "spoken_pinyin": [
+      "xing1",
+      "qi1",
+      "ri4"
+    ],
+    "transcript_pinyin": [
+      "xing1",
+      "qi1",
+      "ri4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.812,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.47153,
+    "clipped_samples": 0,
+    "sha256": "e95ce3610d1ded8b331d06154e8df7f05c7e7f398e72f48ee7c10995f5bb5502"
+  },
+  "昨天": {
+    "text": "昨天",
+    "expected_pinyin": [
+      "zuo2",
+      "tian1"
+    ],
+    "spoken_pinyin": [
+      "zuo2",
+      "tian1"
+    ],
+    "transcript_pinyin": [
+      "zuo2",
+      "tian1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.672,
+    "leading_silence": 0.002,
+    "trailing_silence": 0.018,
+    "peak": 0.47751,
+    "clipped_samples": 0,
+    "sha256": "e379bcefec690ce8c33dd028de9f7eaf324821d0a70e4876b829fb9481864d16"
+  },
+  "是": {
+    "text": "是",
+    "expected_pinyin": [
+      "shi4"
+    ],
+    "spoken_pinyin": [
+      "shi4"
+    ],
+    "transcript_pinyin": [
+      "shi4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.417,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.5437,
+    "clipped_samples": 0,
+    "sha256": "aac9188a7d86b7d9be7876e253c4292a548c3b3bd25acb9444e169da652d6488"
+  },
+  "晚": {
+    "text": "1",
+    "expected_pinyin": [
+      "wan3"
+    ],
+    "spoken_pinyin": [
+      "wan3"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.607,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.80795,
+    "clipped_samples": 0,
+    "sha256": "07aac3517cdc5dd9e30078f19c88fe6d44e7489ea40b4281143d210dfb3788bd"
+  },
+  "晚上": {
+    "text": "晚上。",
+    "expected_pinyin": [
+      "wan3",
+      "shang5"
+    ],
+    "spoken_pinyin": [
+      "wan3",
+      "shang5"
+    ],
+    "transcript_pinyin": [
+      "wan3",
+      "shang4"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.644,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.017,
+    "peak": 0.66162,
+    "clipped_samples": 0,
+    "sha256": "739419d4bc942bffd685ca2ca7df34a67dc7c67c38a2e2ba0aacb2d5f8077087"
+  },
+  "晚饭": {
+    "text": "晚饭",
+    "expected_pinyin": [
+      "wan3",
+      "fan4"
+    ],
+    "spoken_pinyin": [
+      "wan3",
+      "fan4"
+    ],
+    "transcript_pinyin": [
+      "wan3",
+      "fan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.74289,
+    "clipped_samples": 0,
+    "sha256": "b5e183eebe9077ef5bbc89dea5f9d119e45140900e382c67c60f4879f56d9b2e"
+  },
+  "月": {
+    "text": "耶!",
+    "expected_pinyin": [
+      "yue4"
+    ],
+    "spoken_pinyin": [
+      "yue4"
+    ],
+    "transcript_pinyin": [
+      "ye2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.383,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.78842,
+    "clipped_samples": 0,
+    "sha256": "b7963904dbe1551a4a127a4bd0b3431a2cf05e5301667328163d7f44b4cc8d5f"
+  },
+  "有": {
+    "text": "有",
+    "expected_pinyin": [
+      "you3"
+    ],
+    "spoken_pinyin": [
+      "you3"
+    ],
+    "transcript_pinyin": [
+      "you3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.394,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.76846,
+    "clipped_samples": 0,
+    "sha256": "211fb5dd0c65e7969f7097a05e966e9253d9bc77ec0e8dbac01bdc9dbce0d478"
+  },
+  "有些": {
+    "text": "有些",
+    "expected_pinyin": [
+      "you3",
+      "xie1"
+    ],
+    "spoken_pinyin": [
+      "you3",
+      "xie1"
+    ],
+    "transcript_pinyin": [
+      "you3",
+      "xie1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.608,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.44409,
+    "clipped_samples": 0,
+    "sha256": "4e65012aeb1e34d9125367c0ae9c65ba69d7d6fc77411a941b98e2f7fcbd1c67"
+  },
+  "有点儿": {
+    "text": "有点儿",
+    "expected_pinyin": [
+      "you3",
+      "dian3",
+      "r5"
+    ],
+    "spoken_pinyin": [
+      "you2",
+      "dian3",
+      "r5"
+    ],
+    "transcript_pinyin": [
+      "you3",
+      "dian3",
+      "er2"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.51987,
+    "clipped_samples": 0,
+    "sha256": "863d9024de77119512ae5be5731d40b474a3c6f0ae17244517417efa69c43e3a"
+  },
+  "有的": {
+    "text": "有的",
+    "expected_pinyin": [
+      "you3",
+      "de5"
+    ],
+    "spoken_pinyin": [
+      "you3",
+      "de5"
+    ],
+    "transcript_pinyin": [
+      "you3",
+      "de5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.487,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.59735,
+    "clipped_samples": 0,
+    "sha256": "1ab1cd8e271fd0dabfadfe16b91921866cc02a9c791839a7bb6296a7a0a771df"
+  },
+  "朋友": {
+    "text": "防御",
+    "expected_pinyin": [
+      "peng2",
+      "you5"
+    ],
+    "spoken_pinyin": [
+      "peng2",
+      "you5"
+    ],
+    "transcript_pinyin": [
+      "fang2",
+      "yu4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.556,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.55127,
+    "clipped_samples": 0,
+    "sha256": "e220e5205088fc04b4e79a381a5e37134dc9b6e8e2a7e699275605eff580c2ca"
+  },
+  "本": {
+    "text": "笨",
+    "expected_pinyin": [
+      "ben3"
+    ],
+    "spoken_pinyin": [
+      "ben3"
+    ],
+    "transcript_pinyin": [
+      "ben4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.431,
+    "leading_silence": 0.002,
+    "trailing_silence": 0.009,
+    "peak": 0.78448,
+    "clipped_samples": 0,
+    "sha256": "3b050767f7496b1707b7952cf5b6e7468501ac8bd96691d861b1aadff5fd68c6"
+  },
+  "来": {
+    "text": "来",
+    "expected_pinyin": [
+      "lai2"
+    ],
+    "spoken_pinyin": [
+      "lai2"
+    ],
+    "transcript_pinyin": [
+      "lai2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.428,
+    "leading_silence": 0.002,
+    "trailing_silence": 0.004,
+    "peak": 0.60031,
+    "clipped_samples": 0,
+    "sha256": "39274284a4139b1fcd363f1650f516d7901e668fbf7eb84b154105dd5094910e"
+  },
+  "杯子": {
+    "text": "杯子",
+    "expected_pinyin": [
+      "bei1",
+      "zi5"
+    ],
+    "spoken_pinyin": [
+      "bei1",
+      "zi5"
+    ],
+    "transcript_pinyin": [
+      "bei1",
+      "zi5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.742,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.72461,
+    "clipped_samples": 0,
+    "sha256": "03b5a302b64f3b9f07e72ebea20d2d0f108e34e0f9244d727f992be71cef6f29"
+  },
+  "桌子": {
+    "text": "鞋子",
+    "expected_pinyin": [
+      "zhuo1",
+      "zi5"
+    ],
+    "spoken_pinyin": [
+      "zhuo1",
+      "zi5"
+    ],
+    "transcript_pinyin": [
+      "xie2",
+      "zi5"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.54111,
+    "clipped_samples": 0,
+    "sha256": "adda659862e63f23db2e7805a69788335dde7cc0e90d2af76526961c458fd966"
+  },
+  "椅子": {
+    "text": "一只",
+    "expected_pinyin": [
+      "yi3",
+      "zi5"
+    ],
+    "spoken_pinyin": [
+      "yi3",
+      "zi5"
+    ],
+    "transcript_pinyin": [
+      "yi1",
+      "zhi1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.61227,
+    "clipped_samples": 0,
+    "sha256": "4df0bb49f34a41c60ded40c6f58312f627fe809d61f01191a33c265c0ff9373e"
+  },
+  "歌": {
+    "text": "个",
+    "expected_pinyin": [
+      "ge1"
+    ],
+    "spoken_pinyin": [
+      "ge1"
+    ],
+    "transcript_pinyin": [
+      "ge4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.601,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.73904,
+    "clipped_samples": 0,
+    "sha256": "be16cad81628a6d5978a554b1cce284f6a1e3c4c128e35ff8612cc30702f1c56"
+  },
+  "正在": {
+    "text": "正在",
+    "expected_pinyin": [
+      "zheng4",
+      "zai4"
+    ],
+    "spoken_pinyin": [
+      "zheng4",
+      "zai4"
+    ],
+    "transcript_pinyin": [
+      "zheng4",
+      "zai4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.556,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.72446,
+    "clipped_samples": 0,
+    "sha256": "6c1fbc1326542370675fa5e84e8db57f3a66521bdf931e9a8acdb88efaddf674"
+  },
+  "水": {
+    "text": "睡",
+    "expected_pinyin": [
+      "shui3"
+    ],
+    "spoken_pinyin": [
+      "shui3"
+    ],
+    "transcript_pinyin": [
+      "shui4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.749,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.79932,
+    "clipped_samples": 0,
+    "sha256": "2a751909a902a060627626fdc4a0a45a7cc9cb93fc5f0513ca792620abf9e278"
+  },
+  "水果": {
+    "text": "水果",
+    "expected_pinyin": [
+      "shui3",
+      "guo3"
+    ],
+    "spoken_pinyin": [
+      "shui2",
+      "guo3"
+    ],
+    "transcript_pinyin": [
+      "shui3",
+      "guo3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.835,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.73325,
+    "clipped_samples": 0,
+    "sha256": "a42ad44da763fbdd62eb64efaa72821354cbbf9a296e1a2e2be820dfdf1b853f"
+  },
+  "汉字": {
+    "text": "汉字",
+    "expected_pinyin": [
+      "han4",
+      "zi4"
+    ],
+    "spoken_pinyin": [
+      "han4",
+      "zi4"
+    ],
+    "transcript_pinyin": [
+      "han4",
+      "zi4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.742,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.72321,
+    "clipped_samples": 0,
+    "sha256": "2eea71c3e3f9d86b6316092e5f103e7f383cc68606e29ae860946a6dcfe745c0"
+  },
+  "汉语": {
+    "text": "汉语",
+    "expected_pinyin": [
+      "han4",
+      "yu3"
+    ],
+    "spoken_pinyin": [
+      "han4",
+      "yu3"
+    ],
+    "transcript_pinyin": [
+      "han4",
+      "yu3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.576,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.6615,
+    "clipped_samples": 0,
+    "sha256": "79fc6e1ae4e17073c3ac3077fbcc8d3048457f1669f576f03c273249a5e83291"
+  },
+  "没事": {
+    "text": "没事",
+    "expected_pinyin": [
+      "mei2",
+      "shi4"
+    ],
+    "spoken_pinyin": [
+      "mei2",
+      "shi4"
+    ],
+    "transcript_pinyin": [
+      "mei2",
+      "shi4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.533,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.41437,
+    "clipped_samples": 0,
+    "sha256": "b4f295a5ea74235773b9643c518aeeddf5d899fa0334b5c3ff3b086d35c1b125"
+  },
+  "没关系": {
+    "text": "没关系",
+    "expected_pinyin": [
+      "mei2",
+      "guan1",
+      "xi5"
+    ],
+    "spoken_pinyin": [
+      "mei2",
+      "guan1",
+      "xi5"
+    ],
+    "transcript_pinyin": [
+      "mei2",
+      "guan1",
+      "xi4"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 1.006,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.79199,
+    "clipped_samples": 0,
+    "sha256": "7a9d255f4cb5541e6e4c416c093734b30d070bbcf8ebc79ca9601a7e853b0afe"
+  },
+  "没有": {
+    "text": "没有",
+    "expected_pinyin": [
+      "mei2",
+      "you3"
+    ],
+    "spoken_pinyin": [
+      "mei2",
+      "you3"
+    ],
+    "transcript_pinyin": [
+      "mei2",
+      "you3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.541,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.48236,
+    "clipped_samples": 0,
+    "sha256": "8202fa89d1a6c2a8991feaebd4c7d80d62769b71ca41bcfb028a6ee53bdaba6f"
+  },
+  "漂亮": {
+    "text": "漂亮",
+    "expected_pinyin": [
+      "piao4",
+      "liang5"
+    ],
+    "spoken_pinyin": [
+      "piao4",
+      "liang5"
+    ],
+    "transcript_pinyin": [
+      "piao4",
+      "liang4"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.579,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.57486,
+    "clipped_samples": 0,
+    "sha256": "d92ff93b502b6e9141ce8d573dbfe4f0a25b0d2bbd85e21a1dac59ab60dba62d"
+  },
+  "火车": {
+    "text": "火车",
+    "expected_pinyin": [
+      "huo3",
+      "che1"
+    ],
+    "spoken_pinyin": [
+      "huo3",
+      "che1"
+    ],
+    "transcript_pinyin": [
+      "huo3",
+      "che1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.649,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.69125,
+    "clipped_samples": 0,
+    "sha256": "c66904fa48d0797c6c058d062f3d32d443a7f826457ff207c1105a8110686ad8"
+  },
+  "点": {
+    "text": "变",
+    "expected_pinyin": [
+      "dian3"
+    ],
+    "spoken_pinyin": [
+      "dian3"
+    ],
+    "transcript_pinyin": [
+      "bian4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.366,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.76096,
+    "clipped_samples": 0,
+    "sha256": "51e649dc3329bd9a125440a1b2e9bed42ba4c998f472d6ce20e6ed3bc1d27ab6"
+  },
+  "热": {
+    "text": "热",
+    "expected_pinyin": [
+      "re4"
+    ],
+    "spoken_pinyin": [
+      "re4"
+    ],
+    "transcript_pinyin": [
+      "re4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.427,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.4606,
+    "clipped_samples": 0,
+    "sha256": "a62f684f90ecec6a9d7b1369960bbc7c11991f275206ac62578bf9daad286079"
+  },
+  "爱": {
+    "text": "拜拜!",
+    "expected_pinyin": [
+      "ai4"
+    ],
+    "spoken_pinyin": [
+      "ai4"
+    ],
+    "transcript_pinyin": [
+      "bai4",
+      "bai4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.347,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.75818,
+    "clipped_samples": 0,
+    "sha256": "85240a74d57ccf50f0757a3c4ad7594a9a73ec36e8ee71d5a232cae09d34c72f"
+  },
+  "爸爸": {
+    "text": "巴巴",
+    "expected_pinyin": [
+      "ba4",
+      "ba5"
+    ],
+    "spoken_pinyin": [
+      "ba4",
+      "ba5"
+    ],
+    "transcript_pinyin": [
+      "ba1",
+      "ba1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.394,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.79703,
+    "clipped_samples": 0,
+    "sha256": "4fa3088f824ee936c179608604783be7c42a8869ae3d8d5a7b083a9734e2a383"
+  },
+  "牛奶": {
+    "text": "牛奶",
+    "expected_pinyin": [
+      "niu2",
+      "nai3"
+    ],
+    "spoken_pinyin": [
+      "niu2",
+      "nai3"
+    ],
+    "transcript_pinyin": [
+      "niu2",
+      "nai3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.58411,
+    "clipped_samples": 0,
+    "sha256": "cf44afd7c34adcb67eef90f9a1cebfeb56f0d3fe5d4b61e44f668ea5984db0b6"
+  },
+  "狗": {
+    "text": "goal",
+    "expected_pinyin": [
+      "gou3"
+    ],
+    "spoken_pinyin": [
+      "gou3"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.387,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.78784,
+    "clipped_samples": 0,
+    "sha256": "6c55600815743a9d6814f4c15563da7a6a11a7f57054103360460f700d307ac6"
+  },
+  "猫": {
+    "text": "猛",
+    "expected_pinyin": [
+      "mao1"
+    ],
+    "spoken_pinyin": [
+      "mao1"
+    ],
+    "transcript_pinyin": [
+      "meng3"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.457,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.016,
+    "peak": 0.60065,
+    "clipped_samples": 0,
+    "sha256": "2fb9fe035e9b2924eeb9025c42dbfa60caaf6d75531fce9b16345d70b498c061"
+  },
+  "玩": {
+    "text": "完",
+    "expected_pinyin": [
+      "wan2"
+    ],
+    "spoken_pinyin": [
+      "wan2"
+    ],
+    "transcript_pinyin": [
+      "wan2"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.463,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.59808,
+    "clipped_samples": 0,
+    "sha256": "9e54af67727031c900d500406ecd25d6456adbefbdfe5a0b7ddf052d95af9866"
+  },
+  "现在": {
+    "text": "現在",
+    "expected_pinyin": [
+      "xian4",
+      "zai4"
+    ],
+    "spoken_pinyin": [
+      "xian4",
+      "zai4"
+    ],
+    "transcript_pinyin": [
+      "xian4",
+      "zai4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.019,
+    "peak": 0.65628,
+    "clipped_samples": 0,
+    "sha256": "faa3b419a652eb6faf76b83b08dea8d92e51787a66313f61ce1a86d002bde1a2"
+  },
+  "生病": {
+    "text": "生病",
+    "expected_pinyin": [
+      "sheng1",
+      "bing4"
+    ],
+    "spoken_pinyin": [
+      "sheng1",
+      "bing4"
+    ],
+    "transcript_pinyin": [
+      "sheng1",
+      "bing4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.668,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.013,
+    "peak": 0.65143,
+    "clipped_samples": 0,
+    "sha256": "4eefe8edf8b99dbb9d059d9f250232126bb77060d5a29f8924b9b1fcb47f5f74"
+  },
+  "电影": {
+    "text": "电影",
+    "expected_pinyin": [
+      "dian4",
+      "ying3"
+    ],
+    "spoken_pinyin": [
+      "dian4",
+      "ying3"
+    ],
+    "transcript_pinyin": [
+      "dian4",
+      "ying3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.539,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.76315,
+    "clipped_samples": 0,
+    "sha256": "dbc98b3a1dc7e268297ab51a61ced9d89eeb3e1f97fc14dc540ed65aaeb0dc95"
+  },
+  "电影院": {
+    "text": "电影院",
+    "expected_pinyin": [
+      "dian4",
+      "ying3",
+      "yuan4"
+    ],
+    "spoken_pinyin": [
+      "dian4",
+      "ying3",
+      "yuan4"
+    ],
+    "transcript_pinyin": [
+      "dian4",
+      "ying3",
+      "yuan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.696,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.80588,
+    "clipped_samples": 0,
+    "sha256": "78b54b994d02b5a5687bc8412c672cd1cd11c86695db923c49afb8fea20318dc"
+  },
+  "电脑": {
+    "text": "电脑",
+    "expected_pinyin": [
+      "dian4",
+      "nao3"
+    ],
+    "spoken_pinyin": [
+      "dian4",
+      "nao3"
+    ],
+    "transcript_pinyin": [
+      "dian4",
+      "nao3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.765,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.016,
+    "peak": 0.77692,
+    "clipped_samples": 0,
+    "sha256": "549bc083bb2674784556f8297d007181e8014060a55e2539178547c211ecb010"
+  },
+  "电视": {
+    "text": "电视",
+    "expected_pinyin": [
+      "dian4",
+      "shi4"
+    ],
+    "spoken_pinyin": [
+      "dian4",
+      "shi4"
+    ],
+    "transcript_pinyin": [
+      "dian4",
+      "shi4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.649,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.01,
+    "peak": 0.71503,
+    "clipped_samples": 0,
+    "sha256": "f10764e416d0efbe639f6f5d06d865b13bf2495f81f70f8e4488e4a1ce24d4ec"
+  },
+  "电话": {
+    "text": "电话",
+    "expected_pinyin": [
+      "dian4",
+      "hua4"
+    ],
+    "spoken_pinyin": [
+      "dian4",
+      "hua4"
+    ],
+    "transcript_pinyin": [
+      "dian4",
+      "hua4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.555,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.77658,
+    "clipped_samples": 0,
+    "sha256": "20a2929823743bd6d1308641ca6d572b22f4d36237cba1f3b3614a2a41bfe1a3"
+  },
+  "男": {
+    "text": "难",
+    "expected_pinyin": [
+      "nan2"
+    ],
+    "spoken_pinyin": [
+      "nan2"
+    ],
+    "transcript_pinyin": [
+      "nan2"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.463,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.53787,
+    "clipped_samples": 0,
+    "sha256": "e34e4db96e62c53a48810e21381c013d0719238be96eeb97e2352761491a2a3f"
+  },
+  "男朋友": {
+    "text": "男朋友",
+    "expected_pinyin": [
+      "nan2",
+      "peng2",
+      "you5"
+    ],
+    "spoken_pinyin": [
+      "nan2",
+      "peng2",
+      "you5"
+    ],
+    "transcript_pinyin": [
+      "nan2",
+      "peng2",
+      "you3"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.75,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.56842,
+    "clipped_samples": 0,
+    "sha256": "42d317d52d90e17093b2c5ded1f2298c1ce06b6150687f5afa977d14b98344cb"
+  },
+  "病": {
+    "text": "拼",
+    "expected_pinyin": [
+      "bing4"
+    ],
+    "spoken_pinyin": [
+      "bing4"
+    ],
+    "transcript_pinyin": [
+      "pin1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.37,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.79697,
+    "clipped_samples": 0,
+    "sha256": "9962024d01c90a88de21745c76e0c392300a26df491c9c017117ccdf26f6eda3"
+  },
+  "白天": {
+    "text": "白天",
+    "expected_pinyin": [
+      "bai2",
+      "tian1"
+    ],
+    "spoken_pinyin": [
+      "bai2",
+      "tian1"
+    ],
+    "transcript_pinyin": [
+      "bai2",
+      "tian1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.6,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.78494,
+    "clipped_samples": 0,
+    "sha256": "dcea5859ef7b2ee0ec6abd94a5c53f7dcd03b8a037d951375fbbcf657164e06f"
+  },
+  "百": {
+    "text": "Bye",
+    "expected_pinyin": [
+      "bai3"
+    ],
+    "spoken_pinyin": [
+      "bai3"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.398,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.77383,
+    "clipped_samples": 0,
+    "sha256": "120e759aba66081a220fe01a4300480e1aae6f41fe329edac22a3aa5fe2997ee"
+  },
+  "的": {
+    "text": "XX",
+    "expected_pinyin": [
+      "de5"
+    ],
+    "spoken_pinyin": [
+      "de5"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.241,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.73718,
+    "clipped_samples": 0,
+    "sha256": "6a21fb5fd1451af0aeda465edfdf5b53dfc63ca747fa61fb5407f567f0542e66"
+  },
+  "看": {
+    "text": "看",
+    "expected_pinyin": [
+      "kan4"
+    ],
+    "spoken_pinyin": [
+      "kan4"
+    ],
+    "transcript_pinyin": [
+      "kan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.394,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.78799,
+    "clipped_samples": 0,
+    "sha256": "6805148ce49b3f814931c0ca1e1913ec937551480676d9d9fb705e6731b470cb"
+  },
+  "看病": {
+    "text": "看病",
+    "expected_pinyin": [
+      "kan4",
+      "bing4"
+    ],
+    "spoken_pinyin": [
+      "kan4",
+      "bing4"
+    ],
+    "transcript_pinyin": [
+      "kan4",
+      "bing4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.696,
+    "leading_silence": 0.004,
+    "trailing_silence": 0.011,
+    "peak": 0.54337,
+    "clipped_samples": 0,
+    "sha256": "2485bff2afca733684dd23c4d20b7c33cef937156605fc9661f9521766d7ffe5"
+  },
+  "看见": {
+    "text": "我看见",
+    "expected_pinyin": [
+      "kan4",
+      "jian4"
+    ],
+    "spoken_pinyin": [
+      "kan4",
+      "jian4"
+    ],
+    "transcript_pinyin": [
+      "wo3",
+      "kan4",
+      "jian4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.672,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.79892,
+    "clipped_samples": 0,
+    "sha256": "7559f2cf1e239f186fb87214e98e1fc459cd678936578c76afb965b65fb7f8a9"
+  },
+  "真": {
+    "text": "真",
+    "expected_pinyin": [
+      "zhen1"
+    ],
+    "spoken_pinyin": [
+      "zhen1"
+    ],
+    "transcript_pinyin": [
+      "zhen1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.812,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.80505,
+    "clipped_samples": 0,
+    "sha256": "bb5abbedc687c8edbdf5cb1785739100254a06cb2274ac403fa6df197b682e66"
+  },
+  "睡": {
+    "text": "睡",
+    "expected_pinyin": [
+      "shui4"
+    ],
+    "spoken_pinyin": [
+      "shui4"
+    ],
+    "transcript_pinyin": [
+      "shui4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.438,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.76212,
+    "clipped_samples": 0,
+    "sha256": "219674671a1a7445dbf8d00d7704f4555c81b85090c8ce35d1a1fb112977d045"
+  },
+  "睡觉": {
+    "text": "睡觉",
+    "expected_pinyin": [
+      "shui4",
+      "jiao4"
+    ],
+    "spoken_pinyin": [
+      "shui4",
+      "jiao4"
+    ],
+    "transcript_pinyin": [
+      "shui4",
+      "jiao4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.613,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.59766,
+    "clipped_samples": 0,
+    "sha256": "9b5c649e69351344602dbb7ba862cd7bb45d58214fbc98f3a933c445ed3ac338"
+  },
+  "知道": {
+    "text": "知道",
+    "expected_pinyin": [
+      "zhi1",
+      "dao4"
+    ],
+    "spoken_pinyin": [
+      "zhi1",
+      "dao4"
+    ],
+    "transcript_pinyin": [
+      "zhi1",
+      "dao4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.554,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.57669,
+    "clipped_samples": 0,
+    "sha256": "f595f63c165ba155b314e4a83869f71b048da58de4c38d6f729a3e7d44cec35a"
+  },
+  "穿": {
+    "text": "穿",
+    "expected_pinyin": [
+      "chuan1"
+    ],
+    "spoken_pinyin": [
+      "chuan1"
+    ],
+    "transcript_pinyin": [
+      "chuan1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.788,
+    "leading_silence": 0.022,
+    "trailing_silence": 0.0,
+    "peak": 0.7916,
+    "clipped_samples": 0,
+    "sha256": "26608369e948336809228f150b32f8144baa339a031cddf8f6ef59e7534ed50a"
+  },
+  "第": {
+    "text": "D",
+    "expected_pinyin": [
+      "di4"
+    ],
+    "spoken_pinyin": [
+      "di4"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.324,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.73495,
+    "clipped_samples": 0,
+    "sha256": "0c3ef11634650379d82dc4e49db0e1a42136473c517773ff286f4077966a28f2"
+  },
+  "米饭": {
+    "text": "米饭",
+    "expected_pinyin": [
+      "mi3",
+      "fan4"
+    ],
+    "spoken_pinyin": [
+      "mi3",
+      "fan4"
+    ],
+    "transcript_pinyin": [
+      "mi3",
+      "fan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.623,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.77808,
+    "clipped_samples": 0,
+    "sha256": "fa6e14f427ba4a0e293d1d15a4d419d9fb442cf4f63c37ef68ab8dc7e4152f3c"
+  },
+  "给": {
+    "text": "Gay",
+    "expected_pinyin": [
+      "gei3"
+    ],
+    "spoken_pinyin": [
+      "gei3"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.347,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.73044,
+    "clipped_samples": 0,
+    "sha256": "4e52a5faa801fb5964e17b2511e84a948a33853c1893f1c72dcdf19069eee7eb"
+  },
+  "老师": {
+    "text": "老师",
+    "expected_pinyin": [
+      "lao3",
+      "shi1"
+    ],
+    "spoken_pinyin": [
+      "lao3",
+      "shi1"
+    ],
+    "transcript_pinyin": [
+      "lao3",
+      "shi1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.59363,
+    "clipped_samples": 0,
+    "sha256": "c8c91af35753e61f2d52f44e9ae06e41ed2c487c62e4397d4e14b7d897d30ada"
+  },
+  "能": {
+    "text": "能",
+    "expected_pinyin": [
+      "neng2"
+    ],
+    "spoken_pinyin": [
+      "neng2"
+    ],
+    "transcript_pinyin": [
+      "neng2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.463,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.50003,
+    "clipped_samples": 0,
+    "sha256": "c7aced819d0a6d07b7d1403378132abefd086ed023d5d0ef438f9d3517b6df6d"
+  },
+  "苹果": {
+    "text": "苹果",
+    "expected_pinyin": [
+      "ping2",
+      "guo3"
+    ],
+    "spoken_pinyin": [
+      "ping2",
+      "guo3"
+    ],
+    "transcript_pinyin": [
+      "ping2",
+      "guo3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.621,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.017,
+    "peak": 0.60092,
+    "clipped_samples": 0,
+    "sha256": "cb38c0785c79faefb99ad0974f5cf7f2c147d279370becdf8e36d867b22e2a5d"
+  },
+  "茶": {
+    "text": "残",
+    "expected_pinyin": [
+      "cha2"
+    ],
+    "spoken_pinyin": [
+      "cha2"
+    ],
+    "transcript_pinyin": [
+      "can2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.505,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.013,
+    "peak": 0.64032,
+    "clipped_samples": 0,
+    "sha256": "54101d2bdaa51e9859b4373a13e2893bce3f4b48112b73e403223a2b13febfa9"
+  },
+  "菜": {
+    "text": "菜",
+    "expected_pinyin": [
+      "cai4"
+    ],
+    "spoken_pinyin": [
+      "cai4"
+    ],
+    "transcript_pinyin": [
+      "cai4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.417,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.73264,
+    "clipped_samples": 0,
+    "sha256": "d3136946a8c96c262bb032265f33d3fa32d418f956639dbf129ec53409e6e179"
+  },
+  "衣服": {
+    "text": "衣服",
+    "expected_pinyin": [
+      "yi1",
+      "fu5"
+    ],
+    "spoken_pinyin": [
+      "yi1",
+      "fu5"
+    ],
+    "transcript_pinyin": [
+      "yi1",
+      "fu2"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.556,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.46341,
+    "clipped_samples": 0,
+    "sha256": "cd1ae6d387da52d15abce9fe6899a8c6415cce912496a4b9c8d0008e91e79b04"
+  },
+  "要": {
+    "text": "要",
+    "expected_pinyin": [
+      "yao4"
+    ],
+    "spoken_pinyin": [
+      "yao4"
+    ],
+    "transcript_pinyin": [
+      "yao4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.39,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.74545,
+    "clipped_samples": 0,
+    "sha256": "268ae354792ff2c9eb4d4d98fb77b5099e16b94938a7892d6fe4c6b74e0d1dff"
+  },
+  "见": {
+    "text": "线",
+    "expected_pinyin": [
+      "jian4"
+    ],
+    "spoken_pinyin": [
+      "jian4"
+    ],
+    "transcript_pinyin": [
+      "xian4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.394,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.57956,
+    "clipped_samples": 0,
+    "sha256": "c050aea6f0bb5af924cb39aa672ce692242dfec854ee57842b595501221a7e34"
+  },
+  "觉得": {
+    "text": "觉得",
+    "expected_pinyin": [
+      "jue2",
+      "de5"
+    ],
+    "spoken_pinyin": [
+      "jue2",
+      "de5"
+    ],
+    "transcript_pinyin": [
+      "jue2",
+      "de5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.951,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.71436,
+    "clipped_samples": 0,
+    "sha256": "aac23136091480d96fe768a98ea94f387f488f2af711f7a55ca7fb90288542ef"
+  },
+  "认识": {
+    "text": "认识",
+    "expected_pinyin": [
+      "ren4",
+      "shi5"
+    ],
+    "spoken_pinyin": [
+      "ren4",
+      "shi5"
+    ],
+    "transcript_pinyin": [
+      "ren4",
+      "shi2"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.626,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.69736,
+    "clipped_samples": 0,
+    "sha256": "534911fe806162e66bfc973eb892eccdcc3a950a196c1baa51cb41c3749529da"
+  },
+  "说": {
+    "text": "说",
+    "expected_pinyin": [
+      "shuo1"
+    ],
+    "spoken_pinyin": [
+      "shuo1"
+    ],
+    "transcript_pinyin": [
+      "shuo1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.54935,
+    "clipped_samples": 0,
+    "sha256": "cecd3408b0f1027d0b4e66fcfda74f08d7194393c6d353bd2317d575ca420b8d"
+  },
+  "说话": {
+    "text": "说话",
+    "expected_pinyin": [
+      "shuo1",
+      "hua4"
+    ],
+    "spoken_pinyin": [
+      "shuo1",
+      "hua4"
+    ],
+    "transcript_pinyin": [
+      "shuo1",
+      "hua4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.621,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.013,
+    "peak": 0.60928,
+    "clipped_samples": 0,
+    "sha256": "e39989af24c9ea7cc1a4eb237d18af3e74ae212eedad40aa78149923762684b7"
+  },
+  "请": {
+    "text": "请",
+    "expected_pinyin": [
+      "qing3"
+    ],
+    "spoken_pinyin": [
+      "qing3"
+    ],
+    "transcript_pinyin": [
+      "qing3"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.462,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.62741,
+    "clipped_samples": 0,
+    "sha256": "ebb1626c0da521403e48ccba8dd8c264a72b7e4627bef3a1766e7319a0875cbf"
+  },
+  "请问": {
+    "text": "请问",
+    "expected_pinyin": [
+      "qing3",
+      "wen4"
+    ],
+    "spoken_pinyin": [
+      "qing3",
+      "wen4"
+    ],
+    "transcript_pinyin": [
+      "qing3",
+      "wen4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.765,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.003,
+    "peak": 0.59332,
+    "clipped_samples": 0,
+    "sha256": "34f22f9e36b7c1745b8775b41a6a8e5ee6bd81af0c7ac41455a2b003f0382995"
+  },
+  "读": {
+    "text": "读",
+    "expected_pinyin": [
+      "du2"
+    ],
+    "spoken_pinyin": [
+      "du2"
+    ],
+    "transcript_pinyin": [
+      "du2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.375,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.78543,
+    "clipped_samples": 0,
+    "sha256": "65a3627a5523b256e0f2d4129a224c2cfdc7bbe629f7dcaf9ac0a760cb1e2caa"
+  },
+  "读书": {
+    "text": "读书",
+    "expected_pinyin": [
+      "du2",
+      "shu1"
+    ],
+    "spoken_pinyin": [
+      "du2",
+      "shu1"
+    ],
+    "transcript_pinyin": [
+      "du2",
+      "shu1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.997,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.49612,
+    "clipped_samples": 0,
+    "sha256": "af2ead3be891bd1771003ca1b8dab02e820d1812688be3381573f84f74eea085"
+  },
+  "课": {
+    "text": "课",
+    "expected_pinyin": [
+      "ke4"
+    ],
+    "spoken_pinyin": [
+      "ke4"
+    ],
+    "transcript_pinyin": [
+      "ke4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.43,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.66104,
+    "clipped_samples": 0,
+    "sha256": "dbd0a5c9cc021f8944638ecff00e0e9ef7b2e977d1baae9b7fe371ca0b6a80fb"
+  },
+  "谁": {
+    "text": "你 谁",
+    "expected_pinyin": [
+      "shei2"
+    ],
+    "spoken_pinyin": [
+      "shei2"
+    ],
+    "transcript_pinyin": [
+      "ni3",
+      "shui2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.905,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.017,
+    "peak": 0.7037,
+    "clipped_samples": 0,
+    "sha256": "7c9c8a4b050001028ed84cd910120cb05d550a486a54a3c543d67e7aa898fc2a"
+  },
+  "谢谢": {
+    "text": "谢谢",
+    "expected_pinyin": [
+      "xie4",
+      "xie5"
+    ],
+    "spoken_pinyin": [
+      "xie4",
+      "xie5"
+    ],
+    "transcript_pinyin": [
+      "xie4",
+      "xie4"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.508,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.59494,
+    "clipped_samples": 0,
+    "sha256": "1c1e89df5b14b48a1baf426879a921069ca8faa516ee896ab60073e3101bc668"
+  },
+  "贵": {
+    "text": "跪",
+    "expected_pinyin": [
+      "gui4"
+    ],
+    "spoken_pinyin": [
+      "gui4"
+    ],
+    "transcript_pinyin": [
+      "gui4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.344,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.82858,
+    "clipped_samples": 0,
+    "sha256": "b9ad295f5ec75a792a227187e7950d11cfb951437048141185266ef83503dcb5"
+  },
+  "起床": {
+    "text": "起床",
+    "expected_pinyin": [
+      "qi3",
+      "chuang2"
+    ],
+    "spoken_pinyin": [
+      "qi3",
+      "chuang2"
+    ],
+    "transcript_pinyin": [
+      "qi3",
+      "chuang2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.672,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.02,
+    "peak": 0.63702,
+    "clipped_samples": 0,
+    "sha256": "310676772797e552af45a35f3e77548a4e7f7941943f2f869f312e77c737a6a4"
+  },
+  "超市": {
+    "text": "超市",
+    "expected_pinyin": [
+      "chao1",
+      "shi4"
+    ],
+    "spoken_pinyin": [
+      "chao1",
+      "shi4"
+    ],
+    "transcript_pinyin": [
+      "chao1",
+      "shi4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.696,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.5448,
+    "clipped_samples": 0,
+    "sha256": "b7b937496bfa82c27d40041879f91f8306dc36e407a6d06e37e9517d7bca971c"
+  },
+  "车": {
+    "text": "车",
+    "expected_pinyin": [
+      "che1"
+    ],
+    "spoken_pinyin": [
+      "che1"
+    ],
+    "transcript_pinyin": [
+      "che1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.487,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.44662,
+    "clipped_samples": 0,
+    "sha256": "dfe3cb07032736a0da9c1fb371db9c7409226dd263d8069840e57a7fae629117"
+  },
+  "边": {
+    "text": "变",
+    "expected_pinyin": [
+      "bian1"
+    ],
+    "spoken_pinyin": [
+      "bian1"
+    ],
+    "transcript_pinyin": [
+      "bian4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.669,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.018,
+    "peak": 0.64627,
+    "clipped_samples": 0,
+    "sha256": "3e4e9ab14566b81fbc1c61e87b199fccc019adcb9347fe4e54f4b0edb99a9b6e"
+  },
+  "还": {
+    "text": "嗨",
+    "expected_pinyin": [
+      "hai2"
+    ],
+    "spoken_pinyin": [
+      "hai2"
+    ],
+    "transcript_pinyin": [
+      "hai1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.44,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.72888,
+    "clipped_samples": 0,
+    "sha256": "8f7540260e3588ae79ba7141ff1d7f009f4f2a30402e88b07eb62aa4eb72f0f7"
+  },
+  "这": {
+    "text": "射",
+    "expected_pinyin": [
+      "zhe4"
+    ],
+    "spoken_pinyin": [
+      "zhe4"
+    ],
+    "transcript_pinyin": [
+      "she4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.391,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.007,
+    "peak": 0.75027,
+    "clipped_samples": 0,
+    "sha256": "01ca9e8c377f0f4688f2d6888bd2827fe5bee6d7b524594087df2f0cc7fdd7a5"
+  },
+  "这个": {
+    "text": "这个这个",
+    "expected_pinyin": [
+      "zhe4",
+      "ge5"
+    ],
+    "spoken_pinyin": [
+      "zhe4",
+      "ge5"
+    ],
+    "transcript_pinyin": [
+      "zhe4",
+      "ge5",
+      "zhe4",
+      "ge5"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.452,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.63739,
+    "clipped_samples": 0,
+    "sha256": "90e7ff337d30ebd454dbae3e936e1709d92eab703bc88a5d59ea2dce2421b0a9"
+  },
+  "这些": {
+    "text": "这些",
+    "expected_pinyin": [
+      "zhe4",
+      "xie1"
+    ],
+    "spoken_pinyin": [
+      "zhe4",
+      "xie1"
+    ],
+    "transcript_pinyin": [
+      "zhe4",
+      "xie1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.76505,
+    "clipped_samples": 0,
+    "sha256": "cea61fcad7a44e4b770a14a908eee1da33c86e7c2c3bf4fd642f269c42cfa0d8"
+  },
+  "那": {
+    "text": "吶",
+    "expected_pinyin": [
+      "na4"
+    ],
+    "spoken_pinyin": [
+      "na4"
+    ],
+    "transcript_pinyin": [
+      "na4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.394,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.75302,
+    "clipped_samples": 0,
+    "sha256": "f3f08c80425b030c28494fa15eb09cb5244b3b7ef5ca457f4578331b315f9627"
+  },
+  "那个": {
+    "text": "那个",
+    "expected_pinyin": [
+      "na4",
+      "ge5"
+    ],
+    "spoken_pinyin": [
+      "na4",
+      "ge5"
+    ],
+    "transcript_pinyin": [
+      "na4",
+      "ge5"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.476,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.5733,
+    "clipped_samples": 0,
+    "sha256": "ec21928e2fddf579c089794dd652d5c932dbd2b51042100583bbfa8ceea332eb"
+  },
+  "那些": {
+    "text": "那些",
+    "expected_pinyin": [
+      "na4",
+      "xie1"
+    ],
+    "spoken_pinyin": [
+      "na4",
+      "xie1"
+    ],
+    "transcript_pinyin": [
+      "na4",
+      "xie1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.603,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.54691,
+    "clipped_samples": 0,
+    "sha256": "c0baa9a5f6725ba632d300ec97164f442fdfc8d85c908bd8dc401b8eb79cf7ab"
+  },
+  "那儿": {
+    "text": "那儿",
+    "expected_pinyin": [
+      "na4",
+      "r5"
+    ],
+    "spoken_pinyin": [
+      "na4",
+      "r5"
+    ],
+    "transcript_pinyin": [
+      "na4",
+      "er2"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.457,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.014,
+    "peak": 0.73563,
+    "clipped_samples": 0,
+    "sha256": "47f675dfe969e97d189ce7b059adfee15c7f25dbb6ba50e94ba66f366fdc7284"
+  },
+  "那边": {
+    "text": "那边",
+    "expected_pinyin": [
+      "na4",
+      "bian5"
+    ],
+    "spoken_pinyin": [
+      "na4",
+      "bian5"
+    ],
+    "transcript_pinyin": [
+      "na4",
+      "bian1"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.742,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.77167,
+    "clipped_samples": 0,
+    "sha256": "411f1d110a29527930a23ded425fb8b9d5dfd3110e7e03dc0e12b3570b06fc77"
+  },
+  "那里": {
+    "text": "那里",
+    "expected_pinyin": [
+      "na4",
+      "li5"
+    ],
+    "spoken_pinyin": [
+      "na4",
+      "li5"
+    ],
+    "transcript_pinyin": [
+      "na4",
+      "li3"
+    ],
+    "exact": true,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.505,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.015,
+    "peak": 0.59265,
+    "clipped_samples": 0,
+    "sha256": "c9324fecee13a94bb6ad32474a60333ffed01c007d9c39b6024a228949f4f41f"
+  },
+  "都": {
+    "text": "糟",
+    "expected_pinyin": [
+      "dou1"
+    ],
+    "spoken_pinyin": [
+      "dou1"
+    ],
+    "transcript_pinyin": [
+      "zao1"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.37,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.73611,
+    "clipped_samples": 0,
+    "sha256": "01ac2e59c9ec9c596a9f3bdc4cf3297b43a4a1dea0d8e59ade1364efc4a4a7b8"
+  },
+  "里": {
+    "text": "离",
+    "expected_pinyin": [
+      "li3"
+    ],
+    "spoken_pinyin": [
+      "li3"
+    ],
+    "transcript_pinyin": [
+      "li2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.401,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.70081,
+    "clipped_samples": 0,
+    "sha256": "5a9de16382d4386db75212709c50dfba2ec9bedb3cad96784c4278579d8dcb89"
+  },
+  "钱": {
+    "text": "钱",
+    "expected_pinyin": [
+      "qian2"
+    ],
+    "spoken_pinyin": [
+      "qian2"
+    ],
+    "transcript_pinyin": [
+      "qian2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.523,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.005,
+    "peak": 0.48447,
+    "clipped_samples": 0,
+    "sha256": "0cb8447381f5bcd59faad84bfe94b90e143f87d2683828e2ca8ef5c3a6173d33"
+  },
+  "问": {
+    "text": "問",
+    "expected_pinyin": [
+      "wen4"
+    ],
+    "spoken_pinyin": [
+      "wen4"
+    ],
+    "transcript_pinyin": [
+      "wen4"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.006,
+    "peak": 0.65964,
+    "clipped_samples": 0,
+    "sha256": "c4c2b7bf78927da84e74d694e783967b3e15af465b153231567345e62454363c"
+  },
+  "问题": {
+    "text": "问题",
+    "expected_pinyin": [
+      "wen4",
+      "ti2"
+    ],
+    "spoken_pinyin": [
+      "wen4",
+      "ti2"
+    ],
+    "transcript_pinyin": [
+      "wen4",
+      "ti2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.575,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.0,
+    "peak": 0.74985,
+    "clipped_samples": 0,
+    "sha256": "669a52df19cab8eaed5c027bf09c9b16283dde2208b20ff75e774c383224c13d"
+  },
+  "雨": {
+    "text": "嗯...",
+    "expected_pinyin": [
+      "yu3"
+    ],
+    "spoken_pinyin": [
+      "yu3"
+    ],
+    "transcript_pinyin": [
+      "n2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.417,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.011,
+    "peak": 0.48325,
+    "clipped_samples": 0,
+    "sha256": "55f38e8b4e304cc7efca6bd507d271ef991a3b1af818dc6e314aef37ac43db33"
+  },
+  "雪": {
+    "text": "血",
+    "expected_pinyin": [
+      "xue3"
+    ],
+    "spoken_pinyin": [
+      "xue3"
+    ],
+    "transcript_pinyin": [
+      "xue4"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.51,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.59952,
+    "clipped_samples": 0,
+    "sha256": "846e8a17bf91059c12850e8606a0f97b11c732cec3b17136494ba155e3e16b0c"
+  },
+  "零": {
+    "text": "零",
+    "expected_pinyin": [
+      "ling2"
+    ],
+    "spoken_pinyin": [
+      "ling2"
+    ],
+    "transcript_pinyin": [
+      "ling2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.432,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.67575,
+    "clipped_samples": 0,
+    "sha256": "83aa3ed821cb317c54fb9ab10bdf3d9aef61627e7ee06a49e54f29bfc592f863"
+  },
+  "非常": {
+    "text": "非常",
+    "expected_pinyin": [
+      "fei1",
+      "chang2"
+    ],
+    "spoken_pinyin": [
+      "fei1",
+      "chang2"
+    ],
+    "transcript_pinyin": [
+      "fei1",
+      "chang2"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.595,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.008,
+    "peak": 0.62787,
+    "clipped_samples": 0,
+    "sha256": "84a63327f05e2835d2df7162558e4a60d245eed449881bbabd5ee26e7632a511"
+  },
+  "面包": {
+    "text": "麵包",
+    "expected_pinyin": [
+      "mian4",
+      "bao1"
+    ],
+    "spoken_pinyin": [
+      "mian4",
+      "bao1"
+    ],
+    "transcript_pinyin": [
+      "mian4",
+      "bao1"
+    ],
+    "exact": false,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.644,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.012,
+    "peak": 0.70712,
+    "clipped_samples": 0,
+    "sha256": "c818369ab21cd945872784f55ba582c749751dbe06575c97d317f3b2b4f40cf0"
+  },
+  "面条儿": {
+    "text": "面条面条面条",
+    "expected_pinyin": [
+      "mian4",
+      "tiao2",
+      "r5"
+    ],
+    "spoken_pinyin": [
+      "mian4",
+      "tiao2",
+      "r5"
+    ],
+    "transcript_pinyin": [
+      "mian4",
+      "tiao2",
+      "mian4",
+      "tiao2",
+      "mian4",
+      "tiao2"
+    ],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.669,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.7926,
+    "clipped_samples": 0,
+    "sha256": "4b8478bac7e68bb8cbf7f81c4533c173c697e862e6bf57e20206333c8898f5f2"
+  },
+  "飞机": {
+    "text": "飞机",
+    "expected_pinyin": [
+      "fei1",
+      "ji1"
+    ],
+    "spoken_pinyin": [
+      "fei1",
+      "ji1"
+    ],
+    "transcript_pinyin": [
+      "fei1",
+      "ji1"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.644,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.009,
+    "peak": 0.65051,
+    "clipped_samples": 0,
+    "sha256": "5d1b073dab02f7b10f88417b182668f64b8bc89976f7309c83dd80eb32b98852"
+  },
+  "饭": {
+    "text": "fun",
+    "expected_pinyin": [
+      "fan4"
+    ],
+    "spoken_pinyin": [
+      "fan4"
+    ],
+    "transcript_pinyin": [],
+    "exact": false,
+    "pinyin_match": false,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.428,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.002,
+    "peak": 0.80969,
+    "clipped_samples": 0,
+    "sha256": "dfa5e0d2e5f8e8c2d8e6508961f31bcfd6f306e9349d05c3f69ee7721348c6ed"
+  },
+  "高兴": {
+    "text": "高兴",
+    "expected_pinyin": [
+      "gao1",
+      "xing4"
+    ],
+    "spoken_pinyin": [
+      "gao1",
+      "xing4"
+    ],
+    "transcript_pinyin": [
+      "gao1",
+      "xing4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.556,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.001,
+    "peak": 0.56885,
+    "clipped_samples": 0,
+    "sha256": "43700eba70d82b66f0d299b3a3035e5f8cd78d25fe3b640957cd536e13388b56"
+  },
+  "鸡蛋": {
+    "text": "鸡蛋",
+    "expected_pinyin": [
+      "ji1",
+      "dan4"
+    ],
+    "spoken_pinyin": [
+      "ji1",
+      "dan4"
+    ],
+    "transcript_pinyin": [
+      "ji1",
+      "dan4"
+    ],
+    "exact": true,
+    "pinyin_match": true,
+    "engine": "whisper-medium-5s-notimestamps",
+    "duration": 0.58,
+    "leading_silence": 0.0,
+    "trailing_silence": 0.004,
+    "peak": 0.55453,
+    "clipped_samples": 0,
+    "sha256": "b4162f10b06f472439a150dd6af21a305de38522987a40eb684df2feca047095"
+  }
+}

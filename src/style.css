@@ -1,0 +1,23 @@
+.hd-eyebrow { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--highlight); margin-bottom: -0.5rem; display: flex; gap: 0.5rem; align-items: baseline; }
+.hd-eyebrow span { letter-spacing: 0.15em; font-size: 0.85rem; }
+.hd-stage { width: 100%; max-width: 540px; margin: 0 auto; outline: none; border-radius: calc(var(--radius) + 2px); overflow: hidden; touch-action: none; -webkit-user-select: none; user-select: none; box-shadow: 0 0 0 1px var(--border); background: #e9dfc9; }
+.hd-stage:focus-visible { box-shadow: 0 0 0 2px var(--ring); }
+.hd-canvas { display: block; cursor: crosshair; touch-action: none; }
+.hd-hint { font-size: 0.78rem; color: var(--muted-foreground); text-align: center; max-width: 540px; margin: -0.4rem auto 0; line-height: 1.5; }
+.hd-hint kbd { font-size: 0.7rem; }
+.hd-how { font-size: 0.85rem; color: var(--muted-foreground); border-top: 1px solid var(--border); padding-top: 0.75rem; margin: 0.25rem 0 0; }
+/* the game draws the result in its canvas; this copy is for screen readers */
+.hd-res { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.hd-big { display: grid; grid-template-columns: auto repeat(3, 1fr); gap: 1.5rem; align-items: end; font-family: var(--font-mono); }
+.hd-k { font-size: 0.78rem; color: var(--muted-foreground); line-height: 1.2; margin-bottom: 0.25rem; }
+.hd-v { font-size: 3.4rem; line-height: 1; color: var(--highlight); font-variant-numeric: tabular-nums; }
+.hd-s { font-size: 1.5rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.hd-sec { display: flex; flex-direction: column; gap: 0.35rem; }
+.hd-sec[hidden] { display: none; }
+.hd-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.hd-chip { font-size: 1.6rem; line-height: 1; padding: 0.3rem 0.5rem; border-radius: 6px; background: color-mix(in oklab, var(--foreground) 7%, transparent); display: inline-flex; align-items: baseline; gap: 0.3rem; }
+.hd-chip small { font-size: 0.7rem; color: var(--muted-foreground); font-family: var(--font-mono); }
+.hd-got .hd-chip { font-size: 2.6rem; }
+.hd-mini { font-size: 1.1rem; padding: 0.1rem 0.3rem; border-radius: 4px; background: color-mix(in oklab, var(--foreground) 5%, transparent); }
+.hd-mini.is-review { opacity: 0.6; }
+@media (max-width: 520px) { .hd-big { grid-template-columns: repeat(2, 1fr); gap: 1rem; } .hd-v { font-size: 2.8rem; } }

@@ -1,0 +1,208 @@
+{
+ "puppets": {
+  "thing:饭": {
+   "file": "th-thing-fan.webp",
+   "w": 439,
+   "h": 513,
+   "height": 60
+  },
+  "thing:面": {
+   "file": "th-thing-mian.webp",
+   "w": 520,
+   "h": 500,
+   "height": 60
+  },
+  "thing:菜": {
+   "file": "th-thing-cai.webp",
+   "w": 517,
+   "h": 494,
+   "height": 50
+  },
+  "thing:包": {
+   "file": "th-thing-bao.webp",
+   "w": 448,
+   "h": 495,
+   "height": 45
+  },
+  "thing:蛋": {
+   "file": "th-thing-dan.webp",
+   "w": 344,
+   "h": 467,
+   "height": 40
+  },
+  "thing:苹": {
+   "file": "th-thing-ping.webp",
+   "w": 458,
+   "h": 477,
+   "height": 40
+  },
+  "thing:水": {
+   "file": "th-thing-shui.webp",
+   "w": 480,
+   "h": 463,
+   "height": 55
+  },
+  "thing:杯": {
+   "file": "th-thing-bei.webp",
+   "w": 239,
+   "h": 256,
+   "height": 35
+  },
+  "thing:茶": {
+   "file": "th-thing-cha.webp",
+   "w": 520,
+   "h": 388,
+   "height": 50
+  },
+  "thing:奶": {
+   "file": "th-thing-nai.webp",
+   "w": 347,
+   "h": 513,
+   "height": 50
+  },
+  "thing:米": {
+   "file": "th-thing-mi.webp",
+   "w": 425,
+   "h": 466,
+   "height": 55
+  },
+  "thing:果": {
+   "file": "th-thing-guo.webp",
+   "w": 520,
+   "h": 484,
+   "height": 50
+  },
+  "thing:家": {
+   "file": "th-thing-jia.webp",
+   "w": 503,
+   "h": 407,
+   "height": 140
+  },
+  "thing:房": {
+   "file": "th-thing-fang.webp",
+   "w": 520,
+   "h": 398,
+   "height": 155
+  },
+  "thing:床": {
+   "file": "th-thing-chuang.webp",
+   "w": 500,
+   "h": 322,
+   "height": 70
+  },
+  "thing:桌": {
+   "file": "th-thing-zhuo.webp",
+   "w": 469,
+   "h": 429,
+   "height": 65
+  },
+  "thing:椅": {
+   "file": "th-thing-yi3.webp",
+   "w": 404,
+   "h": 507,
+   "height": 75
+  },
+  "thing:市": {
+   "file": "th-thing-shi2.webp",
+   "w": 520,
+   "h": 467,
+   "height": 120
+  },
+  "thing:电": {
+   "file": "th-thing-dian.webp",
+   "w": 344,
+   "h": 469,
+   "height": 130
+  },
+  "thing:雨": {
+   "file": "th-thing-yu.webp",
+   "w": 520,
+   "h": 437,
+   "height": 90
+  },
+  "thing:雪": {
+   "file": "th-thing-xue.webp",
+   "w": 481,
+   "h": 473,
+   "height": 80
+  },
+  "thing:星": {
+   "file": "th-thing-xing.webp",
+   "w": 514,
+   "h": 512,
+   "height": 70
+  },
+  "thing:道": {
+   "file": "th-thing-dao.webp",
+   "w": 520,
+   "h": 278,
+   "height": 60
+  },
+  "thing:衣": {
+   "file": "th-thing-yi2.webp",
+   "w": 520,
+   "h": 395,
+   "height": 65
+  },
+  "thing:服": {
+   "file": "th-thing-fu.webp",
+   "w": 452,
+   "h": 520,
+   "height": 105
+  },
+  "thing:元": {
+   "file": "th-thing-yuan.webp",
+   "w": 477,
+   "h": 478,
+   "height": 50
+  },
+  "thing:钱": {
+   "file": "th-thing-qian.webp",
+   "w": 520,
+   "h": 258,
+   "height": 55
+  },
+  "thing:书": {
+   "file": "th-thing-shu.webp",
+   "w": 459,
+   "h": 438,
+   "height": 50
+  },
+  "thing:号": {
+   "file": "th-thing-hao.webp",
+   "w": 520,
+   "h": 368,
+   "height": 55
+  },
+  "thing:车": {
+   "file": "th-thing-che.webp",
+   "w": 520,
+   "h": 242,
+   "height": 90
+  },
+  "thing:机": {
+   "file": "th-thing-ji2.webp",
+   "w": 520,
+   "h": 301,
+   "height": 90
+  },
+  "thing:手": {
+   "file": "th-thing-shou.webp",
+   "w": 510,
+   "h": 520,
+   "height": 100
+  },
+  "thing:口": {
+   "file": "th-thing-kou.webp",
+   "w": 491,
+   "h": 495,
+   "height": 90
+  },
+  "thing:钟": {
+   "file": "th-thing-zhong.webp",
+   "w": 454,
+   "h": 520,
+   "height": 80
+  }
+ }
+}

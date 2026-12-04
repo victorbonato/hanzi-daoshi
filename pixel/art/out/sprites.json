@@ -1,0 +1,1193 @@
+{
+ "worlds": {
+  "courtyard": {
+   "name": "Temple Courtyard",
+   "levels": [
+    1
+   ],
+   "bg": "courtyard-bg.png",
+   "enemies": {
+    "bat": {
+     "file": "courtyard-bat.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 56,
+     "h": 51,
+     "fly": true
+    },
+    "wisp": {
+     "file": "courtyard-wisp.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 43,
+     "h": 52,
+     "fly": true
+    },
+    "wolf-scout-b": {
+     "file": "courtyard-wolf-scout-b.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 68,
+     "h": 79,
+     "fly": false
+    },
+    "wolf-scout-c": {
+     "file": "courtyard-wolf-scout-c.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 63,
+     "h": 83,
+     "fly": false
+    },
+    "wolf-soldier": {
+     "file": "courtyard-wolf-soldier.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 67,
+     "h": 72,
+     "fly": false
+    },
+    "wolf-stalwart": {
+     "file": "courtyard-wolf-stalwart.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 61,
+     "h": 72,
+     "fly": false
+    },
+    "wolf-sentinel": {
+     "file": "courtyard-wolf-sentinel.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 64,
+     "h": 86,
+     "fly": false,
+     "labels": 2
+    },
+    "monk-brute": {
+     "file": "courtyard-monk-brute.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 86,
+     "h": 94,
+     "fly": false,
+     "labels": 2
+    },
+    "toad-spirit": {
+     "file": "courtyard-toad-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 81,
+     "h": 92,
+     "fly": false,
+     "labels": 3,
+     "rare": true
+    },
+    "masked-fan-spirit": {
+     "file": "courtyard-masked-fan-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 88,
+     "h": 90,
+     "fly": false,
+     "labels": 3,
+     "rare": true
+    },
+    "stone-spirit": {
+     "file": "courtyard-stone-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 63,
+     "h": 70,
+     "fly": false,
+     "labels": 3,
+     "rare": true
+    }
+   },
+   "slots": {
+    "fly": [
+     [
+      52,
+      95,
+      0.8
+     ],
+     [
+      218,
+      95,
+      0.8
+     ],
+     [
+      100,
+      170,
+      0.9
+     ],
+     [
+      170,
+      170,
+      0.9
+     ]
+    ],
+    "walk": [
+     [
+      72,
+      250,
+      0.65
+     ],
+     [
+      198,
+      250,
+      0.65
+     ],
+     [
+      42,
+      350,
+      0.95
+     ],
+     [
+      228,
+      350,
+      0.95
+     ]
+    ]
+   }
+  },
+  "diyu": {
+   "name": "Diyu, the Underworld",
+   "levels": [
+    2,
+    3
+   ],
+   "bg": "diyu-bg.png",
+   "enemies": {
+    "skull-lantern": {
+     "file": "diyu-skull-lantern.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 47,
+     "h": 51,
+     "fly": true
+    },
+    "teal-wisp": {
+     "file": "diyu-teal-wisp.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 39,
+     "h": 47,
+     "fly": true
+    },
+    "ox-head": {
+     "file": "diyu-ox-head.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 66,
+     "h": 85,
+     "fly": false
+    },
+    "horse-face": {
+     "file": "diyu-horse-face.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 58,
+     "h": 77,
+     "fly": false
+    }
+   },
+   "slots": {
+    "fly": [
+     [
+      52,
+      95,
+      0.8
+     ],
+     [
+      218,
+      95,
+      0.8
+     ],
+     [
+      100,
+      170,
+      0.9
+     ],
+     [
+      170,
+      170,
+      0.9
+     ]
+    ],
+    "walk": [
+     [
+      105,
+      252,
+      0.65
+     ],
+     [
+      168,
+      252,
+      0.65
+     ],
+     [
+      68,
+      352,
+      0.95
+     ],
+     [
+      204,
+      352,
+      0.95
+     ]
+    ]
+   }
+  },
+  "celestial": {
+   "name": "The Celestial Palace",
+   "levels": [
+    2,
+    3
+   ],
+   "bg": "celestial-bg.png",
+   "enemies": {
+    "crane": {
+     "file": "celestial-crane.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 65,
+     "h": 66,
+     "fly": true
+    },
+    "peach-sprite": {
+     "file": "celestial-peach-sprite.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 47,
+     "h": 43,
+     "fly": true
+    },
+    "heaven-soldier": {
+     "file": "celestial-heaven-soldier.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 62,
+     "h": 73,
+     "fly": false
+    },
+    "stone-lion": {
+     "file": "celestial-stone-lion.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 48,
+     "h": 60,
+     "fly": false
+    }
+   },
+   "slots": {
+    "fly": [
+     [
+      52,
+      95,
+      0.8
+     ],
+     [
+      218,
+      95,
+      0.8
+     ],
+     [
+      100,
+      170,
+      0.9
+     ],
+     [
+      170,
+      170,
+      0.9
+     ]
+    ],
+    "walk": [
+     [
+      80,
+      252,
+      0.65
+     ],
+     [
+      190,
+      252,
+      0.65
+     ],
+     [
+      42,
+      350,
+      0.95
+     ],
+     [
+      228,
+      350,
+      0.95
+     ]
+    ]
+   }
+  },
+  "flaming": {
+   "name": "The Flaming Mountains",
+   "levels": [
+    2,
+    3
+   ],
+   "bg": "flaming-bg.png",
+   "enemies": {
+    "fire-imp": {
+     "file": "flaming-fire-imp.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 56,
+     "h": 46,
+     "fly": true
+    },
+    "flame-bird": {
+     "file": "flaming-flame-bird.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 56,
+     "h": 56,
+     "fly": true
+    },
+    "bull-soldier": {
+     "file": "flaming-bull-soldier.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 88,
+     "h": 98,
+     "fly": false
+    },
+    "lava-golem": {
+     "file": "flaming-lava-golem.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 76,
+     "h": 62,
+     "fly": false
+    }
+   },
+   "slots": {
+    "fly": [
+     [
+      52,
+      95,
+      0.8
+     ],
+     [
+      218,
+      95,
+      0.8
+     ],
+     [
+      100,
+      170,
+      0.9
+     ],
+     [
+      170,
+      170,
+      0.9
+     ]
+    ],
+    "walk": [
+     [
+      125,
+      256,
+      0.65
+     ],
+     [
+      180,
+      256,
+      0.65
+     ],
+     [
+      100,
+      345,
+      0.9
+     ],
+     [
+      178,
+      345,
+      0.9
+     ]
+    ]
+   }
+  },
+  "neon": {
+   "name": "Night Market",
+   "levels": [
+    2,
+    3
+   ],
+   "bg": "neon-bg.png",
+   "enemies": {
+    "lantern-ghost": {
+     "file": "neon-lantern-ghost.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 41,
+     "h": 55,
+     "fly": true
+    },
+    "umbrella-ghost": {
+     "file": "neon-umbrella-ghost.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 46,
+     "h": 50,
+     "fly": true
+    },
+    "neon-jiangshi": {
+     "file": "neon-neon-jiangshi.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 61,
+     "h": 74,
+     "fly": false
+    },
+    "nian": {
+     "file": "neon-nian.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 52,
+     "h": 58,
+     "fly": false
+    }
+   },
+   "slots": {
+    "fly": [
+     [
+      52,
+      95,
+      0.8
+     ],
+     [
+      218,
+      95,
+      0.8
+     ],
+     [
+      100,
+      170,
+      0.9
+     ],
+     [
+      170,
+      170,
+      0.9
+     ]
+    ],
+    "walk": [
+     [
+      80,
+      252,
+      0.65
+     ],
+     [
+      190,
+      252,
+      0.65
+     ],
+     [
+      42,
+      350,
+      0.95
+     ],
+     [
+      228,
+      350,
+      0.95
+     ]
+    ]
+   }
+  },
+  "gbc": {
+   "name": "Bamboo Forest",
+   "levels": [
+    1
+   ],
+   "bg": "gbc-bg.png",
+   "enemies": {
+    "crow-demon": {
+     "file": "gbc-crow-demon.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 47,
+     "h": 45,
+     "fly": true
+    },
+    "firefly-spirit": {
+     "file": "gbc-firefly-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 49,
+     "h": 47,
+     "fly": true
+    },
+    "wolf-archer": {
+     "file": "gbc-wolf-archer.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 55,
+     "h": 70,
+     "fly": false
+    },
+    "crow-diviner": {
+     "file": "gbc-crow-diviner.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 64,
+     "h": 68,
+     "fly": false
+    },
+    "mushroom-spirit": {
+     "file": "gbc-mushroom-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 71,
+     "h": 76,
+     "fly": false
+    },
+    "ginseng-spirit": {
+     "file": "gbc-ginseng-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 56,
+     "h": 60,
+     "fly": false
+    },
+    "white-werewolf": {
+     "file": "gbc-white-werewolf.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 75,
+     "h": 82,
+     "fly": false,
+     "labels": 2
+    },
+    "toad-spirit": {
+     "file": "gbc-toad-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 81,
+     "h": 92,
+     "fly": false,
+     "labels": 3,
+     "rare": true
+    },
+    "masked-fan-spirit": {
+     "file": "gbc-masked-fan-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 88,
+     "h": 90,
+     "fly": false,
+     "labels": 3,
+     "rare": true
+    },
+    "stone-spirit": {
+     "file": "gbc-stone-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 63,
+     "h": 70,
+     "fly": false,
+     "labels": 3,
+     "rare": true
+    }
+   },
+   "slots": {
+    "fly": [
+     [
+      52,
+      95,
+      0.8
+     ],
+     [
+      218,
+      95,
+      0.8
+     ],
+     [
+      100,
+      170,
+      0.9
+     ],
+     [
+      170,
+      170,
+      0.9
+     ]
+    ],
+    "walk": [
+     [
+      105,
+      252,
+      0.65
+     ],
+     [
+      168,
+      252,
+      0.65
+     ],
+     [
+      88,
+      352,
+      0.95
+     ],
+     [
+      186,
+      352,
+      0.95
+     ]
+    ]
+   }
+  },
+  "pagoda": {
+   "name": "The Burning Pagoda",
+   "levels": null,
+   "bg": "pagoda-bg.png",
+   "enemies": {},
+   "boss": [
+    135,
+    345,
+    1.0
+   ],
+   "embers": true
+  },
+  "inkpixel": {
+   "name": "Misty River",
+   "levels": [
+    1
+   ],
+   "bg": "inkpixel-bg.png",
+   "enemies": {
+    "ink-bat": {
+     "file": "inkpixel-ink-bat.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 75,
+     "h": 53,
+     "fly": true
+    },
+    "paper-crane": {
+     "file": "inkpixel-paper-crane.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 68,
+     "h": 59,
+     "fly": true
+    },
+    "frog-soldier": {
+     "file": "inkpixel-frog-soldier.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 57,
+     "h": 69,
+     "fly": false
+    },
+    "snake-guard": {
+     "file": "inkpixel-snake-guard.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 62,
+     "h": 76,
+     "fly": false
+    },
+    "swamp-sage": {
+     "file": "inkpixel-swamp-sage.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 67,
+     "h": 75,
+     "fly": false
+    },
+    "wolf-assassin": {
+     "file": "inkpixel-wolf-assassin.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 68,
+     "h": 73,
+     "fly": false
+    },
+    "bandit-chief": {
+     "file": "inkpixel-bandit-chief.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 91,
+     "h": 92,
+     "fly": false,
+     "labels": 2
+    },
+    "toad-spirit": {
+     "file": "inkpixel-toad-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 81,
+     "h": 92,
+     "fly": false,
+     "labels": 3,
+     "rare": true
+    },
+    "masked-fan-spirit": {
+     "file": "inkpixel-masked-fan-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 88,
+     "h": 90,
+     "fly": false,
+     "labels": 3,
+     "rare": true
+    },
+    "stone-spirit": {
+     "file": "inkpixel-stone-spirit.png",
+     "frames": [
+      "idle-1",
+      "idle-2",
+      "idle-3",
+      "idle-4",
+      "attack",
+      "hurt"
+     ],
+     "w": 63,
+     "h": 70,
+     "fly": false,
+     "labels": 3,
+     "rare": true
+    }
+   },
+   "slots": {
+    "fly": [
+     [
+      52,
+      95,
+      0.8
+     ],
+     [
+      218,
+      95,
+      0.8
+     ],
+     [
+      100,
+      170,
+      0.9
+     ],
+     [
+      170,
+      170,
+      0.9
+     ]
+    ],
+    "walk": [
+     [
+      80,
+      252,
+      0.65
+     ],
+     [
+      190,
+      252,
+      0.65
+     ],
+     [
+      42,
+      350,
+      0.95
+     ],
+     [
+      228,
+      350,
+      0.95
+     ]
+    ]
+   }
+  }
+ },
+ "bosses": {
+  "bear": {
+   "file": "boss-bear.png",
+   "frames": [
+    "idle-1",
+    "idle-2",
+    "idle-3",
+    "idle-4",
+    "attack",
+    "hurt"
+   ],
+   "w": 117,
+   "h": 171,
+   "fly": false
+  }
+ },
+ "heroes": {
+  "1-child-monk": {
+   "name": "Child Monk",
+   "file": "daoshi-1-child-monk.png",
+   "frames": [
+    "idle-1",
+    "idle-2",
+    "idle-3",
+    "idle-4",
+    "cast-1",
+    "cast-2",
+    "attack-left",
+    "attack-up",
+    "attack-right",
+    "hurt"
+   ],
+   "w": 84,
+   "h": 97
+  },
+  "2-ribbon-sage": {
+   "name": "Ribbon Sage",
+   "file": "daoshi-2-ribbon-sage.png",
+   "frames": [
+    "idle-1",
+    "idle-2",
+    "idle-3",
+    "idle-4",
+    "cast-1",
+    "cast-2",
+    "attack-left",
+    "attack-up",
+    "attack-right",
+    "hurt"
+   ],
+   "w": 101,
+   "h": 117
+  },
+  "3-jolly-immortal": {
+   "name": "Jolly Immortal",
+   "file": "daoshi-3-jolly-immortal.png",
+   "frames": [
+    "idle-1",
+    "idle-2",
+    "idle-3",
+    "idle-4",
+    "cast-1",
+    "cast-2",
+    "attack-left",
+    "attack-up",
+    "attack-right",
+    "hurt"
+   ],
+   "w": 103,
+   "h": 109
+  },
+  "4-stern-elder": {
+   "name": "Stern Elder",
+   "file": "daoshi-4-stern-elder.png",
+   "frames": [
+    "idle-1",
+    "idle-2",
+    "idle-3",
+    "idle-4",
+    "cast-1",
+    "cast-2",
+    "attack-left",
+    "attack-up",
+    "attack-right",
+    "hurt"
+   ],
+   "w": 91,
+   "h": 109
+  },
+  "5-dragon-lord": {
+   "name": "Dragon Lord",
+   "file": "daoshi-5-dragon-lord.png",
+   "frames": [
+    "idle-1",
+    "idle-2",
+    "idle-3",
+    "idle-4",
+    "cast-1",
+    "cast-2",
+    "attack-left",
+    "attack-up",
+    "attack-right",
+    "hurt"
+   ],
+   "w": 99,
+   "h": 111
+  }
+ }
+}

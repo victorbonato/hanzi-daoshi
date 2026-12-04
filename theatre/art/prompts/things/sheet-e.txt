@@ -1,0 +1,11 @@
+Create one image with your image generation tool and save it as sheet-e.png in the working directory. Do not create or change any other file. Do not write any text, letters, numbers or Chinese characters anywhere in the image. Match the style of the attached reference image: traditional Chinese shadow-puppet (piying) props in the Shaanxi manner, flat carved leather with bold black outlines, dense lacy openwork patterns and translucent dyed colours (red, orange, yellow, green, blue, ochre).
+
+A PNG, landscape 3:2 (for example 1536x1024). Six separate shadow-puppet props on a PURE WHITE background (#FFFFFF), arranged in two rows with wide white space between them: no two props touch or overlap, and each is drawn large to fill its own area. Each prop is one piece of carved leather: any steam, rain, sparks or snowflakes are joined to it by thin carved strands, not floating loose. The props:
+1) a warm padded winter coat: a thick quilted cotton jacket, hip length, with quilting lines, frog buttons and a high collar, sleeves spread, dark blue;
+2) a long embroidered robe reaching to the feet, with wide hanging sleeves spread out, red with gold embroidered clouds and flowers (clearly different from the short padded coat);
+3) one big round gold coin with a square hole in the centre and a carved rim, the face patterned with plain scrolls;
+4) a string of many copper coins with square holes threaded on a red cord, hanging in a long curve with a red tassel;
+5) a letter rolled on a scroll: a partly unrolled paper scroll with wooden rods at both ends, tied with a red ribbon, the paper blank or with faint wavy lines only;
+6) a long brass bugle: a long straight brass horn lying horizontally, with a wide flared bell at one end and a red tassel hanging from it.
+
+Flat, front-on or side view, no rods, no people, no shadows, no ground line, no background scenery, nothing else.
