@@ -41,6 +41,6 @@ You need [Etude](https://github.com/Zibhelina/etude) 3.2.1 or later. The game is
 By opening a pull request you agree that:
 
 1. your contribution is your own work (or you have the right to submit it), and it is licensed under this project's licenses ([LICENSE](LICENSE)): PolyForm Noncommercial 1.0.0 for code, CC BY-NC-SA 4.0 for everything else; and
-2. you also grant Victor Bonato a perpetual, worldwide, royalty-free, irrevocable license to use, change, sublicense and distribute your contribution under other terms, including commercial ones, so the project can be relicensed or published elsewhere later without tracking down every contributor.
+2. you also grant Victor Bonato a perpetual, worldwide, royalty-free, irrevocable license to use, change, sublicense and distribute your contribution under other terms, so the project's license can change later without tracking down every contributor.
 
 You keep the copyright of what you contribute, and you are credited in the history of the project.
