@@ -31,6 +31,9 @@ jobs:
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: hanzi-daoshi-pack
-      - run: mv pack.json hanzi-daoshi-${GITHUB_REF_NAME}.json && gh release create "$GITHUB_REF_NAME" hanzi-daoshi-${GITHUB_REF_NAME}.json --repo "$GITHUB_REPOSITORY" --title "Hanzi Daoshi $GITHUB_REF_NAME" --notes "The deck as an Etude pack. Easiest install: Etude → Market → Hanzi Daoshi."
+      - run: |
+          mv pack.json "hanzi-daoshi-$GITHUB_REF_NAME.json"
+          gh release create "$GITHUB_REF_NAME" "hanzi-daoshi-$GITHUB_REF_NAME.json" --repo "$GITHUB_REPOSITORY" \
+            --title "Hanzi Daoshi $GITHUB_REF_NAME" --notes "The deck as an Etude pack. Easiest install: Etude, Market, Hanzi Daoshi."
         env:
           GH_TOKEN: ${{ github.token }}

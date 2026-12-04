@@ -2,6 +2,13 @@
 
 A 16-bit game for learning Chinese characters: write them stroke by stroke to seal demons.
 
+![Hanzi Daoshi](docs/media/cover.webp)
+
+<p>
+  <img src="docs/media/01-write-to-seal-phone.webp" alt="A demon fight: writing 西 to seal the demon carrying 东西" width="280">
+  <img src="docs/media/03-the-master-phone.webp" alt="The 学堂: the master introduces 一" width="280">
+</p>
+
 Hanzi Daoshi takes you from no Chinese to reading, hearing and writing the 246 characters of HSK 1 (HSK 2025), with their tones. It runs inside [Etude](https://github.com/Zibhelina/etude), a free study app, which schedules every stage with spaced repetition so you come back to each character just before you'd forget it.
 
 Each stage brings about eight new characters, and each skill has its own game:
