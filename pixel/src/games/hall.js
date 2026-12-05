@@ -17,7 +17,9 @@ GAMES.learn = function () {
   // After a clean step, how many other exercises come before that character's next one: the trace follows the
   // demonstration at once, the recall comes after one other character's lesson. WINDOW: characters under way at once.
   const GAP = { 3: 0, 4: 1 };
-  const WINDOW = 3, MAX_BACKS = 3, HOLD = 1.0, PER_STROKE = 0.62;
+  // A finished character stays on the paper HOLD seconds (HOLD_MISS after a mistake, to see it and what he says) before
+  // the lesson moves on; starting to write after GRACE skips the rest, a touch before it is ignored.
+  const WINDOW = 3, MAX_BACKS = 3, HOLD = 2.0, HOLD_MISS = 2.8, GRACE = 0.6, PER_STROKE = 0.62;
   const WRITES = new Set(["trace", "recall", "test"]);
   const PALE = "#e7a495", GUIDE = "#e0b9a4", STAMP = "#b8261c";
   // On the paper: ink, a softer brown, the red of tone marks and seals, the slip's paper and edge.
@@ -127,7 +129,7 @@ GAMES.learn = function () {
     load: () => loadWindow(),
     start: () => next(),
     penArea: () => (LY ? LY.sheet : null),
-    penDown: () => { if (cur && cur.doneAt != null) settle(); },
+    penDown: () => { if (cur && cur.doneAt != null) { if (core.playTime - cur.doneAt < GRACE) core.dropPen("hold"); else settle(); } },
     update: (dt) => {
       if (!cur) return;
       cur.t += dt;
@@ -136,7 +138,7 @@ GAMES.learn = function () {
       for (const f of cur.fails) f.age += dt;
       cur.fails = cur.fails.filter((f) => f.age < 0.7);
       if (cur.kind === "watch" && !cur.watched && cur.t / PER_STROKE >= (core.DATA[cur.ch.c]?.s.length ?? 0) + 0.4) watched();
-      if (cur.doneAt != null && core.playTime - cur.doneAt >= HOLD && !core.pen) settle();
+      if (cur.doneAt != null && core.playTime - cur.doneAt >= (cur.clean ? HOLD : HOLD_MISS) && !core.pen) settle();
     },
     draw: () => drawScene(),
     drawHi: (ctx) => drawWindow(ctx),
