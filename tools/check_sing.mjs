@@ -5,7 +5,8 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const chars = JSON.parse(readFileSync(`${root}/data/theatre.json`)).chars;
-const lines = Object.entries(chars).filter(([, x]) => x.role === 'line' && x.stage <= 31).map(([c]) => c);
+const HSK1 = JSON.parse(readFileSync(`${root}/data/stages.json`)).filter((s) => s.level === 1).length;
+const lines = Object.entries(chars).filter(([, x]) => x.role === 'line' && x.stage <= HSK1).map(([c]) => c);
 const report = JSON.parse(readFileSync(`${root}/audio/qa/sing.json`));
 const voices = ['WuLq5z7nEcrhppO0ZQJw', '4AfodMgwXps9oZFhHzoj'];
 for (const voice of voices) {

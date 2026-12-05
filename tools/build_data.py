@@ -1,10 +1,10 @@
-# Builds data/hanzi.json, data/words.json and data/stages.json for HSK 2025 levels 1–3.
+# Builds data/hanzi.json, data/words.json and (through tools/build_stages.py) data/stages.json for HSK 2025 levels 1–3.
 #   python3 tools/build_data.py
 # Sources (in sources/, not committed):
 #   hsk30/whl/hsk30/data/hsk2025_*.tsv   HSK 2025 characters, words, writing characters (PyPI hsk30 0.2.1)
 #   mmah/graphics.txt, mmah/dictionary.txt Make Me a Hanzi: stroke medians, glosses, decomposition
 #   cedict/cedict.txt                      CC-CEDICT: word pinyin and glosses
-import json, re, unicodedata
+import json, re, runpy, unicodedata
 from collections import defaultdict
 from pathlib import Path
 
@@ -12,7 +12,6 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC, OUT = ROOT / "sources", ROOT / "data"
 HSK = SRC / "hsk30/whl/hsk30/data"
 LEVELS = (1, 2, 3)
-STAGE_SIZE = 8
 
 def tsv(name):
     rows = (SRC / name).read_text().splitlines()[1:]
@@ -137,64 +136,9 @@ for w, lv in words:
     })
 by_word = {r["w"]: r for r in word_rows}
 
-# ---------------------------------------------------------------- stages
-def stages_for(level, start_index, known):
-    """Components first, then characters used by more words, then fewer strokes; ~STAGE_SIZE per stage."""
-    pool = [h for h in hanzi if h["lv"] == level]
-    uses = defaultdict(int)
-    for r in word_rows:
-        if r["lv"] <= level:
-            for ch in set(r["w"]):
-                uses[ch] += 1
-    order, placed = [], set(known)
-    # Simple and useful first: few strokes, many words that use it.
-    remaining = sorted(pool, key=lambda h: (len(h["s"]) + 2) / (1 + uses[h["c"]]) ** 0.5)
-    while remaining:
-        # The first character whose in-level components are already placed (or that has none pending).
-        pick = next((h for h in remaining if all(p in placed or p not in chars or chars[p] != level for p in h["parts"])), remaining[0])
-        order.append(pick)
-        placed.add(pick["c"])
-        remaining.remove(pick)
-    n = max(1, round(len(order) / STAGE_SIZE))
-    size = len(order) / n
-    out = []
-    for i in range(n):
-        group = order[round(i * size):round((i + 1) * size)]
-        out.append({"index": start_index + i, "level": level, "chars": "".join(h["c"] for h in group)})
-    return out
-
-stages, known = [], set()
-for lv in LEVELS:
-    s = stages_for(lv, len(stages) + 1, known)
-    for st in s:
-        known.update(st["chars"])
-    stages.extend(s)
-
-# Words for each stage: words at or below the level using the stage's characters, preferring words whose
-# other characters are already learned (earlier stages or this one); up to 3 per character.
-learned = set()
-for st in stages:
-    here = set(st["chars"])
-    learned |= here
-    chosen = []
-    for ch in st["chars"]:
-        cands = [r for r in word_rows if ch in r["w"] and r["lv"] <= st["level"]]
-        cands.sort(key=lambda r: (not all(x in learned for x in r["w"]), len(r["w"]) == 1 and len(cands) > 1, r["lv"], len(r["w"])))
-        for r in cands[:3]:
-            if r["w"] not in [c["w"] for c in chosen]:
-                chosen.append(r)
-        if not cands:
-            # A character with no word of its own at this level: the character alone.
-            h = by_char[ch]
-            p = h["p"][0] if h["p"] else ""
-            chosen.append({"w": ch, "lv": st["level"], "p": p, "syl": [p], "tones": [tone_of(p)], "en": h["en"][:2], "pt": []})
-    st["words"] = [{"w": r["w"], "p": r["p"], "syl": r["syl"], "tones": r["tones"], "en": r["en"], "t": [i for i, x in enumerate(r["w"]) if x in here]} for r in chosen]
-
 OUT.mkdir(exist_ok=True)
 (OUT / "hanzi.json").write_text(json.dumps(hanzi, ensure_ascii=False, separators=(",", ":")))
 (OUT / "words.json").write_text(json.dumps(word_rows, ensure_ascii=False, separators=(",", ":")))
-(OUT / "stages.json").write_text(json.dumps(stages, ensure_ascii=False, indent=1))
-per = defaultdict(int)
-for st in stages:
-    per[st["level"]] += 1
-print(f"{len(hanzi)} characters ({len(missing)} without strokes: {''.join(missing)}), {len(word_rows)} words, {len(stages)} stages {dict(per)}")
+print(f"{len(hanzi)} characters ({len(missing)} without strokes: {''.join(missing)}), {len(word_rows)} words")
+# the stages and their words, from the files just written
+runpy.run_path(str(ROOT / "tools/build_stages.py"))

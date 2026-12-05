@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 const here = new URL("..", import.meta.url).pathname;
 const json = (p) => JSON.parse(readFileSync(p, "utf8"));
 const ROLES = process.argv[2] ?? here + "../artifacts/hanzi-daoshi-shadow-theatre/roles/roles.json"; // the roles table, kept outside this repo
-const LAST_STAGE = 31; // HSK 1
+const LAST_STAGE = json(here + "data/stages.json").filter((s) => s.level === 1).length; // HSK 1
 
 // The obstacles the theatre stages. scene: the screen; who: the people who can have it (the first that has a puppet,
 // taking turns); prop: what stands in the way; pose: who's pose while it's in the way; ask: the banner ({who}: their

@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 const root = new URL('../', import.meta.url), read = p => readFileSync(new URL(p, root));
 const json = p => JSON.parse(read(p));
-const stages = json('data/stages.json').slice(0, 31), short = json('data/short.json'), fixes = json('data/fixes.json'), hanzi = Object.fromEntries(json('data/hanzi.json').map(h => [h.c, h])), theatre = json('data/theatre.json'), teach = json('data/teach.json');
+const stages = json('data/stages.json').filter((s) => s.level === 1), short = json('data/short.json'), fixes = json('data/fixes.json'), hanzi = Object.fromEntries(json('data/hanzi.json').map(h => [h.c, h])), theatre = json('data/theatre.json'), teach = json('data/teach.json');
 const chars = [...new Set(stages.flatMap(s => [...s.chars]))];
 const words = [...new Map(stages.flatMap(s => s.words).map(w => [w.w, { ...w, ...fixes.words[w.w] }])).values()];
 const input = { chars: chars.map(c => ({ c, en: short.chars[c], def: fixes.chars[c]?.def ?? hanzi[c]?.en?.slice(0, 3), teach: teach[c]?.say ?? [], th: theatre.chars[c] })), words: words.map(w => ({ ...w, en: short.words[w.w], def: w.def ?? w.en?.slice(0, 3) })), stages, tags: theatre.tags };

@@ -1,11 +1,11 @@
 // Builds Hanzi Daoshi (the pixel game): its card type with assets, the daoshi scheduler and the pack.
-//   node build.mjs [stages]     stages: how many stages to include (default 31, all of HSK 1)
+//   node build.mjs [stages]     stages: how many stages to include (default: all of HSK 1)
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
 const here = new URL(".", import.meta.url).pathname;
 const read = (p) => readFileSync(here + p, "utf8");
 const json = (p) => JSON.parse(read(p));
 const b64 = (p) => readFileSync(here + p).toString("base64");
-const STAGES = Number(process.argv[2]) || 31;
+const STAGES = Number(process.argv[2]) || json("data/stages.json").filter((s) => s.level === 1).length;
 
 const stages = json("data/stages.json").slice(0, STAGES);
 const hanzi = json("data/hanzi.json");
@@ -246,11 +246,12 @@ const pack = {
     name: "Hanzi Daoshi",
     config: {
       adaptiveChallenge: true, adaptivePace: true, targetSuccess: 0.85, minutesPerDay: 15,
-      newPerDayMin: 1, newPerDayMax: 4,
+      newPerDayMin: 1, newPerDayMax: 8, // two stages of four on a good day (a stage is a lesson and three games)
       // Caps per face, inside the day's new cards: at most two lessons a day. A stage's games wait for its lesson
-      // (leadFaces on the type) and, with Etude's burySiblings on, come the day after it: learn today, practise
-      // tomorrow.
+      // (leadFaces on the type) and come right after it, the same day: burySiblings off, so a new player reaches the
+      // games on day one instead of only meeting the master.
       newPerFace: { learn: 2, read: 2, tones: 2, write: 1, listen: 1 },
+      burySiblings: false,
       levels: [{ tag: "hsk::1", check: "boss::1" }, { tag: "hsk::2", check: "boss::2" }, { tag: "hsk::3", check: "boss::3" }],
       levelAdvanceAt: 0.8, levelMix: 0.2, quickChecksPerDay: 12,
       schedulerOptions: schedulerDefaults,
@@ -262,7 +263,7 @@ const pack = {
     config: { scheduler: "drill", schedulerOptions: { perDay: 0 } },
   }],
   decks: [
-    { name: DECK, preset: "hanzi-daoshi", description: "Mandarin characters as a 16-bit game. Each stage teaches about eight characters of the HSK 2025 syllabus, first in a lesson, then in the games; each card is one stage in one mode (the lesson, writing, reading, listening or tones). Demons drop in and wait with their words; seal them before their timers run out. Stages you master come back less often, and Etude picks each run's difficulty from how you've been doing.", instructions: "" },
+    { name: DECK, preset: "hanzi-daoshi", description: "Mandarin characters as a 16-bit game. Each stage teaches four characters of the HSK 2025 syllabus, first in a lesson, then in the games; each card is one stage in one mode (the lesson, writing, reading, listening or tones). Demons drop in and wait with their words; seal them before their timers run out. Stages you master come back less often, and Etude picks each run's difficulty from how you've been doing.", instructions: "" },
     ...LEVELS.map((lv) => ({ name: `${DECK}::${REGION[lv]}`, description: "", instructions: "" })),
     { name: TOWER_DECK, preset: "hanzi-daoshi-tower", description: "The endless Tower: every character of a region, again and again, until your hearts run out. Score: how far you climb.", instructions: "" },
   ],

@@ -117,7 +117,7 @@ GAMES.learn = function () {
       how: AGAIN ? "REVIEW THIS STAGE'S CHARACTERS" : "LEARN THIS STAGE'S CHARACTERS",
       text: AGAIN
         ? "Write each character from memory first. Whatever you have forgotten, the master teaches again."
-        : "The master shows you each new character: its parts, its strokes. Trace it, then write it from memory. No timer: the last round is your score.",
+        : "Meet each new character and trace it, then write them all from memory: that round is your score. Next come the crane, the lanterns, the letter writer.",
       foot: `${N} ${AGAIN ? "" : "NEW "}CHARACTERS`,
       world: false,
     }),
@@ -323,7 +323,9 @@ GAMES.learn = function () {
       return next();
     }
     // after MAX_BACKS steps back it moves on anyway (the final round still asks it), so no one is stuck on one
-    if (x.clean || ch.backs >= MAX_BACKS) { ch.step++; ch.ready = turn + (GAP[ch.step] ?? 0); }
+    // a clean trace is learned: the final round asks each one from memory (only a character taught again after it,
+    // a second look, is written from memory before it)
+    if (x.clean || ch.backs >= MAX_BACKS) { ch.step = x.kind === "trace" && !ch.fix ? 5 : ch.step + 1; ch.ready = turn + (GAP[ch.step] ?? 0); }
     else { ch.step = Math.max(2, ch.step - 1); ch.backs++; backs++; ch.ready = turn + (ch.step === 2 ? 0 : 1); }
     ch.best = Math.max(ch.best, ch.step);
     next();
@@ -331,7 +333,7 @@ GAMES.learn = function () {
   const finishLesson = () => {
     cur = null;
     const first = core.log.filter((e) => e[4] === 0), clean = first.filter((e) => !e[2] && !e[3]).length;
-    speak(["下课! Class is over.", clean === first.length ? "Every one from memory. Well done today." : "Well done today. What slipped, we'll see again."], { pose: "pleased" });
+    speak(["下课! Class is over.", clean === first.length ? "Every one from memory. Well done today." : "Well done today. What slipped, we'll see again.", AGAIN ? null : "Now try them in the games: the crane, the lanterns and the letter writer."], { pose: "pleased" });
     act("pleased", 6);
     ending = { clean, of: first.length };
     // the ending is the study itself: the master's farewell on his slip, the result on the sheet

@@ -238,22 +238,23 @@ while (Date.now() - t0 < 600000) {
 const again = !!(await L())?.again;
 if (again) check("review lessons have no window", windows === 0);
 if (!again && process.env.THEATRE === "1" && /stage::0?1(?:\D|$)/.test(FACE)) { check("stage 1 showed story windows", windows > 0); check("stage 1 kept line characters in the lesson", linesWithoutWindow > 0); }
-check(again ? "a review lesson starts with the final round" : "every kind of step came up", again ? ordered[0]?.[0] === "T" && !kinds.meet && !kinds.break : ["meet", "origin", "watch", "trace", "recall", "test", "break"].every((k) => kinds[k]) && !kinds.copy, JSON.stringify(kinds));
+check(again ? "a review lesson starts with the final round" : "every kind of step came up", again ? ordered[0]?.[0] === "T" && !kinds.meet && !kinds.break : ["meet", "origin", "watch", "trace", "test", "break"].every((k) => kinds[k]) && !kinds.copy && (MODE !== "clean" || !kinds.recall), JSON.stringify(kinds));
 console.log("order:", ordered.join(" "));
 s = await st();
 const ans = await hd(`h.answer()`);
 const first = ans.log.filter((e) => e[4] === 0);
-check("the final round logged each character once", first.length === 8 && new Set(first.map((e) => e[0])).size === 8, JSON.stringify(ans.log));
-check("the answer carries the lesson", ans.mode === "learn" && ans.lesson && ans.lesson.again === again && ans.lesson.steps >= (again ? 8 : 41), JSON.stringify(ans.lesson));
+const taught = new Set(ordered.filter((o) => o[0] === "m").map((o) => o.slice(1)));
+check("the final round logged each character once", (again || first.length === taught.size) && new Set(first.map((e) => e[0])).size === first.length && first.length >= 3, JSON.stringify(ans.log));
+check("the answer carries the lesson", ans.mode === "learn" && ans.lesson && ans.lesson.again === again && ans.lesson.steps >= (again ? first.length : 4 * first.length + 1), JSON.stringify(ans.lesson));
 if (MODE === "mistakes") {
   if (!again) check("a step went back after a mistake", ans.lesson.backs >= 2, `backs ${ans.lesson.backs}`);
   check("the reversed stroke counts in the final round", first.some((e) => e[2] >= 1), JSON.stringify(first));
   check("the missed character came back as a second look", ans.log.some((e) => e[4] === 2), JSON.stringify(ans.log));
 } else if (MODE === "stubborn") {
   // three steps back while it's taught, three more when it's taught again after the final round, then on
-  check("a character missed at every try goes back three times, then on (twice)", ans.lesson.backs === 6 && first.length === 8 && ans.log.some((e) => e[4] === 2), `backs ${ans.lesson.backs}, ${JSON.stringify(kinds)}`);
+  check("a character missed at every try goes back three times, then on (twice)", ans.lesson.backs === 6 && ans.log.some((e) => e[4] === 2), `backs ${ans.lesson.backs}, ${JSON.stringify(kinds)}`);
 } else if (MODE === "sloppy") {
-  const missed = Object.entries(kinds).filter(([k, n]) => ["trace", "recall"].includes(k) && n > 8);
+  const missed = Object.entries(kinds).filter(([k, n]) => ["trace", "recall"].includes(k) && n > first.length);
   check("sloppy writing still passes (few repeats)", first.every((e) => !e[3]) && ans.lesson.backs <= 2, `backs ${ans.lesson.backs}, final ${JSON.stringify(first)}, repeats ${JSON.stringify(missed)}`);
 } else check("a clean lesson: every final entry clean, nothing went back", first.every((e) => !e[2] && !e[3]) && ans.lesson.backs === 0, JSON.stringify(ans));
 check("the lesson ends", ["won", "done", "result"].includes(s.phase), s.phase);
@@ -264,14 +265,14 @@ check("the result screen comes", s.phase === "result", s.phase);
 await sleep(400); await shot("11-result");
 check("the new result shows coins", await ev(`!document.querySelector('.hd-meta-reward').hidden && /\\+\\d+ 铜钱/.test(document.querySelector('.hd-meta-reward').textContent)`, frame));
 await ev(`document.querySelector('.hd-meta-result-book').click()`, frame); await sleep(300);
-check("the result book contains the lesson's characters", await ev(`document.querySelectorAll('.hd-book-char').length >= 8`, frame));
+check("the result book contains the lesson's characters", await ev(`document.querySelectorAll('.hd-book-char').length >= ${first.length}`, frame));
 await shot("11b-result-book");
 await ev(`document.querySelector('.hd-meta-back').click()`, frame); await sleep(150);
 let res = null;
 for (const c of contexts) { const r = await ev(`(() => { const k = document.querySelector(".hd-sealed"); return k && k.textContent ? { sealed: k.textContent, per: document.querySelector(".hd-per").textContent, clean: document.querySelector(".hd-clean").textContent } : null; })()`, c); if (r) { res = r; break; } }
-check("grade.js graded it (the HTML result is filled)", !!res && res.sealed === "8", JSON.stringify(res));
+check("grade.js graded it (the HTML result is filled)", !!res && res.sealed === String(first.length), JSON.stringify(res));
 const chips = (await hd(`h.buttons()`)).filter((b) => String(b.id).startsWith("res:"));
-check("result chips are tappable", chips.length >= 8, chips.map((c) => c.id).join(" "));
+check("result chips are tappable", chips.length >= first.length, chips.map((c) => c.id).join(" "));
 if (chips[0]) { await tap(chips[0].x, chips[0].y); await sleep(300); await shot("12-result-pick"); }
 const outer = await ev(`document.body.innerText`);
 check("Next / Go again offered", /Go again|Next/.test(outer));

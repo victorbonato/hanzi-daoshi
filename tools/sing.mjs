@@ -11,7 +11,8 @@ if (!process.env.TMPDIR) throw Error('Set TMPDIR to the singing scratch director
 const dir = `${process.env.TMPDIR}/recordings`, raw = `${dir}/raw`;
 mkdirSync(raw, { recursive: true });
 const chars = JSON.parse(readFileSync(`${root}/data/theatre.json`)).chars;
-const lines = Object.entries(chars).filter(([, x]) => x.role === 'line' && x.stage <= 31);
+const HSK1 = JSON.parse(readFileSync(`${root}/data/stages.json`)).filter((s) => s.level === 1).length;
+const lines = Object.entries(chars).filter(([, x]) => x.role === 'line' && x.stage <= HSK1);
 if (!lines.length) throw Error('No HSK 1 lines found');
 console.log(`${lines.length} HSK 1 lines`);
 const voices = ['WuLq5z7nEcrhppO0ZQJw', '4AfodMgwXps9oZFhHzoj'];
