@@ -208,6 +208,7 @@ GAMES.learn = function () {
   const addLine = (t) => { const last = SP.segs.at(-1); SP.segs.push({ t, at: last ? Math.max(SP.t, last.at + units(last.t) / CPS + 0.4) : SP.t }); };
   const typedTo = () => { const last = SP.segs.at(-1); return last ? last.at + units(last.t) / CPS : 0; };
   const typing = () => SP.t < typedTo();
+  const idle = () => Math.max(0, SP.t - typedTo());
   const hurry = () => { const end = typedTo(); if (SP.t < end) { const shift = end - SP.t; SP.t = end; return shift > 0.05; } return false; };
   // the line being spoken, or the last one
   const segNow = () => { let k = -1; SP.segs.forEach((s, i) => { if (SP.t >= s.at) k = i; }); return k; };
@@ -494,8 +495,8 @@ GAMES.learn = function () {
     const w = wordHits.find((h) => core.inBox(p, h));
     if (w) { core.say(w.word, HD_VOICES.olderMan); core.chip.blip(1); return true; }
     if (!LY) return false;
-    // the slip: everything he has to say at once; the master: the word again
-    if (core.inBox(p, LY.slip)) { hurry(); return true; }
+    // the slip: everything he has to say at once, then (once he's said it all) next; the master: the word again
+    if (core.inBox(p, LY.slip)) { if (!hurry() && canNext()) goNext(); return true; }
     const m = LY.master;
     if (p.x > m.x - ART.w / 2 && p.x < m.x + ART.w / 2 && p.y > m.top && p.y < LY.deskY) { say(); act("talk", 0.8); return true; }
     if (!cur || !core.inBox(p, LY.sheet)) return false;
@@ -897,8 +898,15 @@ GAMES.learn = function () {
     const nx = canNext();
     if (nx || cur.kind === "watch") {
       const ax = B[3].x + w / 2 - 5, k = 2;
+      // once he has said all, the arrow calls: a soft gold glow that breathes behind it, and a small bob
+      const call = nx && cur.doneAt == null && !typing() && idle() > 0.6;
+      const bob = call ? Math.round(Math.sin(core.t * 7) * 2) : 0;
+      if (call) {
+        const a = 0.18 + 0.14 * Math.sin(core.t * 5);
+        for (let r = 3; r >= 1; r--) { g.fillStyle = `rgba(240,195,99,${(a / r).toFixed(3)})`; g.fillRect(ax - 4 - r * 3, cy - 14 - r * 3, 20 + r * 6, 28 + r * 6); }
+      }
       g.fillStyle = nx ? C().gold : core.INK_DIM;
-      for (let i = 0; i < 6; i++) g.fillRect(ax + i * k, cy - (6 - i) * k, k, (6 - i) * 2 * k);
+      for (let i = 0; i < 6; i++) g.fillRect(ax + bob + i * k, cy - (6 - i) * k, k, (6 - i) * 2 * k);
       if (nx) core.button(B[3], goNext, { id: "next", key: "Enter" });
     }
   };
