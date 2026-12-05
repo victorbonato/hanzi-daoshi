@@ -50,7 +50,9 @@ GAMES.listen = function () {
       if (sheetY != null && c !== sheetY) for (const s of [...strokes, ...fails.map((f) => f.s)]) for (let i = 1; i < s.length; i += 2) s[i] += c - sheetY;
       sheetY = c;
     },
-    start: () => { nextAt = 0.4; },
+    // the first villager's voice is decoded while the title shows; they come in at once, and a little faster
+    load: () => { upcoming = nextLook(); core.preloadVoice(upcoming.voice); },
+    start: () => { nextAt = 0.15; },
     update: (dt) => update(dt),
     draw: () => drawScene(),
     drawUi: () => drawBar(),
@@ -133,6 +135,9 @@ GAMES.listen = function () {
     lastVoice = f.voice;
     return lookOf(f);
   };
+  // The next villager is picked one ahead, so their voice is ready by the time they speak.
+  let upcoming = null, served = 0;
+  const take = () => { const look = upcoming ?? nextLook(); upcoming = nextLook(); core.preloadVoice(upcoming.voice); return look; };
   // a villager's palette, with a skin tone of its own
   const lookOf = (f) => {
     const [sk, sks] = SKIN[Math.floor(Math.random() * SKIN.length)];
@@ -267,10 +272,10 @@ GAMES.listen = function () {
   // ---------------------------------------------------------------- the run
   const say = (word, voice) => core.say(word, voice);
   const comeIn = () => {
-    const look = nextLook(), left = core.prompts.left();
+    const look = take(), left = core.prompts.left();
     let n = Math.min(PER_LETTER, left);
     if (left - n === 1) n++;
-    vil = { look, x: NW + 30, state: "enter", st: 0, mood: "calm", moodT: 0, talkUntil: 0, letter: { n, words: [] } };
+    vil = { look, x: NW + 30, state: "enter", st: 0, mood: "calm", moodT: 0, talkUntil: 0, first: served++ === 0, letter: { n, words: [] } };
     core.trace("spawn", { kind: look.id, voice: look.voice, words: n });
     core.chip.spawn(true);
   };
@@ -407,7 +412,7 @@ GAMES.listen = function () {
       vil.st += dt;
       if (vil.moodT > 0) { vil.moodT -= dt; if (vil.moodT <= 0) vil.mood = "calm"; }
       if (vil.state === "enter") {
-        vil.x = Math.max(VX(), vil.x - 150 * dt);
+        vil.x = Math.max(VX(), vil.x - (vil.first ? 240 : 150) * dt);
         if (vil.x <= VX()) { vil.state = "wait"; vil.st = 0; nextAt = core.playTime + 0.25; toast(`${vil.look.name} · ${vil.look.to}`, C.gold, 2.4); }
       } else if (vil.state === "wait") {
         if (cur && cur.heard && !fly) {

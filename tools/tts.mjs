@@ -100,3 +100,5 @@ execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0"
 writeFileSync(`${here}audio/out/${base}.json`, JSON.stringify(map));
 execFileSync("rm", ["-rf", tmp]);
 console.log(`${clips.length} clips (${made} new, ${cached} cached, ${picked} picked by hand), ${at.toFixed(1)} s, ${base}.m4a ${(readFileSync(`${here}audio/out/${base}.m4a`).length / 1024).toFixed(0)} KB`);
+// the pieces the pack ships (tools/split_voice.mjs), cut again from every voice
+execFileSync("node", [`${here}tools/split_voice.mjs`], { stdio: "inherit" });

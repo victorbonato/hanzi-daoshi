@@ -116,6 +116,8 @@ function game() {
   const sfx = makeAudio((n) => etude.asset(n), (n) => (etude.assets || []).includes(n));
   sfx.on = typeof prefs.sound === "boolean" ? prefs.sound : view.sound !== false;
   const chip = makeChip(sfx);
+  // the pieces of the voice that hold this run's words, fetched and decoded while the title shows
+  sfx.preload?.(null, [...(view.words || []), ...(view.review || [])].map((w) => w.a).filter(Boolean));
   etude.$(".hd-hint").innerHTML = {
     write: "Demons gather, each with a word missing one character. Write a missing character anywhere on the scene, in stroke order: your sage strikes the demon it belongs to. The marked demon is the most urgent; hints are for it. <kbd>H</kbd> or <b>?</b> shows its character, <kbd>⌫</kbd> undoes a stroke, <kbd>Del</kbd> or CLEAR clears it.",
     tones: "Draw the tones of the marked demon's word, one syllable at a time: flat, up, down and up, down, or a tap for the neutral tone. <kbd>Space</kbd> plays the word again.",

@@ -94,10 +94,15 @@ if (THEATRE && existsSync(here + TH_ART + "out")) {
 }
 for (const f of ["th-serif-500.woff2", "th-serif-600.woff2", "th-serif-italic.woff2"]) if (THEATRE && existsSync(here + `pixel/art/out/${f}`)) assets[f] = b64(`pixel/art/out/${f}`);
 // The sound effects are synthesized (pixel/src/chip.js), and there is no music.
-if (voice) { assets["voice.json"] = b64("audio/out/voice.json"); assets["voice.m4a"] = b64("audio/out/voice.m4a"); }
-for (const f of (existsSync(here + "audio/out") ? readdirSync(here + "audio/out") : []).filter((f) => /^voice-[A-Za-z0-9]+\.json$/.test(f)).sort()) {
-  const audio = f.replace(/\.json$/, ".m4a");
-  if (existsSync(here + "audio/out/" + audio)) { assets[f] = b64("audio/out/" + f); assets[audio] = b64("audio/out/" + audio); }
+// The voices: in pieces when tools/split_voice.mjs has cut them (audio/out/split/: a word only needs its own piece
+// decoded before it plays), else whole.
+const SPLIT = "audio/out/split/";
+for (const f of (existsSync(here + "audio/out") ? readdirSync(here + "audio/out") : []).filter((f) => /^voice(-[A-Za-z0-9]+)?\.json$/.test(f)).sort()) {
+  const base = f.slice(0, -5);
+  if (existsSync(here + SPLIT + f)) {
+    assets[f] = b64(SPLIT + f);
+    for (const p of readdirSync(here + SPLIT).filter((p) => p.startsWith(base + ".") && p.endsWith(".m4a") && /^\d+$/.test(p.slice(base.length + 1, -4)))) assets[p] = b64(SPLIT + p);
+  } else if (existsSync(here + `audio/out/${base}.m4a`)) { assets[f] = b64("audio/out/" + f); assets[`${base}.m4a`] = b64(`audio/out/${base}.m4a`); }
 }
 
 const lib = (p) => read(p).replace(/^if \(typeof module.*$/m, "");

@@ -138,7 +138,7 @@ const makeAudio = (assetUrl, hasAsset) => {
     ambient.nextBeat = now + (fast ? 0.42 : 0.9 - 0.4 * level);
   };
 
-  // Sprites: voice.json/voice.m4a (word clips) and sfx.json/sfx.m4a (CC0 effects, "name#i" variants),
+  // Sprites: sfx.json/sfx.m4a (CC0 effects, "name#i" variants), the songs and whole voices (word clips),
   // each decoded once on first use. Until the effects are ready the synthesized sounds stand in.
   const sprites = {};
   const loadSprite = (base) => {
@@ -164,20 +164,52 @@ const makeAudio = (assetUrl, hasAsset) => {
   };
   const defaultVoice = "WuLq5z7nEcrhppO0ZQJw";
   let lastVoice = defaultVoice;
+  const spriteOf = (voiceId) => (typeof voiceId === "string" && voiceId !== defaultVoice && /^[A-Za-z0-9]+$/.test(voiceId) ? `voice-${voiceId}` : "voice");
+  // A voice comes in pieces (tools/split_voice.mjs): <base>.json maps each clip to [piece, start, duration], and only
+  // the piece a word is in is fetched and decoded, not minutes of audio. A whole sprite (<base>.m4a, [start, duration])
+  // still works.
+  const maps = {}, pieces = {};
+  const mapOf = (base) => (maps[base] ??= hasAsset(`${base}.json`) ? fetch(assetUrl(`${base}.json`)).then((r) => r.json()).catch(() => null) : Promise.resolve(null));
+  const pieceOf = (base, i) => {
+    const a = ctx(); if (!a || !hasAsset(`${base}.${i}.m4a`)) return Promise.resolve(null);
+    return (pieces[`${base}.${i}`] ??= fetch(assetUrl(`${base}.${i}.m4a`)).then((r) => r.arrayBuffer()).then((b) => a.decodeAudioData(b)).catch(() => null));
+  };
+  const clipOf = async (base, key) => {
+    const e = (await mapOf(base))?.[key];
+    if (!e) return null;
+    if (e.length === 2) { const sp = await loadSprite(base); return sp ? { buf: sp.buf, start: e[0], dur: e[1] } : null; }
+    const buf = await pieceOf(base, e[0]);
+    return buf ? { buf, start: e[1], dur: e[2] } : null;
+  };
+  // Fetches and decodes ahead the pieces holding these clips (a run's words), or a voice's map, so the first word
+  // isn't kept waiting.
+  const preload = (voiceId, keys = []) => {
+    if (!on) return;
+    const base = spriteOf(voiceId);
+    void mapOf(base).then((map) => {
+      if (!map) return;
+      const want = new Set(keys.map((k) => map[k]).filter(Boolean).map((e) => (e.length === 2 ? null : e[0])));
+      if (keys.length && Object.values(map)[0]?.length === 2) loadSprite(base);
+      for (const i of want) if (i != null) pieceOf(base, i);
+    });
+  };
   const say = async (id, voiceId, onVoice) => {
     if (!on || !id) return false;
-    const base = typeof voiceId === "string" && voiceId !== defaultVoice && /^[A-Za-z0-9]+$/.test(voiceId) ? `voice-${voiceId}` : "voice";
-    let sp = await loadSprite(base);
-    let actual = base;
-    if (!sp?.map[id] && base !== "voice") { sp = await loadSprite("voice"); actual = "voice"; }
-    if (!sp?.map[id]) return false;
-    const dur = playSlice(sp, id, 1);
+    const base = spriteOf(voiceId);
+    let clip = await clipOf(base, id), actual = base;
+    if (!clip && base !== "voice") { clip = await clipOf("voice", id); actual = "voice"; }
+    const a = ctx();
+    if (!clip || !a) return false;
+    const s = a.createBufferSource(), g = a.createGain();
+    s.buffer = clip.buf; g.gain.value = 1;
+    s.connect(g).connect(master); s.start(a.currentTime, clip.start, clip.dur);
+    const dur = clip.dur;
     if (dur) { lastVoice = actual === "voice" ? defaultVoice : voiceId; onVoice?.(lastVoice); }
     // Duck the ambience under the voice.
     if (dur && ambient && ac) { const t = ac.currentTime; ambient.g.gain.setTargetAtTime(0.15, t, 0.05); ambient.g.gain.setTargetAtTime(0.5, t + dur, 0.3); }
     return dur || 0;
   };
-  const hasVoice = () => hasAsset("voice.json") && hasAsset("voice.m4a");
+  const hasVoice = () => hasAsset("voice.json") && (hasAsset("voice.m4a") || hasAsset("voice.0.m4a"));
   let singing = null, singSerial = 0;
   const stopSong = () => { singSerial++; if (singing) { try { singing.stop(); } catch {} singing = null; } };
   const sing = async (id, voiceId) => {
@@ -209,6 +241,6 @@ const makeAudio = (assetUrl, hasAsset) => {
     hurt: () => { sample("punch", 0.6, 0.8); drum(0.5, 55); hiss(0.12); },
     hintBell: () => sample("bell", 0.3, 1.25) || bell(1046),
     thunder: () => { drum(0.9, 42); hiss(0.45); setTimeout(() => drum(0.6, 36), 140); gong(55, 0.16, 3); },
-    startAmbient, stopAmbient, danger, say, sing, stopSong, get songPlaying() { return !!singing; }, hasVoice, get lastVoice() { return lastVoice; },
+    startAmbient, stopAmbient, danger, say, preload, sing, stopSong, get songPlaying() { return !!singing; }, hasVoice, get lastVoice() { return lastVoice; },
   };
 };

@@ -227,6 +227,11 @@ function makeCore(opts = {}) {
   const sfx = makeAudio((n) => etude.asset(n), has);
   sfx.on = typeof prefs.sound === "boolean" ? prefs.sound : view.sound !== false;
   const chip = makeChip(sfx);
+  // The pieces of a voice that hold this run's words (and its characters said alone), fetched and decoded while the
+  // title shows, so the first word plays at once.
+  const runClips = [...words, ...review].map((w) => w.a).filter(Boolean).concat(Array.from(String(view.chars || "")).flatMap((c) => [`w:${c}`, `c:${c}`]));
+  const preloadVoice = (voiceId) => sfx.preload?.(voiceId, runClips);
+  preloadVoice();
   let voiceFreeAt = 0;
   // A word's recording (word.a), after the one before has finished, in the requested voice. Resolves to
   // its length in seconds (0 when there's none or the sound is off).
@@ -1121,7 +1126,7 @@ function makeCore(opts = {}) {
     drawSheet, drawHero, drawBg, drawButton, button, inBox, inkBand, inkDivider, eraser, INK_LIGHT, INK_DIM,
     burst, sparkle, float, toast, shake: (n) => { shake = Math.max(shake, n); }, buzz,
     // sound
-    sfx, chip, say, charClip, charWord, get quietAt() { return voiceFreeAt; }, get sound() { return sfx.on; }, set sound(v) { setSound(v); },
+    sfx, chip, say, preloadVoice, charClip, charWord, get quietAt() { return voiceFreeAt; }, get sound() { return sfx.on; }, set sound(v) { setSound(v); },
     // input
     get pen() { return pen; }, dropPen,
     // prompts, the log, the answer
