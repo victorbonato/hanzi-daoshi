@@ -565,9 +565,13 @@ function makeCore(opts = {}) {
   };
 
   // ---------------------------------------------------------------- phases
+  // Play events (hdTrack, meta.js): a run's start, and its end or its abandonment, once each.
+  let tracked = false;
+  const runProps = () => ({ game: GAME, mode: MODE, kind: KIND, world: WORLD_ID || undefined, level: Number(view.level) || undefined, encounter: ENC.id || undefined });
   const start = () => {
     if (phase !== "title" || !ready) return;
     phase = "play";
+    hdTrack("run.start", { ...runProps(), hero: SAGES ? hero : undefined, focus: !!etude.screen?.height });
     stage.focus({ preventScroll: true });
     chip.start();
     hook("start");
@@ -599,7 +603,20 @@ function makeCore(opts = {}) {
     if (REC) { trace("end", { phase, hearts: hudNow.hearts ?? null, sealed: log.length, retries }); a.debug = REC; }
     return a;
   };
-  const finish = () => { saveLearned(); phase = "done"; quietUntil = performance.now() + 1500; etude.submit(final()); };
+  const finish = () => {
+    if (!tracked) {
+      tracked = true;
+      const stagePrompts = log.filter((e) => e[4] === 0);
+      hdTrack("run.end", { ...runProps(), won: !!ending?.won, sealed: log.length, prompts: prompts.total ?? undefined, clean: stagePrompts.filter((e) => !e[2] && !e[3]).length, wrong: log.reduce((n, e) => n + (e[2] ? 1 : 0), 0), hinted: log.reduce((n, e) => n + (e[3] ? 1 : 0), 0), sec: Math.round(playTime) });
+    }
+    saveLearned(); phase = "done"; quietUntil = performance.now() + 1500; etude.submit(final());
+  };
+  // Left in the middle (the card closed, the app went to another card): the run counts as abandoned.
+  window.addEventListener("pagehide", () => {
+    if (tracked || phase === "title" || phase === "done" || phase === "result") return;
+    tracked = true;
+    hdTrack("run.abandon", { ...runProps(), at: phase, sealed: log.length, prompts: prompts.total ?? undefined, sec: Math.round(playTime) });
+  });
   // One prompt answered: [unit, ms, wrong, hinted, kind] (kind 0 for a stage prompt, 1 for review, 2 for a second
   // look). ms: given, or from `since` (a playTime in seconds, when the prompt was shown).
   const record = (q, o = {}) => {
@@ -733,7 +750,7 @@ function makeCore(opts = {}) {
   // The settings menu: the five sages, two columns of cards; in focus mode, a sixth card leaves it.
   const heroCard = (i) => ({ x: 14 + (i % 2) * 124, y: 120 + Math.round(DY / 2) + Math.floor(i / 2) * 104, w: 118, h: 98 });
   const canLeave = () => !!etude.screen?.height && typeof etude.leaveFocus === "function";
-  const pickHero = (id) => { hero = id; etude.setPref?.("hero", id); };
+  const pickHero = (id) => { hero = id; etude.setPref?.("hero", id); hdTrack("hero.pick", { hero: id }); };
   const drawMenu = () => {
     veil(0.9, TOP, NH);
     button({ x: 0, y: 0, w: NW, h: NH }, () => { trace("menu", { pick: null }); menu = false; }, { id: "menu-close" });

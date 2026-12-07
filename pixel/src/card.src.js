@@ -133,7 +133,7 @@ function game() {
   // Your sage: chosen in the settings menu (the gear) and kept as a card preference, so every card of the
   // deck (and every device the collection syncs to) has it. Older Etude versions keep it for this card only.
   let hero = prefs.hero || view.hero || "2-ribbon-sage";
-  const pickHero = (id) => { hero = id; etude.setPref?.("hero", id); };
+  const pickHero = (id) => { hero = id; etude.setPref?.("hero", id); hdTrack("hero.pick", { hero: id }); };
   const KINDS = { fly: [], walk: [], elite: [], rare: [] };
   // Each round is set in one world. They take turns (the turn is how often this card was played, when
   // Etude says so, or random), starting from a different one per stage; a world can be kept to some
@@ -616,8 +616,12 @@ function game() {
   window.addEventListener("blur", pause);
   document.addEventListener("visibilitychange", () => { if (document.hidden) pause(); });
 
+  // Play events (hdTrack, meta.js): a run's start, and its end or its abandonment, once each.
+  let tracked = false;
+  const runProps = () => ({ game: "fight", mode: MODE, kind: KIND, world: WORLD_ID || undefined, level: Number(view.level) || undefined, encounter: ENC.id || undefined });
   const start = () => {
     phase = "play"; nextSpawn = 0.3;
+    hdTrack("run.start", { ...runProps(), hero, focus: !!etude.screen?.height });
     if (KIND === "boss" && SPR.bear) {
       const q = nextQ();
       bossTotal = remaining() + 1;
@@ -634,9 +638,20 @@ function game() {
     return a;
   };
   const finish = () => {
+    if (!tracked) {
+      tracked = true;
+      const stagePrompts = log.filter((e) => e[4] === 0);
+      hdTrack("run.end", { ...runProps(), won: !died, sealed: log.length, clean: stagePrompts.filter((e) => !e[2] && !e[3]).length, wrong: log.reduce((n, e) => n + (e[2] ? 1 : 0), 0), hinted: log.reduce((n, e) => n + (e[3] ? 1 : 0), 0), hearts, sec: Math.round(playTime) });
+    }
     meta.saveLearned(learnedRun);
     phase = "done"; quietUntil = performance.now() + 1500; etude.submit(answer());
   };
+  // Left in the middle (the card closed, the app went to another card): the run counts as abandoned.
+  window.addEventListener("pagehide", () => {
+    if (tracked || phase === "title" || phase === "done" || phase === "result") return;
+    tracked = true;
+    hdTrack("run.abandon", { ...runProps(), at: phase, sealed: log.length, hearts, sec: Math.round(playTime) });
+  });
 
   // ---------------------------------------------------------------- update
   const update = (dt) => {

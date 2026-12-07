@@ -1,3 +1,9 @@
+// Anonymous play events for Etude's usage stats (etude.track): only short tokens and numbers, never what was written
+// or typed. Etude drops them when the learner turned usage stats off; apps before 3.6.1 have no etude.track.
+function hdTrack(action, props) {
+  try { if (typeof etude.track === "function") etude.track(action, props); } catch {}
+}
+
 // Shared book, purse and cosmetic shop. Preferences never enter the graded answer.
 function makeMeta({ stage, view, prefs, sound, pause, resume, setHero, heroArt }) {
   const items = [
@@ -51,7 +57,7 @@ function makeMeta({ stage, view, prefs, sound, pause, resume, setHero, heroArt }
     }))).then(() => { if (current === "shop" || current === "sages") render(); }).catch(() => {});
   };
   const close = () => { current = ""; overlay.hidden = true; resume(); stage.focus({ preventScroll: true }); };
-  const open = (which = "menu") => { pause(); current = which; previous = which === "book" && result ? "result" : "menu"; overlay.hidden = false; render(); };
+  const open = (which = "menu") => { hdTrack("menu.open", { view: which }); pause(); current = which; previous = which === "book" && result ? "result" : "menu"; overlay.hidden = false; render(); };
   const back = () => { if (current === "detail") { current = "book"; render(); } else if (current === "book" || current === "shop" || current === "sages") { if (previous === "result") close(); else { current = "menu"; render(); } } else close(); };
   window.addEventListener("keydown", (e) => { if (!current) return; e.stopImmediatePropagation(); if (e.key === "Escape") { e.preventDefault(); back(); } }, true);
   let selected = null;
@@ -66,7 +72,9 @@ function makeMeta({ stage, view, prefs, sound, pause, resume, setHero, heroArt }
       body.append(btn("字典  CHARACTER BOOK", () => { current = "book"; previous = "menu"; render(); }, "hd-meta-wide"));
       body.append(btn("商店  SHOP", () => { current = "shop"; previous = "menu"; render(); }, "hd-meta-wide"));
       if (setHero) body.append(btn("道士  CHOOSE SAGE", () => { current = "sages"; previous = "menu"; render(); }, "hd-meta-wide"));
-      if (etude.screen?.height && typeof etude.leaveFocus === "function") body.append(btn("LEAVE FULL SCREEN", () => { close(); etude.leaveFocus(); }, "hd-meta-wide"));
+      // A wrong reading, gloss, voice clip or stroke goes to the Etude team with this card (Etude 3.6.1 and later).
+      if (typeof etude.reportProblem === "function") body.append(btn("报错  REPORT A PROBLEM", () => { hdTrack("menu.report"); close(); etude.reportProblem("content"); }, "hd-meta-wide"));
+      if (etude.screen?.height && typeof etude.leaveFocus === "function") body.append(btn("LEAVE FULL SCREEN", () => { hdTrack("menu.leave"); close(); etude.leaveFocus(); }, "hd-meta-wide"));
     } else if (current === "book") {
       if (!data) { body.append(el("p", "", "Loading…")); return; }
       const grid = el("div", "hd-book-grid"); body.append(grid);
@@ -98,6 +106,7 @@ function makeMeta({ stage, view, prefs, sound, pause, resume, setHero, heroArt }
             if (current === "sages") { current = "shop"; render(); return; }
             if (coins < i.price) { b.textContent = "NOT ENOUGH"; return; }
             coins -= i.price; owned.add(i.id); save("coins", coins); save("owned", [...owned].join(","));
+            hdTrack("shop.buy", { item: i.id, kind: i.kind, price: i.price, left: coins });
           }
           if (i.kind === "hero") { hero = i.id; save("hero", hero); setHero?.(hero); }
           else { ink = i.id; save("ink", ink); }
@@ -125,7 +134,9 @@ function makeMeta({ stage, view, prefs, sound, pause, resume, setHero, heroArt }
     const now = new Date(), day = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
     const prior = prefs.coinDay?.d === day ? Math.max(0, Number(prefs.coinDay.n) || 0) : 0;
     const full = Math.min(raw, Math.max(0, 200 - prior)), amount = full + Math.floor((raw - full) / 4);
-    coins += amount; save("coins", coins); save("coinDay", { d: day, n: prior + raw }); return amount;
+    coins += amount; save("coins", coins); save("coinDay", { d: day, n: prior + raw });
+    hdTrack("run.reward", { coins: amount, purse: coins, capped: amount < raw });
+    return amount;
   };
   const saveLearned = (chars) => {
     if (!chars.size) return;
