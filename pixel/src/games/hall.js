@@ -117,7 +117,7 @@ GAMES.learn = function () {
       how: AGAIN ? "REVIEW THIS STAGE'S CHARACTERS" : "LEARN THIS STAGE'S CHARACTERS",
       text: AGAIN
         ? "Write each character from memory first. Whatever you have forgotten, the master teaches again."
-        : "Meet each new character and trace it, then write them all from memory: that round is your score. Next come the crane, the lanterns, the letter writer.",
+        : "Meet each new character and trace it, then write them all from memory: that round is your score. Next come the demons, the crane, the lanterns and the letter writer.",
       foot: `${N} ${AGAIN ? "" : "NEW "}CHARACTERS`,
       world: false,
     }),
@@ -333,7 +333,7 @@ GAMES.learn = function () {
   const finishLesson = () => {
     cur = null;
     const first = core.log.filter((e) => e[4] === 0), clean = first.filter((e) => !e[2] && !e[3]).length;
-    speak(["下课! Class is over.", clean === first.length ? "Every one from memory. Well done today." : "Well done today. What slipped, we'll see again.", AGAIN ? null : "Now try them in the games: the crane, the lanterns and the letter writer."], { pose: "pleased" });
+    speak(["下课! Class is over.", clean === first.length ? "Every one from memory. Well done today." : "Well done today. What slipped, we'll see again.", AGAIN ? null : "Now try them in the games: the demons, the crane, the lanterns and the letter writer."], { pose: "pleased" });
     act("pleased", 6);
     ending = { clean, of: first.length };
     // the ending is the study itself: the master's farewell on his slip, the result on the sheet

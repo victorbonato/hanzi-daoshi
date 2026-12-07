@@ -115,16 +115,16 @@ const js = read("pixel/src/card.src.js")
   .replace("__READ__", lib("src/read.js"))
   .replace("__CHIP__", read("pixel/src/chip.js"))
   .replace("__META__", read("pixel/src/meta.js"))
-  // the shared core and each face's own game (pixel/src/games/*.js, in name order)
+  // the shared core and each face's own game (pixel/src/games/*.js, in name order; theatre.js only with THEATRE=1)
   .replace("__CORE__", () => `const HD_VOICES = ${JSON.stringify(voiceRoles)};\n` + (existsSync(here + "pixel/src/core.js") ? read("pixel/src/core.js") : ""))
-  .replace("__GAMES__", () => (existsSync(here + "pixel/src/games") ? readdirSync(here + "pixel/src/games").filter((f) => f.endsWith(".js")).sort().map((f) => read(`pixel/src/games/${f}`)).join("\n") : "")) + "\n" + read("src/result.js");
+  .replace("__GAMES__", () => (existsSync(here + "pixel/src/games") ? readdirSync(here + "pixel/src/games").filter((f) => f.endsWith(".js") && (THEATRE || f !== "theatre.js")).sort().map((f) => read(`pixel/src/games/${f}`)).join("\n") : "")) + "\n" + read("src/result.js");
 const scheduler = { ...json("scheduler/scheduler.json"), schedule: read("scheduler/schedule.js") };
 const schedulerDefaults = Object.fromEntries(scheduler.options.map((o) => [o.name, o.default]));
 
 const type = {
   id: "hanzi-pixel",
   name: "Hanzi Daoshi Pixel",
-  description: "A 16-bit game for Chinese characters. Each stage starts with a lesson in the schoolhouse (学堂): its new characters met, watched, traced over red models, copied and written from memory, untimed. Then the games: reading, tones and listening each have a game of their own. The region's boss and its Tower are demon fights: demons wait with a word missing a character, and the talisman of the character you write finds its demon. One card per stage and mode; Etude picks each run's difficulty from how you've been doing.",
+  description: "A 16-bit game for Chinese characters. Each stage starts with a lesson in the schoolhouse (学堂): its new characters met, watched, traced over red models, copied and written from memory, untimed. Then the games: a demon fight with the stage's characters, plus reading, tones and listening each with a game of their own. The region's boss and its Tower are demon fights too: demons wait with a word missing a character, and the talisman of the character you write finds its demon. One card per stage and mode; Etude picks each run's difficulty from how you've been doing.",
   faces: ["learn", "write", "tones", "read", "listen"],
   // A stage's lesson comes first: Etude brings an item's new cards in the order its faces are listed here (the cards'
   // creation order), so the 学堂 is met before the stage's games. The boss and the Tower have no lesson. Tones and
@@ -133,8 +133,7 @@ const type = {
 const heard = (c) => words.some((w) => w && w.a && (w.t ?? []).some((k) => Array.from(w.w)[k] === c));
 const chars = Array.from(String(fields.chars ?? ""));
 const games = chars.length && chars.every(heard) ? ["write", "tones", "read", "listen"] : ["write", "read"];
-// A stage's writing is its lesson: the shadow theatre's write cards are out until it comes back inside the 学堂.
-return String(fields.kind ?? "stage") === "stage" && chars.length ? ["learn", ...games.filter((f) => f !== "write")] : games;`,
+return String(fields.kind ?? "stage") === "stage" && chars.length ? ["learn", ...games] : games;`,
   // The lesson is scored on writing from memory, so it trains (and is measured as) writing: it shares that skill's
   // level frontier, so a region's lessons open with its writing, and adds no skill of its own to placement.
   skills: { learn: "writing", write: "writing", tones: "tones", read: "reading", listen: "listening" },
@@ -251,11 +250,11 @@ const pack = {
     name: "Hanzi Daoshi",
     config: {
       adaptiveChallenge: true, adaptivePace: true, targetSuccess: 0.85, minutesPerDay: 15,
-      newPerDayMin: 1, newPerDayMax: 8, // two stages of four on a good day (a stage is a lesson and three games)
+      newPerDayMin: 1, newPerDayMax: 10, // two stages of four on a good day (a stage is a lesson and four games)
       // Caps per face, inside the day's new cards: at most two lessons a day. A stage's games wait for its lesson
       // (leadFaces on the type) and come right after it, the same day: burySiblings off, so a new player reaches the
       // games on day one instead of only meeting the master.
-      newPerFace: { learn: 2, read: 2, tones: 2, write: 1, listen: 1 },
+      newPerFace: { learn: 2, write: 2, read: 2, tones: 2, listen: 2 },
       burySiblings: false,
       levels: [{ tag: "hsk::1", check: "boss::1" }, { tag: "hsk::2", check: "boss::2" }, { tag: "hsk::3", check: "boss::3" }],
       levelAdvanceAt: 0.8, levelMix: 0.2, quickChecksPerDay: 12,

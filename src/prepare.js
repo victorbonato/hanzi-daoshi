@@ -63,7 +63,8 @@ for (const c of chars) {
 }
 // The Tower has no end: its score is how far you get against a target.
 const planned = kind === "tower" ? Math.max(1, Number(fields.target) || 30) : queue.length;
-const reviewN = kind === "stage" && enc.mix > 0 && review.length ? Math.round((planned * enc.mix) / (1 - enc.mix)) : 0;
+// Stage demon fights (write) stay strictly on that stage's own characters; the other stage games mix in earlier ones.
+const reviewN = kind === "stage" && mode !== "write" && enc.mix > 0 && review.length ? Math.round((planned * enc.mix) / (1 - enc.mix)) : 0;
 const reviewPool = rng.shuffle(review.map((w, i) => i));
 for (let n = 0; n < reviewN; n++) {
   const i = reviewPool[n % reviewPool.length], w = review[i];
@@ -86,7 +87,7 @@ return {
     title: String(fields.title ?? ""),
     chars: chars.join(""),
     words,
-    review,
+    review: reviewN ? review : [],
     queue: q,
     planned,
     encounter: enc,
