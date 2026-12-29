@@ -1,44 +1,52 @@
-# Hanzi Daoshi 汉字道士
+# Hanzi Daoshi 汉字道士 & Shanshui 3D 山水
 
-A 16-bit game for learning Chinese characters: write them stroke by stroke to seal demons.
+A 3D ink-painting game (**Shanshui**, `3d/`) and the original 16-bit deck edition (`src/`, `pixel/`) for learning Chinese characters: build radicals, write characters stroke by stroke in 3D air-ink, trace tones, and seal demons.
 
-Hanzi Daoshi takes you from no Chinese to reading, hearing and writing the 246 characters of HSK 1 (HSK 2025), with their tones. It runs inside [Etude](https://github.com/Zibhelina/etude), a free study app, which schedules every stage with spaced repetition so you come back to each character just before you'd forget it.
+## Play the 3D Edition (Shanshui)
 
-Each stage brings four new characters, and each skill has its own game:
+The 3D edition is built directly into **[Etude](https://github.com/Zibhelina/etude)** under the **Games** tab (`/games/shanshui`) — no Market deck install required.
 
-- **学堂, the schoolhouse**: an old master introduces each character, its parts and where it comes from; you watch it written and trace it over a red model, then write the stage's characters from memory. Untimed, about three minutes.
-- **灯谜, lantern riddles**: reading. Pick the reading of the marked character.
-- **仙鹤, the crane**: tones. Hear a word and swipe each syllable's tone; the crane flies the contour through gates of cloud.
-- **代书, the letter writer**: listening. Write the character of a word you only hear.
-- **The boss and the Tower**: demons close in, each carrying a word with one character missing. Write the missing character anywhere on the scene, in stroke order, and your sage strikes the demon it belongs to.
+Four purpose-built 3D worlds, tied together by a per-skill **Daily Path (`修`)** with spaced repetition and calibrated difficulty tiers (`Calm 柔`, `Steady 稳`, `Storm 烈`, `Auto`):
 
-Every HSK 1 word has a recorded voice clip, the sound effects are Chinese instruments (each stroke plucks a guzheng note), and coins earned in runs buy new sages and inks.
+- **道 Journey (Jade Ink Valley):** forge radicals, paint glowing 3D ink strokes with a floating jade spirit brush, and master tones across six chapter biomes.
+- **妖 Demon Seal (Burning Pagoda Courtyard):** seal approaching ink demons, elites, and the Mountain Demon boss by writing the missing character in stroke order, with Qi Thunder (`雷`).
+- **听 Listening (Rainy Scholar's Study):** hear spoken Mandarin words and write the missing character from memory.
+- **灯 Lanterns (Midnight Canal Market):** read rising 3D festival lanterns before they drift into the night, lighting waterfront lamps and fireworks.
+
+| 山水 · Jade Valley | 妖 · Demon Seal | 灯 · Lanterns | 听 · Listening |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/media/shanshui-3d.webp" alt="Shanshui 3D Jade Valley" width="220"> | <img src="docs/media/shanshui-demons.webp" alt="Demon Seal in the Burning Pagoda Courtyard" width="180"> | <img src="docs/media/shanshui-lanterns.webp" alt="Lantern Riddles in the Midnight Canal Market" width="180"> | <img src="docs/media/shanshui-study.webp" alt="Listening Scribe in the Rainy Scholar's Study" width="180"> |
+
+### Run the 3D Edition standalone
+
+```sh
+cd 3d
+npm install
+npm run dev       # local Vite dev server
+npm run build     # production bundle
+npm test          # unit tests (engine, modes, SRS, daily path)
+```
+
+## Legacy 16-bit Deck Edition
+
+The original 16-bit HSK 1 deck (`build.mjs`, `src/`, `pixel/`, `data/`, `audio/`) remains in this repository for reference and local builds:
+
+- **学堂, the schoolhouse:** character parts, origins, red-model tracing, and memory writing.
+- **灯谜, lantern riddles · 仙鹤, the crane · 代书, the letter writer · The boss & Tower.**
 
 | 学堂 · lesson | 灯谜 · reading | 仙鹤 · tones |
 |:---:|:---:|:---:|
 | <img src="docs/media/schoolhouse.webp" alt="The 学堂: the master introduces 一" width="240"> | <img src="docs/media/lanterns.webp" alt="Lantern riddles: read the marked character" width="240"> | <img src="docs/media/crane.webp" alt="The crane flies the tones of 一下" width="240"> |
-| **代书 · listening** | **The boss** | **The Tower** |
-| <img src="docs/media/letter-writer.webp" alt="The letter writer: write the character of a word you hear" width="240"> | <img src="docs/media/boss.webp" alt="The Black Bear Spirit: writing 西 to seal the demon carrying 东西" width="240"> | <img src="docs/media/tower.webp" alt="The Tower: writing 菜 in the bamboo forest" width="240"> |
 
-## Play
+```sh
+node build.mjs     # writes dist/pack.json, the legacy deck as an Etude pack
+```
 
-1. Open Etude: [in the browser](https://etude.study/app/) with nothing to install, or the desktop app.
-2. Go to **Market**, find **Hanzi Daoshi** and install it.
-3. Study the deck. On a phone or a tablet, writing with a finger or a stylus feels best.
-
-Status: region 1 (HSK 1) is complete: 62 stages, the boss and the Tower. HSK 2 and 3 are planned.
+[DESIGN.md](DESIGN.md) explains the 16-bit architecture and [PLAN.md](PLAN.md) the original roadmap.
 
 ## Help wanted
 
-Hanzi Daoshi is made by one person, and it needs native speakers, learners, artists and developers. The most useful help right now is **listening to voice clips**: a speech recognizer flagged clips of 195 words as doubtful, and only a human ear can tell which ones are actually wrong. See [CONTRIBUTING.md](CONTRIBUTING.md) for this and the other things that help, and open an issue for anything you notice while playing.
-
-## For developers
-
-```sh
-node build.mjs     # writes dist/pack.json, the deck as an Etude pack
-```
-
-[DESIGN.md](DESIGN.md) explains how everything works, [PLAN.md](PLAN.md) the reasoning and the roadmap.
+Native speakers, learners, artists, and developers are welcome — especially reviewing Mandarin voice clips, glosses, and expanding HSK 2–3 characters. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

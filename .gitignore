@@ -1,6 +1,8 @@
 sources/
 .scratch/
 dist/
+3d/dist/
+3d/node_modules/
 __pycache__/
 node_modules/
 .DS_Store
